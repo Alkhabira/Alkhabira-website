@@ -1193,3 +1193,25 @@ html[dir=rtl] .hm-ph{transform:rotate(1.2deg)}
   .hd-r{gap:6px!important}
 }
 .dg-card>.dg-img{padding:0!important}
+
+/* ===== services as clear framed blocks with a picture (Dec 2026, round 6) ===== */
+.sbs{display:grid;gap:26px}
+.sb{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:56px;align-items:center;background:linear-gradient(180deg,#fff,#FDFCFE);border:1px solid var(--rim);border-radius:24px;box-shadow:var(--d3);padding:44px 56px;scroll-margin-top:96px;transition:box-shadow .35s,transform .35s}
+.sb:hover{box-shadow:var(--d3h);transform:translateY(-3px)}
+.sb.rev .sb-ph{order:-1}
+.sb-n{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--blush);background:#F6F0F8;border:1px solid #EADCF0;border-radius:999px;padding:4px 12px}
+.sb h3{font-size:26px!important;font-weight:700!important;line-height:1.25!important;margin:14px 0 10px!important;color:var(--ink)}
+.sb-d{font-size:15.5px!important;line-height:1.7!important;color:var(--ink2)!important;margin:0 0 18px!important;max-width:620px}
+.sb-l{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.sb-l li{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--ink)}
+.sb-l svg{flex:none;margin-top:4px;color:var(--blush)}
+.sb-conf{display:flex;align-items:center;gap:8px;font-size:13px!important;color:var(--ink2)!important;margin:0 0 20px!important}
+.sb-ph{border-radius:20px;overflow:hidden;aspect-ratio:4/3;border:6px solid #fff;box-shadow:var(--d3h);transform:rotate(1.2deg);background:#EEE9E3}
+.sb.rev .sb-ph{transform:rotate(-1.2deg)}
+.sb-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.sb:hover .sb-ph img{transform:scale(1.05)}
+html[lang=ar] .sb-d{font-size:16px!important;line-height:1.9!important;color:#333!important}
+html[lang=ar] .sb-l li{font-size:15px}
+@media (prefers-reduced-motion:no-preference){.sb{animation:sab-up .7s cubic-bezier(.2,.7,.2,1) both}}
+@media (max-width:960px){.sb{grid-template-columns:1fr;gap:24px;padding:24px 20px}.sb.rev .sb-ph,.sb-ph{order:-1}.sb-l{grid-template-columns:1fr}.sb h3{font-size:22px!important}}
+@media (min-width:961px){.sb.rev{grid-template-columns:420px minmax(0,1fr)}}
