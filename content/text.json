@@ -113,11 +113,11 @@
       "nl": "Home"
     },
     "dd_p4": {
-      "en": "Restaurant & Hospitality Consultancy",
-      "ar": "استشارات إدارة المطاعم والضيافة",
-      "fr": "Conseil en restauration et hôtellerie",
-      "nl": "Advies voor restaurants en horeca",
-      "sv": "Rådgivning för restauranger och hospitality"
+      "en": "Hospitality Management",
+      "ar": "استشارات إدارة الضيافة",
+      "fr": "Gestion hôtelière et restauration",
+      "nl": "Horecamanagement",
+      "sv": "Hospitality Management"
     },
     "dd_p5": {
       "en": "Tax Services",
@@ -127,11 +127,11 @@
       "sv": "Skattetjänster"
     },
     "dd_p6": {
-      "en": "Business Brokerage & Valuation",
-      "ar": "الوساطة في بيع الشركات وتقييمها",
-      "fr": "Cession et évaluation d'entreprises",
-      "nl": "Bedrijfsoverdracht en waardering",
-      "sv": "Företagsförmedling och värdering"
+      "en": "Deal Gateway",
+      "ar": "بوابة الصفقات",
+      "fr": "Deal Gateway",
+      "nl": "Deal Gateway",
+      "sv": "Deal Gateway"
     },
     "nav_s_services": {
       "en": "Consultancy",
@@ -141,11 +141,11 @@
       "sv": "Rådgivning"
     },
     "nav_s_rest": {
-      "en": "Restaurants",
-      "ar": "المطاعم",
-      "fr": "Restaurants",
-      "nl": "Restaurants",
-      "sv": "Restauranger"
+      "en": "Hospitality Management",
+      "ar": "استشارات إدارة الضيافة",
+      "fr": "Gestion hôtelière et restauration",
+      "nl": "Horecamanagement",
+      "sv": "Hospitality Management"
     },
     "nav_s_tax": {
       "en": "Tax",
@@ -167,6 +167,20 @@
       "fr": "Clients privés",
       "nl": "Privécliënten",
       "sv": "Privatkunder"
+    },
+    "nav_s_all": {
+      "en": "Services",
+      "ar": "خدماتنا",
+      "fr": "Services",
+      "nl": "Diensten",
+      "sv": "Tjänster"
+    },
+    "nav_s_market": {
+      "en": "Deal Gateway",
+      "ar": "بوابة الصفقات",
+      "fr": "Deal Gateway",
+      "nl": "Deal Gateway",
+      "sv": "Deal Gateway"
     }
   },
   "footer": {
@@ -185,11 +199,11 @@
       "nl": "met opportuniteiten."
     },
     "ft_desc": {
-      "en": "Business and tax advisory in Dubai: management, restaurant and tax consultancy, business brokerage and private client advisory.",
-      "ar": "استشارات أعمال وضرائب في دبي: استشارات إدارية، واستشارات للمطاعم، وخدمات ضريبية، ووساطة في بيع الشركات، واستشارات للعملاء الخاصين.",
-      "fr": "Conseil aux entreprises et fiscal à Dubaï : management, restauration, fiscalité, cession d'entreprises et clients privés.",
-      "nl": "Bedrijfs- en fiscaal advies in Dubai: management, restaurants, fiscaliteit, bedrijfsoverdracht en privécliënten.",
-      "sv": "Affärs- och skatterådgivning i Dubai: management, restauranger, skatt, företagsförmedling och privatkunder."
+      "en": "Management and tax consultancy in Dubai, with a confidential gateway to buy and sell businesses.",
+      "ar": "استشارات إدارية وضريبية في دبي، مع بوابة سرّية لبيع الشركات وشرائها.",
+      "fr": "Conseil en management et fiscalité à Dubaï, avec une porte d'entrée confidentielle pour acheter et vendre des entreprises.",
+      "nl": "Management- en fiscaal advies in Dubai, met een vertrouwelijke toegang tot het kopen en verkopen van ondernemingen.",
+      "sv": "Management- och skatterådgivning i Dubai, med en konfidentiell port för att köpa och sälja företag."
     },
     "ft_nav": {
       "en": "Navigate",
@@ -490,11 +504,11 @@
       "nl": "Dubai."
     },
     "h_lead": {
-      "en": "Management, restaurant and tax consultancy, business brokerage and private client advisory, all through one trusted point of contact.",
-      "ar": "استشارات إدارية، واستشارات للمطاعم، وخدمات ضريبية، ووساطة في بيع الشركات، واستشارات للعملاء الخاصين، عبر جهة واحدة موثوقة.",
-      "fr": "Conseil en management, restauration et fiscalité, cession d'entreprises et conseil aux clients privés, avec un interlocuteur de confiance unique.",
-      "nl": "Management-, restaurant- en fiscaal advies, bedrijfsoverdracht en advies voor privécliënten, via één vertrouwd aanspreekpunt.",
-      "sv": "Management-, restaurang- och skatterådgivning, företagsförmedling och rådgivning för privatkunder, via en betrodd kontakt."
+      "en": "Management and tax consultancy, and a confidential gateway to buy and sell businesses in Dubai.",
+      "ar": "استشارات إدارية وضريبية، وبوابة سرّية لبيع الشركات وشرائها في دبي.",
+      "fr": "Conseil en management et fiscalité, et une porte d'entrée confidentielle pour acheter et vendre des entreprises à Dubaï.",
+      "nl": "Management- en fiscaal advies, en een vertrouwelijke toegang tot het kopen en verkopen van ondernemingen in Dubai.",
+      "sv": "Management- och skatterådgivning, och en konfidentiell port för att köpa och sälja företag i Dubai."
     },
     "h_cta1": {
       "en": "Book a Private Consultation",
@@ -516,6 +530,34 @@
       "sv": "Finansiell tydlighet. Strategisk trygghet.",
       "fr": "Clarté financière. Confiance stratégique.",
       "nl": "Financiële helderheid. Strategisch vertrouwen."
+    },
+    "hm_eye": {
+      "en": "SAI Business Gateway · Dubai",
+      "ar": "SAI Business Gateway · دبي",
+      "fr": "SAI Business Gateway · Dubaï",
+      "nl": "SAI Business Gateway · Dubai",
+      "sv": "SAI Business Gateway · Dubai"
+    },
+    "hm_t": {
+      "en": "Welcome to SAI Business Gateway",
+      "ar": "مرحبًا بكم في SAI Business Gateway",
+      "fr": "Bienvenue chez SAI Business Gateway",
+      "nl": "Welkom bij SAI Business Gateway",
+      "sv": "Välkommen till SAI Business Gateway"
+    },
+    "hm_s": {
+      "en": "I’m Saida Afly, founder of SAI Business Gateway, with a DBA and more than 15 years in audit, management and tax advisory.",
+      "ar": "أنا سعيدة عفلي، مؤسسة SAI Business Gateway، حاصلة على دكتوراه في إدارة الأعمال، وبخبرة تتجاوز 15 عامًا في التدقيق والإدارة والاستشارات الضريبية.",
+      "fr": "Je suis Saida Afly, fondatrice de SAI Business Gateway, titulaire d’un DBA et forte de plus de 15 ans en audit, management et conseil fiscal.",
+      "nl": "Ik ben Saida Afly, oprichter van SAI Business Gateway, met een DBA en meer dan 15 jaar ervaring in audit, management en fiscaal advies.",
+      "sv": "Jag heter Saida Afly, grundare av SAI Business Gateway, med en DBA och över 15 års erfarenhet av revision, management och skatterådgivning."
+    },
+    "hm_more": {
+      "en": "Read my story",
+      "ar": "اقرأ قصتي",
+      "fr": "Lire mon parcours",
+      "nl": "Lees mijn verhaal",
+      "sv": "Läs min berättelse"
     }
   },
   "home_services": {
@@ -527,18 +569,18 @@
       "nl": "Onze diensten"
     },
     "p_t": {
-      "en": "Four Areas of Expertise. One Trusted Gateway.",
-      "ar": "أربعة مجالات خبرة، وبوابة واحدة موثوقة.",
-      "fr": "Quatre expertises. Une porte d'entrée de confiance.",
-      "nl": "Vier expertisedomeinen. Eén vertrouwde toegangspoort.",
-      "sv": "Fyra expertområden. En betrodd port."
+      "en": "Our Services",
+      "ar": "خدماتنا",
+      "fr": "Nos services",
+      "nl": "Onze diensten",
+      "sv": "Våra tjänster"
     },
     "p_s": {
-      "en": "Licensed in Meydan Free Zone, Dubai, for management consultancy, tax consultancy and business brokerage.",
-      "ar": "مرخّصون في المنطقة الحرة بميدان، دبي، للاستشارات الإدارية والضريبية والوساطة في بيع الشركات.",
-      "fr": "Agréés dans la zone franche de Meydan, à Dubaï, pour le conseil en management, le conseil fiscal et la cession d'entreprises.",
-      "nl": "Met een vergunning in de vrije zone van Meydan, Dubai, voor managementadvies, fiscaal advies en bedrijfsoverdracht.",
-      "sv": "Licensierade i Meydan Free Zone, Dubai, för managementrådgivning, skatterådgivning och företagsförmedling."
+      "en": "Licensed in Meydan Free Zone, Dubai.",
+      "ar": "مرخّصون في المنطقة الحرة بميدان، دبي.",
+      "fr": "Agréés dans la zone franche de Meydan, Dubaï.",
+      "nl": "Met vergunning in de vrije zone Meydan, Dubai.",
+      "sv": "Licensierade i Meydan Free Zone, Dubai."
     },
     "p1_t": {
       "en": "Management Consultancy",
@@ -801,7 +843,7 @@
     },
     "p6_d": {
       "en": "Sell or buy a business at the right value, with discretion at every step.",
-      "ar": "بِع شركتك أو اشترِ شركة بالقيمة الصحيحة، بتكتّم في كل خطوة.",
+      "ar": "اعرض شركتك للبيع أو اشترِ شركة بالقيمة الصحيحة، بتكتّم في كل خطوة.",
       "fr": "Vendez ou achetez une entreprise à sa juste valeur, en toute discrétion.",
       "nl": "Verkoop of koop een onderneming tegen de juiste waarde, discreet bij elke stap.",
       "sv": "Sälj eller köp ett företag till rätt värde, diskret i varje steg."
@@ -882,6 +924,244 @@
       "fr": "En savoir plus",
       "nl": "Meer weten",
       "sv": "Läs mer"
+    },
+    "svc_more": {
+      "en": "Details",
+      "ar": "التفاصيل",
+      "fr": "Détails",
+      "nl": "Details",
+      "sv": "Detaljer"
+    },
+    "svc_conf": {
+      "en": "Everything you share with us stays confidential.",
+      "ar": "كل ما تشاركه معنا يبقى سرّيًا.",
+      "fr": "Tout ce que vous nous confiez reste confidentiel.",
+      "nl": "Alles wat u met ons deelt, blijft vertrouwelijk.",
+      "sv": "Allt du delar med oss förblir konfidentiellt."
+    },
+    "svc_cta": {
+      "en": "Request a consultation",
+      "ar": "اطلب استشارة",
+      "fr": "Demander une consultation",
+      "nl": "Vraag een gesprek aan",
+      "sv": "Begär en konsultation"
+    },
+    "dg_cta": {
+      "en": "Enter Deal Gateway",
+      "ar": "ادخل بوابة الصفقات",
+      "fr": "Entrer dans Deal Gateway",
+      "nl": "Naar Deal Gateway",
+      "sv": "Till Deal Gateway"
+    },
+    "s1_t": {
+      "en": "Management Consultancy",
+      "ar": "الاستشارات الإدارية",
+      "fr": "Conseil en management",
+      "nl": "Managementadvies",
+      "sv": "Managementrådgivning"
+    },
+    "s1_d": {
+      "en": "We show where your business makes and loses money, and stop the leaks.",
+      "ar": "نكشف أين تربح شركتك وأين تخسر، ونوقف التسرّب.",
+      "fr": "Nous montrons où votre entreprise gagne et perd de l'argent, et stoppons les fuites.",
+      "nl": "We tonen waar uw onderneming geld verdient en verliest, en stoppen de lekken.",
+      "sv": "Vi visar var företaget tjänar och förlorar pengar, och stoppar läckorna."
+    },
+    "s1_l1": {
+      "en": "Business Health Check",
+      "ar": "فحص صحة الأعمال",
+      "fr": "Bilan de santé d'entreprise",
+      "nl": "Bedrijfsdoorlichting",
+      "sv": "Företagshälsokontroll"
+    },
+    "s1_l2": {
+      "en": "Cost control & risk management",
+      "ar": "ضبط التكاليف وإدارة المخاطر",
+      "fr": "Maîtrise des coûts et des risques",
+      "nl": "Kostenbeheersing en risicobeheer",
+      "sv": "Kostnadskontroll och riskhantering"
+    },
+    "s1_l3": {
+      "en": "Project management",
+      "ar": "إدارة المشاريع",
+      "fr": "Gestion de projet",
+      "nl": "Projectmanagement",
+      "sv": "Projektledning"
+    },
+    "s1_l4": {
+      "en": "Team coaching on the numbers",
+      "ar": "كوتشينغ الفرق على فهم الأرقام",
+      "fr": "Coaching des équipes sur les chiffres",
+      "nl": "Teamcoaching rond de cijfers",
+      "sv": "Teamcoachning kring siffrorna"
+    },
+    "s2_t": {
+      "en": "Hospitality Management",
+      "ar": "استشارات إدارة الضيافة",
+      "fr": "Gestion hôtelière et restauration",
+      "nl": "Horecamanagement",
+      "sv": "Hospitality Management"
+    },
+    "s2_d": {
+      "en": "Know your real profit from every dish and every branch, every month.",
+      "ar": "اعرف ربحك الحقيقي من كل طبق وكل فرع، كل شهر.",
+      "fr": "Connaissez votre vraie marge sur chaque plat et chaque établissement, chaque mois.",
+      "nl": "Ken uw echte winst per gerecht en per vestiging, elke maand.",
+      "sv": "Känn din verkliga vinst per rätt och per enhet, varje månad."
+    },
+    "s2_l1": {
+      "en": "Monthly management & profit review",
+      "ar": "مراجعة إدارية وربحية شهرية",
+      "fr": "Revue mensuelle de gestion et de rentabilité",
+      "nl": "Maandelijkse beheer- en winstanalyse",
+      "sv": "Månatlig genomgång av styrning och lönsamhet"
+    },
+    "s2_l2": {
+      "en": "Waste & inventory control",
+      "ar": "ضبط الهدر والمخزون",
+      "fr": "Maîtrise des pertes et des stocks",
+      "nl": "Beheersing van verspilling en voorraad",
+      "sv": "Kontroll av svinn och lager"
+    },
+    "s2_l3": {
+      "en": "POS, cash & bank reconciliation",
+      "ar": "مطابقة نقاط البيع والنقد والبنك",
+      "fr": "Rapprochement caisse, espèces et banque",
+      "nl": "Afstemming kassa, cash en bank",
+      "sv": "Avstämning av kassa, kontanter och bank"
+    },
+    "s2_l4": {
+      "en": "Menu & dish profitability",
+      "ar": "ربحية القائمة وكل طبق",
+      "fr": "Rentabilité de la carte",
+      "nl": "Rendabiliteit van het menu",
+      "sv": "Menyns lönsamhet"
+    },
+    "s3_t": {
+      "en": "Tax Services",
+      "ar": "الخدمات الضريبية",
+      "fr": "Services fiscaux",
+      "nl": "Fiscale diensten",
+      "sv": "Skattetjänster"
+    },
+    "s3_d": {
+      "en": "VAT, Excise Tax and Corporate Tax, handled by a Tax Agent approved by the Federal Tax Authority.",
+      "ar": "ضريبة القيمة المضافة والضريبة الانتقائية وضريبة الشركات، مع وكيل ضرائب معتمد لدى الهيئة الاتحادية للضرائب.",
+      "fr": "TVA, droits d'accise et impôt sur les sociétés, pris en charge par un agent fiscal agréé par l'Autorité fédérale des impôts.",
+      "nl": "Btw, accijnzen en vennootschapsbelasting, verzorgd door een belastingagent erkend door de Federale Belastingautoriteit.",
+      "sv": "Moms, punktskatt och bolagsskatt, hanterat av ett skatteombud godkänt av den federala skattemyndigheten."
+    },
+    "s3_l1": {
+      "en": "Registration & tax returns",
+      "ar": "التسجيل الضريبي والإقرارات",
+      "fr": "Immatriculation et déclarations",
+      "nl": "Registratie en aangiften",
+      "sv": "Registrering och deklarationer"
+    },
+    "s3_l2": {
+      "en": "Tax advisory",
+      "ar": "الاستشارات الضريبية",
+      "fr": "Conseil fiscal",
+      "nl": "Fiscaal advies",
+      "sv": "Skatterådgivning"
+    },
+    "s3_l3": {
+      "en": "Representation before the FTA",
+      "ar": "التمثيل أمام الهيئة الاتحادية للضرائب",
+      "fr": "Représentation auprès de la FTA",
+      "nl": "Vertegenwoordiging bij de FTA",
+      "sv": "Representation inför FTA"
+    },
+    "s3_l4": {
+      "en": "Accounts examination & certification",
+      "ar": "فحص الحسابات والتصديق عليها",
+      "fr": "Examen et certification des comptes",
+      "nl": "Onderzoek en certificering van rekeningen",
+      "sv": "Granskning och intygande av räkenskaper"
+    },
+    "s4_t": {
+      "en": "Deal Gateway",
+      "ar": "بوابة الصفقات",
+      "fr": "Deal Gateway",
+      "nl": "Deal Gateway",
+      "sv": "Deal Gateway"
+    },
+    "s4_d": {
+      "en": "Sell your business or buy one at the right value, in full confidence.",
+      "ar": "اعرض شركتك للبيع أو اشترِ شركة بالقيمة الصحيحة، وبسرّية تامة.",
+      "fr": "Vendez votre entreprise ou achetez-en une à sa juste valeur, en toute confidentialité.",
+      "nl": "Verkoop of koop een onderneming tegen de juiste waarde, volledig vertrouwelijk.",
+      "sv": "Sälj eller köp ett företag till rätt värde, helt konfidentiellt."
+    },
+    "s4_l1": {
+      "en": "Business valuation",
+      "ar": "تقييم الشركات",
+      "fr": "Évaluation d'entreprise",
+      "nl": "Bedrijfswaardering",
+      "sv": "Företagsvärdering"
+    },
+    "s4_l2": {
+      "en": "Preparing your business for sale",
+      "ar": "تجهيز الشركة للبيع",
+      "fr": "Préparation à la cession",
+      "nl": "Verkoopklaar maken",
+      "sv": "Säljberedskap"
+    },
+    "s4_l3": {
+      "en": "Confidential buyer–seller matching",
+      "ar": "ربط سرّي بين البائع والمشتري",
+      "fr": "Mise en relation confidentielle",
+      "nl": "Vertrouwelijke matching",
+      "sv": "Konfidentiell matchning"
+    },
+    "s4_l4": {
+      "en": "Support until the deal closes",
+      "ar": "مرافقة حتى إتمام الصفقة",
+      "fr": "Accompagnement jusqu'à la signature",
+      "nl": "Begeleiding tot de closing",
+      "sv": "Stöd fram till avslut"
+    },
+    "s5_t": {
+      "en": "Private Client Advisory",
+      "ar": "استشارات العملاء الخاصين",
+      "fr": "Conseil clients privés",
+      "nl": "Advies voor privécliënten",
+      "sv": "Rådgivning för privatkunder"
+    },
+    "s5_d": {
+      "en": "Advisory and coordination services for the best investment and an easy move to Dubai.",
+      "ar": "خدمات استشارية وتنسيقية لأفضل استثمار وانتقال سهل إلى دبي.",
+      "fr": "Des services de conseil et de coordination pour le meilleur investissement et une installation facile à Dubaï.",
+      "nl": "Advies- en coördinatiediensten voor de beste investering en een vlotte verhuis naar Dubai.",
+      "sv": "Rådgivning och samordning för den bästa investeringen och en enkel flytt till Dubai."
+    },
+    "s5_l1": {
+      "en": "Investment & real estate opportunity assessment",
+      "ar": "تقييم الفرص الاستثمارية والعقارية",
+      "fr": "Évaluation des opportunités d'investissement et immobilières",
+      "nl": "Beoordeling van investerings- en vastgoedkansen",
+      "sv": "Bedömning av investerings- och fastighetsmöjligheter"
+    },
+    "s5_l2": {
+      "en": "Relocation & settling-in planning",
+      "ar": "تخطيط الانتقال والاستقرار",
+      "fr": "Planification de l'installation",
+      "nl": "Planning van verhuis en installatie",
+      "sv": "Planering av flytt och etablering"
+    },
+    "s5_l3": {
+      "en": "Choosing trusted licensed providers",
+      "ar": "اختيار مقدّمي خدمات مرخّصين وموثوقين",
+      "fr": "Choix de prestataires agréés de confiance",
+      "nl": "Keuze van betrouwbare erkende dienstverleners",
+      "sv": "Val av betrodda licensierade leverantörer"
+    },
+    "s5_l4": {
+      "en": "One point of contact",
+      "ar": "محاور واحد لكل شيء",
+      "fr": "Un interlocuteur unique",
+      "nl": "Eén aanspreekpunt",
+      "sv": "En kontaktperson"
     }
   },
   "home_philosophy": {
@@ -1032,11 +1312,11 @@
       "nl": "Over Saida Afly"
     },
     "a_s": {
-      "en": "Founded by Saida Afly, finance expert and FTA Approved Tax Agent with over 15 years of experience. We guide business owners from understanding their numbers to their biggest decisions: growth, margin protection, tax compliance, valuation and exit.",
-      "ar": "أسستها سعيدة عفلي، الخبيرة المالية ووكيلة الضرائب المعتمدة، بخبرة تتجاوز 15 عامًا. نرافق أصحاب الأعمال من فهم أرقامهم إلى أكبر قراراتهم: النمو، وحماية الأرباح، والامتثال الضريبي، وتقييم الشركة وبيعها.",
-      "fr": "Fondée par Saida Afly, experte financière et agent fiscal agréé par la FTA, forte de plus de 15 ans d'expérience. Nous accompagnons les dirigeants de la compréhension de leurs chiffres jusqu'à leurs décisions majeures : croissance, protection des marges, conformité fiscale, évaluation et cession.",
-      "nl": "Opgericht door Saida Afly, financieel expert en door de FTA erkende belastingagent met meer dan 15 jaar ervaring. We begeleiden ondernemers van het begrijpen van hun cijfers tot hun grootste beslissingen: groei, margebescherming, fiscale compliance, waardering en verkoop.",
-      "sv": "Grundat av Saida Afly, finansexpert och av FTA godkänt skatteombud med över 15 års erfarenhet. Vi följer företagare från att förstå sina siffror till de största besluten: tillväxt, marginalskydd, skatteefterlevnad, värdering och försäljning."
+      "en": "Founded by Saida Afly, finance expert and FTA Approved Tax Agent with over 15 years of experience.",
+      "ar": "أسستها سعيدة عفلي، الخبيرة المالية ووكيلة الضرائب المعتمدة لدى الهيئة الاتحادية للضرائب، بخبرة تتجاوز 15 عامًا.",
+      "fr": "Fondée par Saida Afly, experte financière et agent fiscal agréé par la FTA, forte de plus de 15 ans d'expérience.",
+      "nl": "Opgericht door Saida Afly, financieel expert en door de FTA erkende belastingagent, met meer dan 15 jaar ervaring.",
+      "sv": "Grundat av Saida Afly, finansexpert och av FTA godkänt skatteombud med över 15 års erfarenhet."
     },
     "a_c1": {
       "en": "FTA Approved Tax Agent, United Arab Emirates",
@@ -1046,11 +1326,11 @@
       "sv": "Av FTA godkänt skatteombud, Förenade Arabemiraten"
     },
     "a_c2": {
-      "en": "15+ years in financial management, taxation, audit, financial control and governance",
-      "ar": "أكثر من 15 عامًا في الإدارة المالية والضرائب والتدقيق والرقابة المالية والحوكمة",
-      "sv": "15+ år inom ekonomistyrning, skatt, revision, finansiell kontroll och styrning",
-      "fr": "Plus de 15 ans en gestion financière, fiscalité, audit, contrôle financier et gouvernance",
-      "nl": "15+ jaar in financieel beheer, fiscaliteit, audit, financiële controle en governance"
+      "en": "15+ years in finance, tax and audit",
+      "ar": "أكثر من 15 عامًا في المالية والضرائب والتدقيق",
+      "fr": "Plus de 15 ans en finance, fiscalité et audit",
+      "nl": "Meer dan 15 jaar in financiën, fiscaliteit en audit",
+      "sv": "Över 15 år inom finans, skatt och revision"
     },
     "a_c3": {
       "en": "Serving clients across the GCC and North Africa",
@@ -1079,6 +1359,41 @@
       "sv": "Grundare",
       "fr": "Fondatrice",
       "nl": "Oprichter"
+    },
+    "a_p1": {
+      "en": "I’m Saida Afly, founder of SAI Business Gateway in Dubai. I hold a Doctor of Business Administration (DBA), a master’s degree in financial audit and a bachelor’s degree in accounting, and I’m an Approved Tax Agent with the UAE Federal Tax Authority.",
+      "ar": "أنا سعيدة عفلي، مؤسسة SAI Business Gateway في دبي. أحمل دكتوراه في إدارة الأعمال (DBA)، وماجستير في التدقيق المالي، وبكالوريوس في المحاسبة، وأنا وكيلة ضرائب معتمدة لدى الهيئة الاتحادية للضرائب في الإمارات.",
+      "fr": "Je suis Saida Afly, fondatrice de SAI Business Gateway à Dubaï. Je suis titulaire d’un doctorat en administration des affaires (DBA), d’un master en audit financier et d’une licence en comptabilité, et je suis agent fiscal agréé auprès de l’Autorité fédérale des impôts des Émirats.",
+      "nl": "Ik ben Saida Afly, oprichter van SAI Business Gateway in Dubai. Ik heb een doctoraat in bedrijfskunde (DBA), een master in financiële audit en een bachelor in boekhouding, en ik ben erkend belastingagent bij de Federale Belastingautoriteit van de VAE.",
+      "sv": "Jag heter Saida Afly och är grundare av SAI Business Gateway i Dubai. Jag har en doktorsexamen i företagsekonomi (DBA), en masterexamen i finansiell revision och en kandidatexamen i redovisning, och jag är godkänt skatteombud hos Förenade Arabemiratens federala skattemyndighet."
+    },
+    "a_p2": {
+      "en": "I started my career in accounting, moved into audit, and then took on management and control responsibilities in different companies over more than 15 years.",
+      "ar": "بدأت مسيرتي في المحاسبة، ثم انتقلت إلى التدقيق، ثم توليت مسؤوليات إدارية ورقابية في شركات مختلفة، على مدى أكثر من 15 عامًا.",
+      "fr": "J’ai commencé ma carrière en comptabilité, puis en audit, avant d’assumer des responsabilités de direction et de contrôle dans différentes entreprises, pendant plus de 15 ans.",
+      "nl": "Ik begon mijn loopbaan in de boekhouding, stapte daarna over naar audit en nam vervolgens management- en controleverantwoordelijkheden op in verschillende ondernemingen, gedurende meer dan 15 jaar.",
+      "sv": "Jag började min karriär inom redovisning, gick vidare till revision och tog sedan på mig lednings- och kontrollansvar i olika företag under mer än 15 år."
+    },
+    "a_p3": {
+      "en": "External audit gave me a close look at how companies work and the challenges business owners face, from organising day-to-day operations and clarifying responsibilities to controlling costs and strengthening internal controls. In my management and advisory roles, I’ve worked with companies to address those challenges in ways that fit how they operate.",
+      "ar": "منحني التدقيق الخارجي نظرة قريبة على طريقة عمل الشركات والتحديات التي يواجهها أصحابها: من تنظيم العمل اليومي وتوضيح المسؤوليات، إلى ضبط التكاليف وتقوية الرقابة الداخلية. وفي مناصبي الإدارية والاستشارية، عملت مع الشركات على معالجة هذه التحديات بطرق تناسب طريقة عملها.",
+      "fr": "L’audit externe m’a permis d’observer de près le fonctionnement des entreprises et les défis de leurs dirigeants : organiser le quotidien, clarifier les responsabilités, maîtriser les coûts et renforcer le contrôle interne. Dans mes fonctions de direction et de conseil, j’ai aidé les entreprises à relever ces défis d’une manière adaptée à leur fonctionnement.",
+      "nl": "Externe audit gaf me een goed zicht op hoe ondernemingen werken en op de uitdagingen van ondernemers: de dagelijkse werking organiseren, verantwoordelijkheden verduidelijken, kosten beheersen en de interne controle versterken. In mijn management- en adviesfuncties heb ik ondernemingen geholpen die uitdagingen aan te pakken op een manier die bij hun werking past.",
+      "sv": "Den externa revisionen gav mig en nära inblick i hur företag fungerar och vilka utmaningar ägarna möter: att organisera den dagliga verksamheten, tydliggöra ansvar, kontrollera kostnader och stärka den interna kontrollen. I mina chefs- och rådgivningsroller har jag hjälpt företag att hantera dessa utmaningar på ett sätt som passar deras verksamhet."
+    },
+    "a_p4": {
+      "en": "I founded SAI Business Gateway to bring that experience to business owners. Through my management consulting work, I help clients set priorities, improve operations, strengthen cost controls and manage risk. I also provide UAE tax advisory services.",
+      "ar": "أسست SAI Business Gateway لأضع هذه الخبرة في خدمة أصحاب الأعمال. من خلال الاستشارات الإدارية، أساعد عملائي على تحديد أولوياتهم، وتحسين عملياتهم، وتقوية ضبط التكاليف، وإدارة المخاطر. كما أقدّم الاستشارات الضريبية في الإمارات.",
+      "fr": "J’ai fondé SAI Business Gateway pour mettre cette expérience au service des dirigeants. Grâce au conseil en management, j’aide mes clients à fixer leurs priorités, améliorer leurs opérations, renforcer la maîtrise des coûts et gérer les risques. Je propose également du conseil fiscal aux Émirats.",
+      "nl": "Ik richtte SAI Business Gateway op om die ervaring ten dienste te stellen van ondernemers. Met managementadvies help ik cliënten prioriteiten te stellen, hun werking te verbeteren, kosten beter te beheersen en risico's te beheren. Daarnaast bied ik fiscaal advies in de VAE.",
+      "sv": "Jag grundade SAI Business Gateway för att ge företagare tillgång till den erfarenheten. Genom managementrådgivning hjälper jag kunder att sätta prioriteringar, förbättra verksamheten, stärka kostnadskontrollen och hantera risker. Jag erbjuder också skatterådgivning i Förenade Arabemiraten."
+    },
+    "a_c0": {
+      "en": "DBA, master’s in financial audit and bachelor’s in accounting",
+      "ar": "دكتوراه في إدارة الأعمال (DBA)، وماجستير في التدقيق المالي، وبكالوريوس في المحاسبة",
+      "fr": "DBA, master en audit financier et licence en comptabilité",
+      "nl": "DBA, master in financiële audit en bachelor in boekhouding",
+      "sv": "DBA, master i finansiell revision och kandidatexamen i redovisning"
     }
   },
   "home_insights": {
@@ -1120,46 +1435,46 @@
       "nl": "Contact"
     },
     "c_t": {
-      "en": "Begin a Confidential Conversation",
-      "ar": "ابدأ حديثًا سرّيًا",
-      "sv": "Inled ett konfidentiellt samtal",
-      "fr": "Engagez une conversation confidentielle",
-      "nl": "Begin een vertrouwelijk gesprek"
+      "en": "Let's talk",
+      "ar": "لنتحدث",
+      "fr": "Parlons-en",
+      "nl": "Laten we praten",
+      "sv": "Låt oss prata"
     },
     "c_s": {
-      "en": "Choose the path that fits your needs, or contact us directly.",
-      "ar": "اختر المسار المناسب لاحتياجاتك، أو تواصل معنا مباشرة.",
-      "fr": "Choisissez le parcours adapté à vos besoins, ou contactez-nous directement.",
-      "nl": "Kies het traject dat bij u past, of neem rechtstreeks contact op.",
-      "sv": "Välj det alternativ som passar dig, eller kontakta oss direkt."
+      "en": "Book a private consultation, or contact us directly.",
+      "ar": "احجز استشارة خاصة، أو تواصل معنا مباشرة.",
+      "fr": "Réservez une consultation privée, ou contactez-nous directement.",
+      "nl": "Boek een privégesprek, of neem rechtstreeks contact op.",
+      "sv": "Boka en privat konsultation, eller kontakta oss direkt."
     },
     "path1": {
-      "en": "Management & Tax Consultancy",
-      "ar": "الاستشارات الإدارية والضريبية",
-      "fr": "Conseil en management et fiscalité",
-      "nl": "Management- en fiscaal advies",
-      "sv": "Management- och skatterådgivning"
+      "en": "Book a private consultation",
+      "ar": "احجز استشارة خاصة",
+      "fr": "Réserver une consultation privée",
+      "nl": "Boek een privégesprek",
+      "sv": "Boka en privat konsultation"
     },
     "path1d": {
-      "en": "Consultancy, restaurants, tax and business brokerage",
-      "ar": "الاستشارات والمطاعم والضرائب والوساطة في بيع الشركات",
-      "fr": "Conseil, restauration, fiscalité et cession d'entreprises",
-      "nl": "Advies, horeca, fiscaliteit en bedrijfsoverdracht",
-      "sv": "Rådgivning, restauranger, skatt och företagsförmedling"
+      "en": "Management, hospitality, tax or private clients",
+      "ar": "الاستشارات الإدارية أو الضيافة أو الضرائب أو العملاء الخاصين",
+      "fr": "Management, hôtellerie, fiscalité ou clients privés",
+      "nl": "Management, horeca, fiscaliteit of privécliënten",
+      "sv": "Management, hospitality, skatt eller privatkunder"
     },
     "path2": {
-      "en": "Investment Advisory",
-      "ar": "استشارات الاستثمار",
-      "fr": "Conseil en investissement",
-      "nl": "Investeringsadvies",
-      "sv": "Investeringsrådgivning"
+      "en": "Deal Gateway",
+      "ar": "بوابة الصفقات",
+      "fr": "Deal Gateway",
+      "nl": "Deal Gateway",
+      "sv": "Deal Gateway"
     },
     "path2d": {
-      "en": "Real estate and business investment decisions",
-      "ar": "قرارات الاستثمار في العقار والأعمال",
-      "fr": "Décisions d'investissement immobilier et d'entreprise",
-      "nl": "Investeringsbeslissingen in vastgoed en ondernemingen",
-      "sv": "Investeringsbeslut i fastigheter och företag"
+      "en": "Sell or buy a business confidentially",
+      "ar": "بيع شركة أو شراؤها بسرّية",
+      "fr": "Vendre ou acheter une entreprise en toute confidentialité",
+      "nl": "Een onderneming vertrouwelijk verkopen of kopen",
+      "sv": "Sälj eller köp ett företag konfidentiellt"
     },
     "path3": {
       "en": "Private Client Advisory",
@@ -1822,25 +2137,25 @@
   },
   "page_brokerage": {
     "br_eye": {
-      "en": "Business Brokerage",
-      "ar": "الوساطة التجارية",
-      "fr": "Cession d'entreprises",
-      "nl": "Bedrijfsoverdracht",
-      "sv": "Företagsförmedling"
+      "en": "Deal Gateway",
+      "ar": "بوابة الصفقات",
+      "fr": "Deal Gateway",
+      "nl": "Deal Gateway",
+      "sv": "Deal Gateway"
     },
     "br_t": {
-      "en": "Business Brokerage & Valuation",
-      "ar": "الوساطة في بيع الشركات وتقييمها",
-      "fr": "Cession et évaluation d'entreprises",
-      "nl": "Bedrijfsoverdracht en waardering",
-      "sv": "Företagsförmedling och värdering"
+      "en": "Buy and sell businesses, confidentially",
+      "ar": "بيع الشركات وشراؤها بسرّية",
+      "fr": "Acheter et vendre des entreprises, en toute confidentialité",
+      "nl": "Ondernemingen kopen en verkopen, vertrouwelijk",
+      "sv": "Köp och sälj företag, konfidentiellt"
     },
     "br_s": {
-      "en": "Sell your business at the right value, or buy one with clear numbers, with discretion at every step.",
-      "ar": "بِع شركتك بالقيمة الصحيحة، أو اشترِ شركة بأرقام واضحة، بتكتّم في كل خطوة.",
-      "fr": "Vendez votre entreprise à sa juste valeur, ou achetez-en une avec des chiffres clairs, en toute discrétion.",
-      "nl": "Verkoop uw onderneming tegen de juiste waarde, of koop er een met heldere cijfers, discreet bij elke stap.",
-      "sv": "Sälj ditt företag till rätt värde eller köp ett med tydliga siffror, diskret i varje steg."
+      "en": "We value, prepare and connect, and no name is published without your approval.",
+      "ar": "نقيّم ونجهّز ونربط الطرفين، ولا يُنشر أي اسم دون موافقتك.",
+      "fr": "Nous évaluons, préparons et mettons en relation, sans publier aucun nom sans votre accord.",
+      "nl": "We waarderen, bereiden voor en brengen samen, zonder ooit een naam te publiceren zonder uw toestemming.",
+      "sv": "Vi värderar, förbereder och kopplar ihop, och inget namn publiceras utan ditt godkännande."
     },
     "br_cta": {
       "en": "Start a confidential conversation",

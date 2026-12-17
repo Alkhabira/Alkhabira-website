@@ -26,3 +26,37 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "SAMEORIGIN"
+
+# Simplified site (Dec 2026): service pages merged into the homepage
+[[redirects]]
+  from = "/advisory.html"
+  to = "/#svc-management"
+  status = 301
+[[redirects]]
+  from = "/business-health-check.html"
+  to = "/#svc-management"
+  status = 301
+[[redirects]]
+  from = "/restaurants.html"
+  to = "/#svc-hospitality"
+  status = 301
+[[redirects]]
+  from = "/tax.html"
+  to = "/#svc-tax"
+  status = 301
+[[redirects]]
+  from = "/investment.html"
+  to = "/#svc-private"
+  status = 301
+[[redirects]]
+  from = "/concierge.html"
+  to = "/#svc-private"
+  status = 301
+[[redirects]]
+  from = "/insights.html"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/article.html"
+  to = "/"
+  status = 301

@@ -197,12 +197,8 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
     <a href="index.html" class="logo" aria-label="Saida Afly Business Gateway"><img class="mark" src="img/logo-mark.png" alt="" width="92" height="46" onload="window.fitNav&&fitNav()"><span class="logo-t"><b>SAIDA AFLY</b><span>BUSINESS GATEWAY</span></span></a>
     <nav class="nav" aria-label="Main">
       <a href="index.html"${cur("home")} data-i="nav_home">Home</a>
-      <a href="advisory.html"${cur("advisory")||cur("health")} data-i="nav_s_services">Consultancy</a>
-      <a href="restaurants.html"${cur("restaurants")} data-i="nav_s_rest">Restaurants</a>
-      <a href="tax.html"${cur("tax")} data-i="nav_s_tax">Tax</a>
-      <a href="brokerage.html"${cur("brokerage")} data-i="nav_s_broker">Brokerage</a>
-      <a href="investment.html"${cur("investment")||cur("concierge")} data-i="nav_s_private">Private Clients</a>
-      <a href="insights.html"${cur("insights")} data-i="nav_insights">Insights</a>
+      <a href="index.html#services" data-i="nav_s_all">Services</a>
+      <a href="brokerage.html"${cur("brokerage")} data-i="nav_s_market">Deal Gateway</a>
       <a href="${home}#contact" data-i="nav_contact">Contact</a>
     </nav>
     <div class="hd-r">
@@ -212,8 +208,7 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
     </div></div>
     <div class="mnav" id="mnav">
       <a href="index.html" data-i="nav_home">Home</a>
-      <a href="advisory.html" data-i="nav_services">Management Consultancy</a><a href="business-health-check.html" data-i="nav_health">Business Health Check</a><a href="restaurants.html" data-i="dd_p4">Restaurant & Hospitality Consultancy</a><a href="tax.html" data-i="dd_p5">Tax Services</a><a href="brokerage.html" data-i="dd_p6">Business Brokerage & Valuation</a><a href="investment.html" data-i="nav_invest">Investment & Real Estate Advisory</a><a href="concierge.html" data-i="nav_concierge">Relocation & Private Client Advisory</a>
-      <a href="insights.html" data-i="nav_insights">Insights</a><a href="${home}#contact" data-i="nav_contact">Contact</a>
+      <a href="index.html#services" data-i="nav_s_all">Services</a><a href="brokerage.html" data-i="nav_s_market">Deal Gateway</a><a href="${home}#contact" data-i="nav_contact">Contact</a>
       <button type="button" class="btn btn-blush" style="margin-top:10px" data-open="consultation" data-i="hd_cta">Book a Private Consultation</button>
     </div></div>`;
   document.body.prepend(hd);
@@ -228,8 +223,7 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
       <div><a href="index.html" class="logo ft-brand" aria-label="Saida Afly Business Gateway"><img class="mark" src="img/logo-mark.png" alt="" width="92" height="46"><span class="logo-t"><b>SAIDA AFLY</b><span>BUSINESS GATEWAY</span></span></a>
         <p style="margin:20px 0 0;max-width:340px" data-i="ft_desc">Premium business advisory and private client services in Dubai, combining professional expertise with personal attention.</p>
         <div class="social"><a href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener" aria-label="WhatsApp">${WA_SVG}</a>${li}<a href="mailto:${CONFIG.email}" aria-label="Email">${ico("doc",18)}</a></div></div>
-      <div><h4 data-i="ft_nav">Navigate</h4><ul><li><a href="index.html" data-i="nav_home">Home</a></li><li><a href="insights.html" data-i="nav_insights">Insights</a></li><li><a href="${home}#contact" data-i="nav_contact">Contact</a></li></ul></div>
-      <div><h4 data-i="ft_services">Services</h4><ul><li><a href="advisory.html" data-i="dd_p1">Management Consultancy</a></li><li><a href="business-health-check.html" data-i="nav_health">Business Health Check</a></li><li><a href="restaurants.html" data-i="dd_p4">Restaurant & Hospitality Consultancy</a></li><li><a href="tax.html" data-i="dd_p5">Tax Services</a></li><li><a href="brokerage.html" data-i="dd_p6">Business Brokerage & Valuation</a></li><li><a href="investment.html" data-i="dd_p2">Investment & Real Estate Advisory</a></li><li><a href="concierge.html" data-i="dd_p3">Relocation & Private Client Advisory</a></li></ul></div>
+      <div><h4 data-i="ft_services">Services</h4><ul><li><a href="index.html#svc-management" data-i="s1_t">Management Consultancy</a></li><li><a href="index.html#svc-hospitality" data-i="s2_t">Hospitality Management</a></li><li><a href="index.html#svc-tax" data-i="s3_t">Tax Services</a></li><li><a href="brokerage.html" data-i="s4_t">Deal Gateway</a></li><li><a href="index.html#svc-private" data-i="s5_t">Private Client Advisory</a></li></ul></div>
       <div><h4 data-i="ft_contact">Contact</h4><ul><li><a href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener" dir="ltr">${CONFIG.whatsappDisplay}</a></li><li><a href="mailto:${CONFIG.email}">${CONFIG.email}</a></li><li data-i="city">Dubai, United Arab Emirates</li></ul></div>
     </div>
     <p class="ft-disc" data-i="ft_disc">Saida Afly Business Gateway provides advisory, introduction and coordination services. Regulated activities — including real estate brokerage, investment management and medical services — are carried out by appropriately licensed providers. Nothing on this website constitutes investment advice or a guarantee of any return.</p>
@@ -402,3 +396,5 @@ async function init(){
   window.SAB_READY=true;document.dispatchEvent(new Event("sab:ready"));
 }
 document.addEventListener("DOMContentLoaded",init);
+/* open a service row when its link (#svc-…) is followed */
+(function(){function op(){var h=location.hash;if(!h||h.indexOf("#svc-")!==0)return;var d=document.getElementById(h.slice(1));if(d&&d.tagName==="DETAILS"){d.open=true;setTimeout(function(){d.scrollIntoView({behavior:"smooth",block:"center"})},60)}}addEventListener("hashchange",op);document.addEventListener("DOMContentLoaded",op);})();

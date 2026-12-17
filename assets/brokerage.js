@@ -39,7 +39,7 @@ s_sector:"Business activity",s_emirate:"Emirate",s_year:"Year founded",s_rev:"An
 b_sector:"Activity you are looking for",b_emirate:"Preferred emirate",b_budget:"Budget",b_size:"Business size",b_deal:"Type of deal",b_when:"When do you want to buy?",b_notes:"Specific requirements",b_pub:"Publish my request anonymously on this page after review",
 c_t:"Your contact details (kept confidential)",c_name:"Full name",c_email:"Email",c_phone:"Phone / WhatsApp",c_consent:"I agree to SAI's confidentiality policy and to being contacted about this request.",opt:"optional",choose:"Select…",send:"Send to SAI",sending:"Sending…",req:"Please complete the highlighted fields.",err:"Something went wrong. Please try again, or contact us on WhatsApp.",ok_t:"Thank you. Your request has reached SAI.",ok_s:"We will review it and contact you within two working days. Nothing is published without your approval.",again:"Send another request",
 in_t:"Express interest",in_s:"Your details go to SAI only. We will contact you and, where appropriate, introduce you to the other party.",in_role:"I am",in_msg:"Message",close:"Close"},
-ar:{mk_eye:"سوق الأعمال",mk_t:"بِع شركتك أو اشترِ شركة، بسرّية تامة.",mk_s:"أرسل بيانات شركتك أو طلبك. تراجع SAI كل طلب، ولا تُنشر إلا ملخصات بلا أسماء.",sell:"أريد بيع شركتي",buy:"أريد شراء شركة",
+ar:{mk_eye:"سوق الأعمال",mk_t:"اعرض شركتك للبيع أو اشترِ شركة، بسرّية تامة.",mk_s:"أرسل بيانات شركتك أو طلبك. تراجع SAI كل طلب، ولا تُنشر إلا ملخصات بلا أسماء.",sell:"أريد بيع شركتي",buy:"أريد شراء شركة",
 how_t:"كيف تتم العملية",st:[["تعبئة نموذج قصير","البائع يصف شركته، والمشتري يصف ما يبحث عنه."],["مراجعة SAI","يصل كل طلب إلى SAI أولًا، ولا يُنشر شيء تلقائيًا."],["نشر بدون أسماء","بعد الموافقة، يظهر ملخص على هذه الصفحة بلا أسماء ولا تفاصيل تكشف الهوية."],["نربط الطرفين","يتواصل المهتمون مع SAI، ولا نعرّف الطرفين على بعضهما إلا بموافقتهما."]],
 pol_t:"سياسة السرّية",pol:["تراجع SAI كل عرض وطلب وتوافق عليه قبل نشره.","لا تُنشر أبدًا أسماء الشركات ولا أسماء الملّاك ولا بيانات التواصل.","يتم كل تواصل بين البائع والمشتري عن طريق SAI فقط.","تُستخدم معلوماتك فقط لإيجاد الطرف المناسب، ولا تُباع ولا تُشارك دون موافقتك."],
 sr_eye:"قبل عرض شركتك",sr_t:"تجهيز الشركة للبيع: تقييم شركتك وتجهيزها قبل البيع",sr_s:"الشركة المقيّمة والمرتّبة تُباع أسرع وبسعر أفضل.",sr:[["التقييم","نحسب القيمة الحقيقية للشركة بناءً على أرباحها وأصولها وسوقها."],["الترتيب والتنظيف","نرتّب الحسابات، ونصحّح الأرقام، ونسدّ الثغرات الضريبية، ونفصل المصاريف الشخصية عن مصاريف الشركة."],["ملف البيع","نجهّز ملخصًا احترافيًا للشركة، جاهزًا لأسئلة المشتري."]],sr_cta:"جهّز شركتي للبيع",
@@ -130,9 +130,7 @@ function render(){
   const sale=(LISTINGS.for_sale||[]).filter(x=>x&&x.published!==false),want=(LISTINGS.wanted||[]).filter(x=>x&&x.published!==false);
   root.innerHTML=`
 <section class="sec mk-intro"><div class="wrap">
-  <div class="head"><span class="eyebrow">${esc(t("mk_eye"))}</span><h2 class="h2">${esc(t("mk_t"))}</h2><p class="lead">${esc(t("mk_s"))}</p></div>
-  <div class="mk-cta"><a class="btn btn-blush" href="#mk-forms" data-go="sell"><span>${esc(t("sell"))}</span>${ARR}</a><a class="btn btn-line" href="#mk-forms" data-go="buy"><span>${esc(t("buy"))}</span>${ARR}</a></div>
-  <h3 class="h3 mk-h">${esc(t("how_t"))}</h3>
+  <h3 class="h3 mk-h" style="margin-top:0!important">${esc(t("how_t"))}</h3>
   <ol class="mk-steps">${t("st").map((s,i)=>`<li><span>${i+1}</span><b>${esc(s[0])}</b><p>${esc(s[1])}</p></li>`).join("")}</ol>
   <div class="mk-pol"><h3 class="h3">${esc(t("pol_t"))}</h3><ul>${t("pol").map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>
 </div></section>
@@ -146,7 +144,7 @@ function render(){
   <div class="mk-tabs" role="tablist"><button type="button" role="tab" aria-selected="${st.tab==="sale"}" data-tab="sale">${esc(t("tab_sale"))} <i>${sale.length}</i></button><button type="button" role="tab" aria-selected="${st.tab==="buy"}" data-tab="buy">${esc(t("tab_buy"))} <i>${want.length}</i></button></div>
   <div class="mk-cards">${st.tab==="sale"?(sale.length?sale.map(x=>card(x,"sale")).join(""):`<p class="mk-empty">${esc(t("empty_sale"))}</p>`):(want.length?want.map(x=>card(x,"buy")).join(""):`<p class="mk-empty">${esc(t("empty_buy"))}</p>`)}</div>
 </div></section>
-<section class="sec mk-fs" id="mk-forms"><div class="wrap narrow">
+<section class="sec mk-fs" id="mk-forms"><div class="wrap">
   <div class="head"><span class="eyebrow">${esc(t("fm_eye"))}</span><h2 class="h2">${esc(t("fm_t"))}</h2></div>
   <div class="mk-tabs" role="tablist"><button type="button" role="tab" aria-selected="${st.form==="sell"}" data-form="sell">${esc(t("sell"))}</button><button type="button" role="tab" aria-selected="${st.form==="buy"}" data-form="buy">${esc(t("buy"))}</button></div>
   <div class="mk-box">${st.sent[st.form]?done(st.form):(st.form==="sell"?sellForm():buyForm())}</div>
