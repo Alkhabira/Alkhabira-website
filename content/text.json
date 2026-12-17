@@ -1422,6 +1422,13 @@
       "fr": "DBA, master en audit financier et licence en comptabilité",
       "nl": "DBA, master in financiële audit en bachelor in boekhouding",
       "sv": "DBA, master i finansiell revision och kandidatexamen i redovisning"
+    },
+    "a_reach": {
+      "en": "In the UAE, we visit you on site; outside the UAE, we work with you over Zoom.",
+      "ar": "داخل الإمارات نزورك في موقعك، وخارجها نعمل معك عبر اجتماعات Zoom.",
+      "fr": "Aux Émirats, nous venons sur place ; à l’étranger, nous travaillons avec vous sur Zoom.",
+      "nl": "In de VAE komen we bij u ter plaatse; daarbuiten werken we met u via Zoom.",
+      "sv": "I Förenade Arabemiraten besöker vi dig på plats; utanför arbetar vi med dig via Zoom."
     }
   },
   "home_insights": {

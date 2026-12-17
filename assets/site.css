@@ -1342,3 +1342,5 @@ html body .ft .ft-grid a:hover{color:#5A0F6E!important}
  .sp-band{flex-direction:column;align-items:flex-start;padding:28px 22px}
  .sp-others{grid-template-columns:minmax(0,1fr)}
 }
+html body .hm-story .hm-reach{display:flex!important;align-items:center;gap:9px;text-align:start!important;margin-top:14px!important;padding:11px 15px!important;border-radius:12px;background:#F8F1F9;border-inline-start:3px solid #9B3D8F;color:#4A1A57!important;font-weight:500!important}
+html body .hm-story .hm-reach svg{flex:none;color:#9B3D8F}
