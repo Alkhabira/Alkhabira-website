@@ -1217,3 +1217,45 @@ html[lang=ar] .sb-l li{font-size:15px}
 @media (min-width:961px){.sb.rev{grid-template-columns:420px minmax(0,1fr)}}
 .conf-note{display:flex;align-items:center;gap:6px;margin:-6px 0 0!important;font-size:11.5px!important;color:#8A8A8A!important;letter-spacing:.01em}
 .conf-note svg{flex:none;opacity:.8}
+
+/* contact: compact, no empty space; WhatsApp: icon only */
+#contact .head{margin-bottom:22px!important}
+.contact{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)!important;gap:22px!important;align-items:start!important}
+.paths{align-content:start!important}
+.path{padding:18px 22px!important;min-height:0!important}
+.path b{font-size:16px!important}
+.c-card{padding:24px 28px!important}
+.c-card .h3{margin-bottom:8px!important;font-size:18px!important}
+.c-row{padding:12px 0!important}
+@media (max-width:860px){.contact{grid-template-columns:1fr!important}}
+.wa{width:56px!important;height:56px!important;padding:0!important;justify-content:center!important;gap:0!important;border-radius:50%!important}
+.wa span{display:none!important}
+.wa svg{width:28px!important;height:28px!important}
+.contact{align-items:center!important}
+.c-left .head{margin-bottom:18px!important}
+
+/* ===== footer: one calm dark band (Dec 2026) ===== */
+.ft{background:linear-gradient(160deg,#3C0A4C 0%,#2A0736 100%)!important;color:#fff!important;padding:44px 0 22px!important;margin-top:26px!important;border:0!important}
+.ft .wrap{background:transparent!important;border:0!important;box-shadow:none!important}
+.ft .ft-top{display:none!important}
+.ft .ft-grid{border:0!important;border-radius:0!important;margin:0!important;padding:0 0 28px!important;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr)!important;gap:40px!important;border-bottom:1px solid rgba(255,255,255,.12)!important}
+.ft .ft-grid>div{padding:0!important;border:0!important}
+.ft .ft-grid>div+div{border:0!important}
+.ft .ft-grid p,.ft .ft-grid li,.ft .ft-grid a{color:rgba(255,255,255,.78)!important;font-size:14px!important;text-shadow:none!important}
+.ft .ft-grid a:hover{color:#fff!important}
+.ft h4{color:#E7C98A!important;font-size:11.5px!important;letter-spacing:.16em!important;margin:0 0 14px!important}
+.ft .ft-grid ul{gap:9px!important}
+.ft .logo-t b,.ft .logo-t span{color:#fff!important}
+.ft .logo .mark{filter:brightness(0) invert(1);opacity:.95}
+.ft .social a{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.18)!important;color:#fff!important}
+.ft .ft-disc{color:rgba(255,255,255,.5)!important;font-size:11.5px!important;line-height:1.6!important;margin:18px 0 0!important;max-width:980px}
+.ft .ft-bot{border-top:0!important;padding-top:12px!important;color:rgba(255,255,255,.55)!important;font-size:12px!important}
+.ft .ft-bot a{color:rgba(255,255,255,.7)!important}
+@media (max-width:860px){.ft .ft-grid{grid-template-columns:1fr!important;gap:24px!important}.ft .ft-grid>div+div{border-top:0!important;padding-top:0!important}}
+html body .ft h4{color:#E7C98A!important}
+html body .ft p,html body .ft li,html body .ft a,html body .ft span,html body .ft small{color:rgba(255,255,255,.8)!important}
+html body .ft .ft-disc,html body .ft .ft-bot,html body .ft .ft-bot span{color:rgba(255,255,255,.5)!important}
+html body .ft .social a{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.22)!important;color:#fff!important}
+html body .ft .social a svg{color:#fff!important}
+html body .ft .logo-t b,html body .ft .logo-t span{color:#fff!important}
+html body .ft .social a,html body .ft .social a *{color:#fff!important}
