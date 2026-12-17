@@ -1520,3 +1520,15 @@ html[lang=ar] body .prose p,html[lang=ar] body .prose li{hyphens:manual;-webkit-
 }
 html:not([lang=ar]) body .prose p,html:not([lang=ar]) body .prose li{hyphens:auto!important;-webkit-hyphens:auto!important}
 @media (max-width:760px){html body .phero.simple{padding-bottom:18px!important}}
+/* reach line: own row, aligned with the credentials */
+html body .hero-me .hm-reach{display:flex!important;align-items:center;gap:10px;margin:16px 0 0!important;padding:11px 14px!important;border-radius:12px!important;border:1px solid #E8D9EE!important;border-inline-start:1px solid #E8D9EE!important;background:#fff!important;color:#4A1A57!important;font-size:13.5px!important;font-weight:600!important;line-height:1.5!important;text-align:start!important;box-shadow:0 6px 16px -12px rgba(90,15,110,.35)}
+html body .hero-me .hm-reach svg{flex:none;color:#9B3D8F;width:16px;height:16px}
+html body .hero-me .hm-reach span{font-size:inherit!important;color:inherit!important;font-weight:inherit!important}
+html body .hero-me .hm-reach+.hm-creds{margin-top:8px!important}
+@media (max-width:760px){html body .hero-me .hm-reach{font-size:12.5px!important;padding:9px 12px!important;margin-top:12px!important}}
+html body .hero-me p.hm-reach,html[lang] body .hero-me p.hm-reach{font-size:13.5px!important;font-weight:600!important;line-height:1.5!important}
+@media (max-width:760px){html body .hero-me p.hm-reach,html[lang] body .hero-me p.hm-reach{font-size:12.5px!important;padding:9px 12px!important}}
+#about p.hm-reach{font-size:13.5px!important}
+@media (max-width:760px){#about p.hm-reach{font-size:12.5px!important}
+ #about .cta,#about .hm-cta{display:flex!important;justify-content:center!important}
+ #about [data-open="consultation"]{margin-inline:auto!important}}
