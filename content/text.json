@@ -15,25 +15,25 @@
       "nl": "Over ons"
     },
     "nav_services": {
-      "en": "Financial & Tax Services",
-      "ar": "الخدمات المالية والضريبية",
-      "sv": "Finansiella tjänster och skattetjänster",
-      "fr": "Services financiers et fiscaux",
-      "nl": "Financiële en fiscale diensten"
+      "en": "Management Consultancy",
+      "ar": "الاستشارات الإدارية",
+      "fr": "Conseil en management",
+      "nl": "Managementadvies",
+      "sv": "Managementrådgivning"
     },
     "nav_invest": {
-      "en": "Investment Opportunities",
-      "ar": "فرص الاستثمار",
-      "sv": "Investeringsmöjligheter",
-      "fr": "Opportunités d'investissement",
-      "nl": "Investeringsmogelijkheden"
+      "en": "Investment & Real Estate Advisory",
+      "ar": "استشارات الاستثمار والعقار",
+      "fr": "Conseil en investissement et immobilier",
+      "nl": "Investerings- en vastgoedadvies",
+      "sv": "Investerings- och fastighetsrådgivning"
     },
     "nav_concierge": {
-      "en": "Private Concierge",
-      "ar": "الكونسيرج الخاص",
-      "sv": "Privat concierge",
-      "fr": "Conciergerie privée",
-      "nl": "Private concierge"
+      "en": "Relocation & Private Client Advisory",
+      "ar": "استشارات الانتقال والعملاء الخاصين",
+      "fr": "Conseil installation et clients privés",
+      "nl": "Advies voor verhuis en privécliënten",
+      "sv": "Rådgivning för flytt och privatkunder"
     },
     "nav_insights": {
       "en": "Insights",
@@ -50,46 +50,46 @@
       "nl": "Contact"
     },
     "dd_p1": {
-      "en": "Financial & Tax Services",
-      "ar": "الخدمات المالية والضريبية",
-      "sv": "Finansiella tjänster och skattetjänster",
-      "fr": "Services financiers et fiscaux",
-      "nl": "Financiële en fiscale diensten"
+      "en": "Management Consultancy",
+      "ar": "الاستشارات الإدارية",
+      "fr": "Conseil en management",
+      "nl": "Managementadvies",
+      "sv": "Managementrådgivning"
     },
     "dd_p1d": {
-      "en": "Tax, governance, reporting & corporate services",
-      "ar": "الضرائب والحوكمة والتقارير والخدمات المؤسسية",
-      "sv": "Skatt, styrning, rapportering och företagstjänster",
-      "fr": "Fiscalité, gouvernance, reporting et services aux entreprises",
-      "nl": "Fiscaliteit, governance, rapportering en vennootschapsdiensten"
+      "en": "Health checks, cost control, coaching & project management",
+      "ar": "فحص الأعمال وضبط التكاليف والكوتشينغ وإدارة المشاريع",
+      "fr": "Bilans, maîtrise des coûts, coaching et gestion de projet",
+      "nl": "Doorlichting, kostenbeheersing, coaching en projectmanagement",
+      "sv": "Hälsokontroller, kostnadskontroll, coachning och projektledning"
     },
     "dd_p2": {
-      "en": "Investment & Real Estate",
-      "ar": "الاستثمار والعقارات",
-      "sv": "Investeringar och fastigheter",
-      "fr": "Investissement et immobilier",
-      "nl": "Investeringen en vastgoed"
+      "en": "Investment & Real Estate Advisory",
+      "ar": "استشارات الاستثمار والعقار",
+      "fr": "Conseil en investissement et immobilier",
+      "nl": "Investerings- en vastgoedadvies",
+      "sv": "Investerings- och fastighetsrådgivning"
     },
     "dd_p2d": {
-      "en": "Opportunities, assessment & licensed connections",
-      "ar": "الفرص والتقييم والتواصل مع المختصين المرخّصين",
-      "sv": "Möjligheter, analys och licensierade kontakter",
-      "fr": "Opportunités, analyse et mises en relation avec des professionnels agréés",
-      "nl": "Opportuniteiten, analyse en contacten met erkende professionals"
+      "en": "Assessment and decision support",
+      "ar": "التقييم ودعم القرار",
+      "fr": "Évaluation et aide à la décision",
+      "nl": "Beoordeling en beslissingsondersteuning",
+      "sv": "Bedömning och beslutsstöd"
     },
     "dd_p3": {
-      "en": "Dubai Private Concierge",
-      "ar": "الكونسيرج الخاص في دبي",
-      "sv": "Privat concierge i Dubai",
-      "fr": "Conciergerie privée à Dubaï",
-      "nl": "Private concierge in Dubai"
+      "en": "Relocation & Private Client Advisory",
+      "ar": "استشارات الانتقال والعملاء الخاصين",
+      "fr": "Conseil installation et clients privés",
+      "nl": "Advies voor verhuis en privécliënten",
+      "sv": "Rådgivning för flytt och privatkunder"
     },
     "dd_p3d": {
-      "en": "Medical coordination, relocation & lifestyle",
-      "ar": "التنسيق الطبي والانتقال وأسلوب الحياة",
-      "sv": "Medicinsk samordning, flytt och livsstil",
-      "fr": "Coordination médicale, installation et art de vivre",
-      "nl": "Medische coördinatie, verhuis en lifestyle"
+      "en": "Relocation, providers and lifestyle planning",
+      "ar": "الانتقال واختيار المزوّدين وتخطيط أسلوب الحياة",
+      "fr": "Installation, prestataires et art de vivre",
+      "nl": "Verhuis, dienstverleners en lifestyle",
+      "sv": "Flytt, leverantörer och livsstil"
     },
     "hd_cta": {
       "en": "Book a Private Consultation",
@@ -111,6 +111,62 @@
       "sv": "Hem",
       "fr": "Accueil",
       "nl": "Home"
+    },
+    "dd_p4": {
+      "en": "Restaurant & Hospitality Consultancy",
+      "ar": "استشارات إدارة المطاعم والضيافة",
+      "fr": "Conseil en restauration et hôtellerie",
+      "nl": "Advies voor restaurants en horeca",
+      "sv": "Rådgivning för restauranger och hospitality"
+    },
+    "dd_p5": {
+      "en": "Tax Services",
+      "ar": "الخدمات الضريبية",
+      "fr": "Services fiscaux",
+      "nl": "Fiscale diensten",
+      "sv": "Skattetjänster"
+    },
+    "dd_p6": {
+      "en": "Business Brokerage & Valuation",
+      "ar": "الوساطة في بيع الشركات وتقييمها",
+      "fr": "Cession et évaluation d'entreprises",
+      "nl": "Bedrijfsoverdracht en waardering",
+      "sv": "Företagsförmedling och värdering"
+    },
+    "nav_s_services": {
+      "en": "Consultancy",
+      "ar": "الاستشارات",
+      "fr": "Conseil",
+      "nl": "Advies",
+      "sv": "Rådgivning"
+    },
+    "nav_s_rest": {
+      "en": "Restaurants",
+      "ar": "المطاعم",
+      "fr": "Restaurants",
+      "nl": "Restaurants",
+      "sv": "Restauranger"
+    },
+    "nav_s_tax": {
+      "en": "Tax",
+      "ar": "الضرائب",
+      "fr": "Fiscalité",
+      "nl": "Fiscaliteit",
+      "sv": "Skatt"
+    },
+    "nav_s_broker": {
+      "en": "Brokerage",
+      "ar": "الوساطة",
+      "fr": "Cession",
+      "nl": "Overnames",
+      "sv": "Företagsförmedling"
+    },
+    "nav_s_private": {
+      "en": "Private Clients",
+      "ar": "العملاء الخاصون",
+      "fr": "Clients privés",
+      "nl": "Privécliënten",
+      "sv": "Privatkunder"
     }
   },
   "footer": {
@@ -129,11 +185,11 @@
       "nl": "met opportuniteiten."
     },
     "ft_desc": {
-      "en": "Premium business advisory and private client services in Dubai, combining professional expertise with personal attention.",
-      "ar": "استشارات مالية وأعمال وخدمات خاصة في دبي، بخبرة مهنية واهتمام شخصي.",
-      "sv": "Finansiell rådgivning, affärsrådgivning och privata tjänster i Dubai – med expertis och personlig omsorg.",
-      "fr": "Conseil financier, accompagnement des entreprises et services privés à Dubaï, avec expertise et attention personnelle.",
-      "nl": "Financieel en zakelijk advies en privédiensten in Dubai, met expertise en persoonlijke aandacht."
+      "en": "Business and tax advisory in Dubai: management, restaurant and tax consultancy, business brokerage and private client advisory.",
+      "ar": "استشارات أعمال وضرائب في دبي: استشارات إدارية، واستشارات للمطاعم، وخدمات ضريبية، ووساطة في بيع الشركات، واستشارات للعملاء الخاصين.",
+      "fr": "Conseil aux entreprises et fiscal à Dubaï : management, restauration, fiscalité, cession d'entreprises et clients privés.",
+      "nl": "Bedrijfs- en fiscaal advies in Dubai: management, restaurants, fiscaliteit, bedrijfsoverdracht en privécliënten.",
+      "sv": "Affärs- och skatterådgivning i Dubai: management, restauranger, skatt, företagsförmedling och privatkunder."
     },
     "ft_nav": {
       "en": "Navigate",
@@ -171,25 +227,25 @@
       "nl": "Gebruiksvoorwaarden"
     },
     "ft_rights": {
-      "en": "© 2026 Saida Afly Business Gateway. All rights reserved.",
-      "ar": "© 2026 Saida Afly Business Gateway. جميع الحقوق محفوظة.",
-      "sv": "© 2026 Saida Afly Business Gateway. Alla rättigheter förbehållna.",
-      "fr": "© 2026 Saida Afly Business Gateway. Tous droits réservés.",
-      "nl": "© 2026 Saida Afly Business Gateway. Alle rechten voorbehouden."
+      "en": "© 2026 SAI Business Gateway FZ-LLC. All rights reserved.",
+      "ar": "© 2026 SAI Business Gateway FZ-LLC. جميع الحقوق محفوظة.",
+      "fr": "© 2026 SAI Business Gateway FZ-LLC. Tous droits réservés.",
+      "nl": "© 2026 SAI Business Gateway FZ-LLC. Alle rechten voorbehouden.",
+      "sv": "© 2026 SAI Business Gateway FZ-LLC. Alla rättigheter förbehållna."
     },
     "ft_disc": {
-      "en": "Saida Afly Business Gateway provides advisory, introduction and coordination services. Regulated activities — including real estate brokerage, investment management and medical services — are carried out by appropriately licensed providers. Nothing on this website constitutes investment advice or a guarantee of any return.",
-      "ar": "نقدّم الاستشارات والتعريف والتنسيق فقط. الخدمات الخاضعة للتنظيم، كالوساطة العقارية وإدارة الاستثمار والخدمات الطبية، يقدّمها مزوّدون مرخّصون. لا يُعد محتوى الموقع نصيحة استثمارية ولا ضمانًا لأي عائد.",
-      "sv": "Vi erbjuder rådgivning, introduktioner och samordning. Reglerad verksamhet (fastighetsmäkleri, kapitalförvaltning, vård) utförs av licensierade aktörer. Webbplatsen är inte investeringsrådgivning och garanterar ingen avkastning.",
-      "fr": "Nous offrons conseil, mises en relation et coordination. Les activités réglementées (courtage immobilier, gestion d'actifs, soins médicaux) sont assurées par des prestataires agréés. Ce site ne constitue ni un conseil en investissement ni une garantie de rendement.",
-      "nl": "Wij bieden advies, introducties en coördinatie. Gereglementeerde activiteiten (vastgoedmakelaardij, vermogensbeheer, medische zorg) worden uitgevoerd door erkende dienstverleners. Deze website is geen beleggingsadvies en geeft geen rendementsgarantie."
+      "en": "SAI Business Gateway FZ-LLC is licensed in Meydan Free Zone, Dubai, for management consultancy, tax consultancy and business brokerage. Investment, real estate and private client services are provided as advisory only; transactions and regulated services are carried out by appropriately licensed providers. Nothing on this website constitutes investment advice or a guarantee of any return.",
+      "ar": "شركة SAI Business Gateway FZ-LLC مرخّصة في المنطقة الحرة بميدان، دبي، لأنشطة الاستشارات الإدارية والاستشارات الضريبية والوساطة في بيع الشركات. نقدّم خدمات الاستثمار والعقار والعملاء الخاصين بصفة استشارية فقط، وتتولّى المعاملات والخدمات الخاضعة للتنظيم جهاتٌ مرخّصة لذلك. لا يُعد محتوى الموقع نصيحة استثمارية ولا ضمانًا لأي عائد.",
+      "fr": "SAI Business Gateway FZ-LLC est agréée dans la zone franche de Meydan, à Dubaï, pour le conseil en management, le conseil fiscal et la cession d'entreprises. Les services liés à l'investissement, à l'immobilier et aux clients privés sont fournis à titre de conseil uniquement ; les transactions et services réglementés sont assurés par des prestataires dûment agréés. Rien sur ce site ne constitue un conseil en investissement ni une garantie de rendement.",
+      "nl": "SAI Business Gateway FZ-LLC heeft een vergunning in de vrije zone van Meydan, Dubai, voor managementadvies, fiscaal advies en bedrijfsoverdracht. Diensten rond investeringen, vastgoed en privécliënten zijn uitsluitend adviserend; transacties en gereglementeerde diensten worden uitgevoerd door daartoe erkende dienstverleners. Niets op deze website vormt beleggingsadvies of een garantie op rendement.",
+      "sv": "SAI Business Gateway FZ-LLC har licens i Meydan Free Zone, Dubai, för managementrådgivning, skatterådgivning och företagsförmedling. Tjänster kring investeringar, fastigheter och privatkunder är enbart rådgivande; transaktioner och reglerade tjänster utförs av vederbörligen licensierade aktörer. Inget på webbplatsen utgör investeringsråd eller garanti för avkastning."
     },
     "city": {
-      "en": "Dubai, United Arab Emirates",
-      "ar": "دبي، الإمارات العربية المتحدة",
-      "sv": "Dubai, Förenade Arabemiraten",
-      "fr": "Dubaï, Émirats arabes unis",
-      "nl": "Dubai, Verenigde Arabische Emiraten"
+      "en": "Meydan Free Zone, Dubai, United Arab Emirates",
+      "ar": "المنطقة الحرة بميدان، دبي، الإمارات العربية المتحدة",
+      "fr": "Zone franche de Meydan, Dubaï, Émirats arabes unis",
+      "nl": "Vrije zone Meydan, Dubai, Verenigde Arabische Emiraten",
+      "sv": "Meydan Free Zone, Dubai, Förenade Arabemiraten"
     }
   },
   "form": {
@@ -434,11 +490,11 @@
       "nl": "Dubai."
     },
     "h_lead": {
-      "en": "Private financial and tax services, investment connections and tailored concierge support — all through one trusted point of contact.",
-      "ar": "خدمات مالية وضريبية خاصة، وتواصل مع فرص الاستثمار، وخدمات كونسيرج مصمّمة لك، عبر جهة تواصل واحدة موثوقة.",
-      "sv": "Privata finansiella tjänster och skattetjänster, investeringskontakter och skräddarsydd concierge – via en enda pålitlig kontaktperson.",
-      "fr": "Services financiers et fiscaux privés, mises en relation pour vos investissements et conciergerie sur mesure — avec un seul interlocuteur de confiance.",
-      "nl": "Private financiële en fiscale diensten, investeringscontacten en concierge op maat — via één vertrouwd aanspreekpunt."
+      "en": "Management, restaurant and tax consultancy, business brokerage and private client advisory, all through one trusted point of contact.",
+      "ar": "استشارات إدارية، واستشارات للمطاعم، وخدمات ضريبية، ووساطة في بيع الشركات، واستشارات للعملاء الخاصين، عبر جهة واحدة موثوقة.",
+      "fr": "Conseil en management, restauration et fiscalité, cession d'entreprises et conseil aux clients privés, avec un interlocuteur de confiance unique.",
+      "nl": "Management-, restaurant- en fiscaal advies, bedrijfsoverdracht en advies voor privécliënten, via één vertrouwd aanspreekpunt.",
+      "sv": "Management-, restaurang- och skatterådgivning, företagsförmedling och rådgivning för privatkunder, via en betrodd kontakt."
     },
     "h_cta1": {
       "en": "Book a Private Consultation",
@@ -471,67 +527,67 @@
       "nl": "Onze diensten"
     },
     "p_t": {
-      "en": "Three Pillars. One Trusted Gateway.",
-      "ar": "ثلاث ركائز. بوابة واحدة موثوقة.",
-      "sv": "Tre pelare. En pålitlig väg in.",
-      "fr": "Trois piliers. Une seule porte d'entrée de confiance.",
-      "nl": "Drie pijlers. Eén vertrouwde toegangspoort."
+      "en": "Four Areas of Expertise. One Trusted Gateway.",
+      "ar": "أربعة مجالات خبرة، وبوابة واحدة موثوقة.",
+      "fr": "Quatre expertises. Une porte d'entrée de confiance.",
+      "nl": "Vier expertisedomeinen. Eén vertrouwde toegangspoort.",
+      "sv": "Fyra expertområden. En betrodd port."
     },
     "p_s": {
-      "en": "Financial expertise is our foundation. Investment facilitation and private concierge services complete a single, coordinated experience.",
-      "ar": "الخبرة المالية أساسنا، ويكمّلها الاستثمار والكونسيرج الخاص في تجربة واحدة متكاملة.",
-      "sv": "Finansiell expertis är vår grund; investeringar och privat concierge kompletterar helheten.",
-      "fr": "L'expertise financière est notre socle ; l'investissement et la conciergerie privée complètent une offre intégrée.",
-      "nl": "Financiële expertise is onze basis; investeringen en private concierge maken het aanbod compleet."
+      "en": "Licensed in Meydan Free Zone, Dubai, for management consultancy, tax consultancy and business brokerage.",
+      "ar": "مرخّصون في المنطقة الحرة بميدان، دبي، للاستشارات الإدارية والضريبية والوساطة في بيع الشركات.",
+      "fr": "Agréés dans la zone franche de Meydan, à Dubaï, pour le conseil en management, le conseil fiscal et la cession d'entreprises.",
+      "nl": "Met een vergunning in de vrije zone van Meydan, Dubai, voor managementadvies, fiscaal advies en bedrijfsoverdracht.",
+      "sv": "Licensierade i Meydan Free Zone, Dubai, för managementrådgivning, skatterådgivning och företagsförmedling."
     },
     "p1_t": {
-      "en": "Financial & Tax Services",
-      "ar": "الخدمات المالية والضريبية",
-      "sv": "Finansiella tjänster och skattetjänster",
-      "fr": "Services financiers et fiscaux",
-      "nl": "Financiële en fiscale diensten"
+      "en": "Management Consultancy",
+      "ar": "الاستشارات الإدارية",
+      "fr": "Conseil en management",
+      "nl": "Managementadvies",
+      "sv": "Managementrådgivning"
     },
     "p1_d": {
-      "en": "Practical financial expertise, UAE tax support and strategic insight for businesses and founders.",
-      "ar": "خبرة مالية عملية، ودعم ضريبي في الإمارات، ورؤية استراتيجية للشركات والمؤسسين.",
-      "sv": "Praktisk finansiell expertis, skattestöd i Förenade Arabemiraten och strategisk insikt för företag och grundare.",
-      "fr": "Une expertise financière concrète, un accompagnement fiscal aux Émirats et une vision stratégique pour les entreprises et leurs fondateurs.",
-      "nl": "Praktische financiële expertise, fiscale ondersteuning in de VAE en strategisch inzicht voor bedrijven en oprichters."
+      "en": "Clear numbers and practical management to protect your margin and grow with confidence.",
+      "ar": "أرقام واضحة وإدارة عملية تحمي هامش ربحك وتساعدك على النمو بثقة.",
+      "fr": "Des chiffres clairs et une gestion concrète pour protéger votre marge et croître avec confiance.",
+      "nl": "Heldere cijfers en praktisch management om uw marge te beschermen en met vertrouwen te groeien.",
+      "sv": "Tydliga siffror och praktisk styrning som skyddar marginalen och ger trygg tillväxt."
     },
     "p1_l1": {
-      "en": "Financial Advisory & Performance",
-      "ar": "الاستشارات المالية والأداء",
-      "sv": "Finansiell rådgivning och resultat",
-      "fr": "Conseil financier et performance",
-      "nl": "Financieel advies en prestaties"
+      "en": "Business Health Check",
+      "ar": "فحص صحة الأعمال",
+      "fr": "Bilan de santé d'entreprise",
+      "nl": "Bedrijfsdoorlichting",
+      "sv": "Företagshälsokontroll"
     },
     "p1_l2": {
-      "en": "UAE Corporate Tax, VAT & Excise Tax",
-      "ar": "ضريبة الشركات والقيمة المضافة والضريبة الانتقائية",
-      "sv": "Bolagsskatt, moms och punktskatt",
-      "fr": "Impôt sur les sociétés, TVA et droits d'accise",
-      "nl": "Vennootschapsbelasting, btw en accijnzen"
+      "en": "Cost Control & Risk Management",
+      "ar": "ضبط التكاليف وإدارة المخاطر",
+      "fr": "Maîtrise des coûts et des risques",
+      "nl": "Kostenbeheersing en risicobeheer",
+      "sv": "Kostnadskontroll och riskhantering"
     },
     "p1_l3": {
-      "en": "Governance & Risk",
-      "ar": "الحوكمة والمخاطر",
-      "sv": "Styrning och risk",
-      "fr": "Gouvernance et risques",
-      "nl": "Governance en risico's"
+      "en": "Project Management",
+      "ar": "إدارة المشاريع",
+      "fr": "Gestion de projet",
+      "nl": "Projectmanagement",
+      "sv": "Projektledning"
     },
     "p1_l4": {
-      "en": "Reporting & Compliance",
-      "ar": "التقارير والامتثال",
-      "sv": "Rapportering och efterlevnad",
-      "fr": "Reporting et conformité",
-      "nl": "Rapportering en compliance"
+      "en": "Team Coaching",
+      "ar": "كوتشينغ فرق العمل",
+      "fr": "Coaching d'équipes",
+      "nl": "Teamcoaching",
+      "sv": "Teamcoachning"
     },
     "p1_more": {
-      "en": "Explore services",
-      "ar": "استكشف الخدمات",
-      "sv": "Utforska tjänsterna",
-      "fr": "Découvrir les services",
-      "nl": "Ontdek de diensten"
+      "en": "Explore consultancy",
+      "ar": "استكشف الاستشارات",
+      "fr": "Découvrir le conseil",
+      "nl": "Ontdek ons advies",
+      "sv": "Utforska rådgivningen"
     },
     "p2_t": {
       "en": "Investment & Real Estate",
@@ -632,11 +688,200 @@
       "nl": "Ontdek de concierge"
     },
     "p1_l5": {
-      "en": "Restructuring & Transformation",
-      "ar": "إعادة الهيكلة والتحوّل",
-      "fr": "Restructuration et transformation",
-      "nl": "Herstructurering en transformatie",
-      "sv": "Omstrukturering och omställning"
+      "en": "Governance & Internal Controls",
+      "ar": "الحوكمة والرقابة الداخلية",
+      "fr": "Gouvernance et contrôle interne",
+      "nl": "Governance en interne controle",
+      "sv": "Styrning och intern kontroll"
+    },
+    "p4_t": {
+      "en": "Restaurant & Hospitality Consultancy",
+      "ar": "استشارات إدارة المطاعم والضيافة",
+      "fr": "Conseil en restauration et hôtellerie",
+      "nl": "Advies voor restaurants en horeca",
+      "sv": "Rådgivning för restauranger och hospitality"
+    },
+    "p4_d": {
+      "en": "Monthly follow-up of waste, stock and daily reconciliation, so you know your real profit from every dish.",
+      "ar": "متابعة شهرية للهدر والمخزون والمطابقة اليومية، لتعرف ربحك الحقيقي من كل طبق.",
+      "fr": "Un suivi mensuel des pertes, des stocks et des rapprochements quotidiens, pour connaître votre vraie marge sur chaque plat.",
+      "nl": "Maandelijkse opvolging van verspilling, voorraad en dagelijkse afstemming, zodat u uw echte winst per gerecht kent.",
+      "sv": "Månatlig uppföljning av svinn, lager och daglig avstämning, så att du vet din verkliga vinst per rätt."
+    },
+    "p4_l1": {
+      "en": "Restaurant & Café Health Check",
+      "ar": "الفحص الإداري والربحي للمطاعم والمقاهي",
+      "fr": "Bilan de santé restaurants et cafés",
+      "nl": "Doorlichting voor restaurants en cafés",
+      "sv": "Hälsokontroll för restauranger och kaféer"
+    },
+    "p4_l2": {
+      "en": "Waste & Inventory Control",
+      "ar": "ضبط الهدر والمخزون",
+      "fr": "Maîtrise des pertes et des stocks",
+      "nl": "Beheersing van verspilling en voorraad",
+      "sv": "Kontroll av svinn och lager"
+    },
+    "p4_l3": {
+      "en": "POS, Cash & Bank Reconciliation",
+      "ar": "مطابقة نقاط البيع والنقد والبنك",
+      "fr": "Rapprochement caisse, espèces et banque",
+      "nl": "Afstemming kassa, cash en bank",
+      "sv": "Avstämning av kassa, kontanter och bank"
+    },
+    "p4_l4": {
+      "en": "Menu & Dish Profitability",
+      "ar": "ربحية القائمة وكل طبق",
+      "fr": "Rentabilité de la carte et des plats",
+      "nl": "Rendabiliteit van menu en gerechten",
+      "sv": "Lönsamhet för meny och rätter"
+    },
+    "p4_more": {
+      "en": "Explore hospitality",
+      "ar": "استكشف خدمات المطاعم",
+      "fr": "Découvrir l'offre restauration",
+      "nl": "Ontdek horeca-advies",
+      "sv": "Utforska restaurangtjänster"
+    },
+    "p5_t": {
+      "en": "Tax Services",
+      "ar": "الخدمات الضريبية",
+      "fr": "Services fiscaux",
+      "nl": "Fiscale diensten",
+      "sv": "Skattetjänster"
+    },
+    "p5_d": {
+      "en": "UAE Corporate Tax and VAT, handled by an FTA Approved Tax Agent.",
+      "ar": "ضريبة الشركات والقيمة المضافة في الإمارات، بإشراف وكيلة ضرائب معتمدة.",
+      "fr": "Impôt sur les sociétés et TVA aux Émirats, pris en charge par un agent fiscal agréé par la FTA.",
+      "nl": "Vennootschapsbelasting en btw in de VAE, verzorgd door een door de FTA erkende belastingagent.",
+      "sv": "Bolagsskatt och moms i Förenade Arabemiraten, hanterat av ett av FTA godkänt skatteombud."
+    },
+    "p5_l1": {
+      "en": "Corporate Tax & VAT Advisory",
+      "ar": "استشارات ضريبة الشركات والقيمة المضافة",
+      "fr": "Conseil en impôt sur les sociétés et TVA",
+      "nl": "Advies vennootschapsbelasting en btw",
+      "sv": "Rådgivning om bolagsskatt och moms"
+    },
+    "p5_l2": {
+      "en": "Tax Registration, Returns & Compliance",
+      "ar": "التسجيل الضريبي والإقرارات والامتثال",
+      "fr": "Immatriculation, déclarations et conformité",
+      "nl": "Registratie, aangiften en compliance",
+      "sv": "Registrering, deklarationer och efterlevnad"
+    },
+    "p5_l3": {
+      "en": "Representation before the FTA",
+      "ar": "التمثيل أمام الهيئة الاتحادية للضرائب",
+      "fr": "Représentation auprès de la FTA",
+      "nl": "Vertegenwoordiging bij de FTA",
+      "sv": "Representation inför FTA"
+    },
+    "p5_l4": {
+      "en": "Accounts Examination & Certification",
+      "ar": "فحص الحسابات والتصديق على دقتها",
+      "fr": "Examen et certification des comptes",
+      "nl": "Onderzoek en certificering van rekeningen",
+      "sv": "Granskning och intygande av räkenskaper"
+    },
+    "p5_more": {
+      "en": "Explore tax services",
+      "ar": "استكشف الخدمات الضريبية",
+      "fr": "Découvrir nos services fiscaux",
+      "nl": "Ontdek fiscale diensten",
+      "sv": "Utforska skattetjänsterna"
+    },
+    "p6_t": {
+      "en": "Business Brokerage & Valuation",
+      "ar": "الوساطة في بيع الشركات وتقييمها",
+      "fr": "Cession et évaluation d'entreprises",
+      "nl": "Bedrijfsoverdracht en waardering",
+      "sv": "Företagsförmedling och värdering"
+    },
+    "p6_d": {
+      "en": "Sell or buy a business at the right value, with discretion at every step.",
+      "ar": "بِع شركتك أو اشترِ شركة بالقيمة الصحيحة، بتكتّم في كل خطوة.",
+      "fr": "Vendez ou achetez une entreprise à sa juste valeur, en toute discrétion.",
+      "nl": "Verkoop of koop een onderneming tegen de juiste waarde, discreet bij elke stap.",
+      "sv": "Sälj eller köp ett företag till rätt värde, diskret i varje steg."
+    },
+    "p6_l1": {
+      "en": "Business Valuation",
+      "ar": "تقييم الشركات",
+      "fr": "Évaluation d'entreprise",
+      "nl": "Bedrijfswaardering",
+      "sv": "Företagsvärdering"
+    },
+    "p6_l2": {
+      "en": "Selling Your Business",
+      "ar": "بيع شركتك",
+      "fr": "Vendre votre entreprise",
+      "nl": "Uw onderneming verkopen",
+      "sv": "Sälja ditt företag"
+    },
+    "p6_l3": {
+      "en": "Buying a Business",
+      "ar": "شراء شركة",
+      "fr": "Acheter une entreprise",
+      "nl": "Een onderneming kopen",
+      "sv": "Köpa ett företag"
+    },
+    "p6_l4": {
+      "en": "Confidential Buyer–Seller Matching",
+      "ar": "ربط سرّي بين البائع والمشتري",
+      "fr": "Mise en relation confidentielle",
+      "nl": "Vertrouwelijke matching van kopers en verkopers",
+      "sv": "Konfidentiell matchning av köpare och säljare"
+    },
+    "p6_more": {
+      "en": "Explore brokerage",
+      "ar": "استكشف الوساطة",
+      "fr": "Découvrir la cession",
+      "nl": "Ontdek bedrijfsoverdracht",
+      "sv": "Utforska företagsförmedling"
+    },
+    "pc_eye": {
+      "en": "Private Client Advisory",
+      "ar": "استشارات العملاء الخاصين",
+      "fr": "Conseil clients privés",
+      "nl": "Advies voor privécliënten",
+      "sv": "Rådgivning för privatkunder"
+    },
+    "pc_t": {
+      "en": "Advice for the decisions around your life in Dubai.",
+      "ar": "استشارة للقرارات المحيطة بحياتك في دبي.",
+      "fr": "Un conseil pour les décisions qui entourent votre vie à Dubaï.",
+      "nl": "Advies bij de beslissingen rond uw leven in Dubai.",
+      "sv": "Råd inför besluten kring ditt liv i Dubai."
+    },
+    "pc_s": {
+      "en": "We advise and coordinate; transactions and regulated services stay with licensed providers.",
+      "ar": "نقدّم الاستشارة والتنسيق، وتبقى المعاملات والخدمات الخاضعة للتنظيم لدى جهات مرخّصة.",
+      "fr": "Nous conseillons et coordonnons ; les transactions et services réglementés restent confiés à des prestataires agréés.",
+      "nl": "Wij adviseren en coördineren; transacties en gereglementeerde diensten blijven bij erkende dienstverleners.",
+      "sv": "Vi ger råd och samordnar; transaktioner och reglerade tjänster sköts av licensierade aktörer."
+    },
+    "pc1_d": {
+      "en": "Opportunity assessment and real estate decision support before you commit.",
+      "ar": "تقييم الفرص ودعم قرار الاستثمار العقاري قبل أن تلتزم.",
+      "fr": "Évaluation des opportunités et aide à la décision immobilière avant de vous engager.",
+      "nl": "Beoordeling van kansen en ondersteuning bij vastgoedbeslissingen voor u zich engageert.",
+      "sv": "Bedömning av möjligheter och stöd inför fastighetsbeslut innan du binder dig."
+    },
+    "pc2_d": {
+      "en": "Relocation planning, provider selection and lifestyle advice for your time in Dubai.",
+      "ar": "تخطيط الانتقال واختيار مقدّمي الخدمات واستشارات أسلوب الحياة خلال وجودك في دبي.",
+      "fr": "Planification de l'installation, choix des prestataires et conseils art de vivre à Dubaï.",
+      "nl": "Verhuisplanning, keuze van dienstverleners en lifestyleadvies tijdens uw tijd in Dubai.",
+      "sv": "Flyttplanering, val av leverantörer och livsstilsråd under din tid i Dubai."
+    },
+    "pc_more": {
+      "en": "Learn more",
+      "ar": "اعرف المزيد",
+      "fr": "En savoir plus",
+      "nl": "Meer weten",
+      "sv": "Läs mer"
     }
   },
   "home_philosophy": {
@@ -787,18 +1032,18 @@
       "nl": "Over Saida Afly"
     },
     "a_s": {
-      "en": "FTA-registered Tax Agent in the UAE, with over 15 years of experience in financial management, taxation, audit, financial control and governance, serving clients across the GCC and North Africa.",
-      "ar": "وكيلة ضرائب مسجّلة لدى الهيئة الاتحادية للضرائب في الإمارات، بخبرة تزيد على 15 عامًا في الإدارة المالية والضرائب والتدقيق والرقابة المالية والحوكمة، وتخدم عملاء في دول الخليج العربي وشمال أفريقيا.",
-      "sv": "FTA-registrerat skatteombud i Förenade Arabemiraten, med över 15 års erfarenhet av ekonomistyrning, skatt, revision, finansiell kontroll och styrning, med kunder i Gulfstaterna och Nordafrika.",
-      "fr": "Agent fiscal enregistré auprès de la FTA aux Émirats, avec plus de 15 ans d'expérience en gestion financière, fiscalité, audit, contrôle financier et gouvernance, au service de clients dans les pays du Golfe et en Afrique du Nord.",
-      "nl": "Bij de FTA geregistreerd belastingagent in de VAE, met meer dan 15 jaar ervaring in financieel beheer, fiscaliteit, audit, financiële controle en governance, voor cliënten in de Golfregio en Noord-Afrika."
+      "en": "Founded by Saida Afly, finance expert and FTA Approved Tax Agent with over 15 years of experience. We guide business owners from understanding their numbers to their biggest decisions: growth, margin protection, tax compliance, valuation and exit.",
+      "ar": "أسستها سعيدة عفلي، الخبيرة المالية ووكيلة الضرائب المعتمدة، بخبرة تتجاوز 15 عامًا. نرافق أصحاب الأعمال من فهم أرقامهم إلى أكبر قراراتهم: النمو، وحماية الأرباح، والامتثال الضريبي، وتقييم الشركة وبيعها.",
+      "fr": "Fondée par Saida Afly, experte financière et agent fiscal agréé par la FTA, forte de plus de 15 ans d'expérience. Nous accompagnons les dirigeants de la compréhension de leurs chiffres jusqu'à leurs décisions majeures : croissance, protection des marges, conformité fiscale, évaluation et cession.",
+      "nl": "Opgericht door Saida Afly, financieel expert en door de FTA erkende belastingagent met meer dan 15 jaar ervaring. We begeleiden ondernemers van het begrijpen van hun cijfers tot hun grootste beslissingen: groei, margebescherming, fiscale compliance, waardering en verkoop.",
+      "sv": "Grundat av Saida Afly, finansexpert och av FTA godkänt skatteombud med över 15 års erfarenhet. Vi följer företagare från att förstå sina siffror till de största besluten: tillväxt, marginalskydd, skatteefterlevnad, värdering och försäljning."
     },
     "a_c1": {
-      "en": "FTA-registered Tax Agent, United Arab Emirates",
-      "ar": "وكيلة ضرائب مسجّلة لدى الهيئة الاتحادية للضرائب، الإمارات",
-      "sv": "FTA-registrerat skatteombud, Förenade Arabemiraten",
-      "fr": "Agent fiscal enregistré auprès de la FTA, Émirats arabes unis",
-      "nl": "Bij de FTA geregistreerd belastingagent, VAE"
+      "en": "FTA Approved Tax Agent, United Arab Emirates",
+      "ar": "وكيلة ضرائب معتمدة لدى الهيئة الاتحادية للضرائب في الإمارات",
+      "fr": "Agent fiscal agréé par la FTA, Émirats arabes unis",
+      "nl": "Door de FTA erkende belastingagent, Verenigde Arabische Emiraten",
+      "sv": "Av FTA godkänt skatteombud, Förenade Arabemiraten"
     },
     "a_c2": {
       "en": "15+ years in financial management, taxation, audit, financial control and governance",
@@ -815,11 +1060,11 @@
       "nl": "Cliënten in de Golfregio en Noord-Afrika"
     },
     "a_c4": {
-      "en": "Based in Dubai, serving local and international clients",
-      "ar": "مقيمة في دبي، وتخدم عملاء محليين ودوليين",
-      "sv": "Baserad i Dubai, med lokala och internationella kunder",
-      "fr": "Basée à Dubaï, au service de clients locaux et internationaux",
-      "nl": "Gevestigd in Dubai, voor lokale en internationale cliënten"
+      "en": "SAI Business Gateway FZ-LLC, licensed in Meydan Free Zone, Dubai",
+      "ar": "SAI Business Gateway FZ-LLC، مرخّصة في المنطقة الحرة بميدان، دبي",
+      "fr": "SAI Business Gateway FZ-LLC, agréée dans la zone franche de Meydan, Dubaï",
+      "nl": "SAI Business Gateway FZ-LLC, met vergunning in de vrije zone Meydan, Dubai",
+      "sv": "SAI Business Gateway FZ-LLC, licensierat i Meydan Free Zone, Dubai"
     },
     "a_photo": {
       "en": "Portrait photo placeholder",
@@ -882,53 +1127,53 @@
       "nl": "Begin een vertrouwelijk gesprek"
     },
     "c_s": {
-      "en": "Choose Financial & Tax Services, Business Health Check, Investment Inquiry or Private Concierge.",
-      "ar": "اختر الخدمات المالية والضريبية، أو الفحص الشامل للأعمال، أو الاستفسار الاستثماري، أو الكونسيرج الخاص.",
-      "sv": "Välj Finansiella tjänster och skattetjänster, Företagshälsokontroll, Investeringsförfrågan eller Privat concierge.",
-      "fr": "Choisissez Services financiers et fiscaux, Bilan d'entreprise, Demande d'investissement ou Conciergerie privée.",
-      "nl": "Kies Financiële en fiscale diensten, Bedrijfsdoorlichting, Investeringsaanvraag of Private concierge."
+      "en": "Choose the path that fits your needs, or contact us directly.",
+      "ar": "اختر المسار المناسب لاحتياجاتك، أو تواصل معنا مباشرة.",
+      "fr": "Choisissez le parcours adapté à vos besoins, ou contactez-nous directement.",
+      "nl": "Kies het traject dat bij u past, of neem rechtstreeks contact op.",
+      "sv": "Välj det alternativ som passar dig, eller kontakta oss direkt."
     },
     "path1": {
-      "en": "Financial & Tax Services",
-      "ar": "الخدمات المالية والضريبية",
-      "sv": "Finansiella tjänster och skattetjänster",
-      "fr": "Services financiers et fiscaux",
-      "nl": "Financiële en fiscale diensten"
+      "en": "Management & Tax Consultancy",
+      "ar": "الاستشارات الإدارية والضريبية",
+      "fr": "Conseil en management et fiscalité",
+      "nl": "Management- en fiscaal advies",
+      "sv": "Management- och skatterådgivning"
     },
     "path1d": {
-      "en": "Financial, tax and business advisory",
-      "ar": "استشارات مالية وضريبية واستشارات أعمال",
-      "sv": "Finansiell rådgivning, skatt och affärsrådgivning",
-      "fr": "Conseil financier, fiscal et aux entreprises",
-      "nl": "Financieel, fiscaal en zakelijk advies"
+      "en": "Consultancy, restaurants, tax and business brokerage",
+      "ar": "الاستشارات والمطاعم والضرائب والوساطة في بيع الشركات",
+      "fr": "Conseil, restauration, fiscalité et cession d'entreprises",
+      "nl": "Advies, horeca, fiscaliteit en bedrijfsoverdracht",
+      "sv": "Rådgivning, restauranger, skatt och företagsförmedling"
     },
     "path2": {
-      "en": "Investment Inquiry",
-      "ar": "استفسار استثماري",
-      "sv": "Investeringsförfrågan",
-      "fr": "Demande d'investissement",
-      "nl": "Investeringsaanvraag"
+      "en": "Investment Advisory",
+      "ar": "استشارات الاستثمار",
+      "fr": "Conseil en investissement",
+      "nl": "Investeringsadvies",
+      "sv": "Investeringsrådgivning"
     },
     "path2d": {
-      "en": "Real estate and business opportunities",
-      "ar": "فرص العقارات والأعمال",
-      "sv": "Fastigheter och affärsmöjligheter",
-      "fr": "Immobilier et opportunités d'affaires",
-      "nl": "Vastgoed en zakelijke opportuniteiten"
+      "en": "Real estate and business investment decisions",
+      "ar": "قرارات الاستثمار في العقار والأعمال",
+      "fr": "Décisions d'investissement immobilier et d'entreprise",
+      "nl": "Investeringsbeslissingen in vastgoed en ondernemingen",
+      "sv": "Investeringsbeslut i fastigheter och företag"
     },
     "path3": {
-      "en": "Private Concierge",
-      "ar": "الكونسيرج الخاص",
-      "sv": "Privat concierge",
-      "fr": "Conciergerie privée",
-      "nl": "Private concierge"
+      "en": "Private Client Advisory",
+      "ar": "استشارات العملاء الخاصين",
+      "fr": "Conseil clients privés",
+      "nl": "Advies voor privécliënten",
+      "sv": "Rådgivning för privatkunder"
     },
     "path3d": {
-      "en": "Medical coordination, relocation and lifestyle",
-      "ar": "التنسيق الطبي والانتقال وأسلوب الحياة",
-      "sv": "Medicinsk samordning, flytt och livsstil",
-      "fr": "Coordination médicale, installation et art de vivre",
-      "nl": "Medische coördinatie, verhuis en lifestyle"
+      "en": "Relocation, providers and lifestyle planning",
+      "ar": "الانتقال واختيار المزوّدين وتخطيط أسلوب الحياة",
+      "fr": "Installation, prestataires et art de vivre",
+      "nl": "Verhuis, dienstverleners en lifestyle",
+      "sv": "Flytt, leverantörer och livsstil"
     },
     "cc_t": {
       "en": "Direct contact",
@@ -968,18 +1213,18 @@
       "nl": "Financiële helderheid. Strategisch vertrouwen."
     },
     "adv_t": {
-      "en": "Financial & Tax Services",
-      "ar": "الخدمات المالية والضريبية",
-      "sv": "Finansiella tjänster och skattetjänster",
-      "fr": "Services financiers et fiscaux",
-      "nl": "Financiële en fiscale diensten"
+      "en": "Management Consultancy",
+      "ar": "الاستشارات الإدارية",
+      "fr": "Conseil en management",
+      "nl": "Managementadvies",
+      "sv": "Managementrådgivning"
     },
     "adv_s": {
-      "en": "Clear financial insight and practical tax support to strengthen your business and inform better decisions.",
-      "ar": "رؤية مالية واضحة ودعم ضريبي عملي لتقوية أعمالك وتحسين قراراتك.",
-      "sv": "Tydlig finansiell insikt och praktiskt skattestöd som stärker ditt företag och ger bättre beslut.",
-      "fr": "Une vision financière claire et un accompagnement fiscal concret pour renforcer votre entreprise et éclairer vos décisions.",
-      "nl": "Helder financieel inzicht en praktische fiscale ondersteuning om uw onderneming te versterken en betere beslissingen te nemen."
+      "en": "We diagnose how your business performs, stop what drains its profit, and stay with you while the change happens.",
+      "ar": "نشخّص أداء شركتك، ونوقف ما يستنزف ربحها، ونبقى معك حتى يتحقق التغيير.",
+      "fr": "Nous diagnostiquons la performance de votre entreprise, stoppons ce qui ronge sa marge et restons à vos côtés pendant le changement.",
+      "nl": "We brengen de prestaties van uw onderneming in kaart, stoppen wat de winst wegvreet en blijven bij u tijdens de verandering.",
+      "sv": "Vi analyserar hur företaget presterar, stoppar det som tär på vinsten och finns kvar medan förändringen sker."
     },
     "adv_cta": {
       "en": "Book a Private Consultation",
@@ -1003,11 +1248,11 @@
       "nl": "Onze expertise"
     },
     "adv_h_s": {
-      "en": "From company setup to governance and transformation, we support businesses and founders with practical experience and strategic insight.",
-      "ar": "من التأسيس إلى الحوكمة والتحول، نرافق الشركات ورواد الأعمال بخبرة عملية ورؤية استراتيجية.",
-      "sv": "Från etablering till styrning och omställning stöttar vi företag och grundare – praktiskt och strategiskt.",
-      "fr": "De la création à la gouvernance et à la transformation, nous accompagnons entreprises et fondateurs avec pragmatisme.",
-      "nl": "Van oprichting tot governance en transformatie: wij begeleiden ondernemingen en oprichters, praktisch en strategisch."
+      "en": "From the first health check to project delivery and team coaching: practical consultancy built on clear numbers.",
+      "ar": "من فحص الأعمال الأول إلى تنفيذ المشاريع وكوتشينغ الفرق: استشارات عملية مبنية على أرقام واضحة.",
+      "fr": "Du premier bilan à la mise en œuvre et au coaching d'équipes : un conseil concret fondé sur des chiffres clairs.",
+      "nl": "Van de eerste doorlichting tot projectuitvoering en teamcoaching: praktisch advies op basis van heldere cijfers.",
+      "sv": "Från första hälsokontrollen till genomförande och teamcoachning: praktisk rådgivning byggd på tydliga siffror."
     },
     "adv_who_t": {
       "en": "Who we work with",
@@ -1017,18 +1262,18 @@
       "nl": "Voor wie we werken"
     },
     "who1_t": {
-      "en": "Founders",
-      "ar": "المؤسسون",
-      "sv": "Grundare",
-      "fr": "Fondateurs",
-      "nl": "Oprichters"
+      "en": "Business Owners",
+      "ar": "أصحاب الأعمال",
+      "fr": "Dirigeants",
+      "nl": "Ondernemers",
+      "sv": "Företagare"
     },
     "who1_d": {
-      "en": "Establishing their first company in the UAE.",
-      "ar": "يؤسسون شركتهم الأولى في الإمارات.",
-      "sv": "Som startar sitt första företag i Förenade Arabemiraten.",
-      "fr": "Qui créent leur première entreprise aux Émirats.",
-      "nl": "Die hun eerste onderneming in de VAE opstarten."
+      "en": "Who want to know where they make and lose money.",
+      "ar": "الذين يريدون معرفة أين يربحون وأين يخسرون.",
+      "fr": "Qui veulent savoir où ils gagnent et perdent de l'argent.",
+      "nl": "Die willen weten waar ze geld verdienen en verliezen.",
+      "sv": "Som vill veta var de tjänar och förlorar pengar."
     },
     "who2_t": {
       "en": "SMEs",
@@ -1082,32 +1327,32 @@
   },
   "page_investment": {
     "inv_eye": {
-      "en": "Pillar 02",
-      "ar": "الركيزة الثانية",
-      "sv": "Pelare 02",
-      "fr": "Pilier 02",
-      "nl": "Pijler 02"
+      "en": "Private Client Advisory",
+      "ar": "استشارات العملاء الخاصين",
+      "fr": "Conseil clients privés",
+      "nl": "Advies voor privécliënten",
+      "sv": "Rådgivning för privatkunder"
     },
     "inv_t": {
-      "en": "Investment & Real Estate",
-      "ar": "الاستثمار والعقارات",
-      "sv": "Investeringar och fastigheter",
-      "fr": "Investissement et immobilier",
-      "nl": "Investeringen en vastgoed"
+      "en": "Investment & Real Estate Advisory",
+      "ar": "استشارات الاستثمار والعقار",
+      "fr": "Conseil en investissement et immobilier",
+      "nl": "Investerings- en vastgoedadvies",
+      "sv": "Investerings- och fastighetsrådgivning"
     },
     "inv_s": {
-      "en": "Explore Dubai investment opportunities with clear financial perspectives and access to licensed specialists.",
-      "ar": "استكشف فرص الاستثمار في دبي برؤية مالية واضحة، وبالوصول إلى مختصين مرخّصين.",
-      "sv": "Utforska investeringsmöjligheter i Dubai med tydliga finansiella perspektiv och tillgång till licensierade specialister.",
-      "fr": "Explorez les opportunités d'investissement à Dubaï avec un éclairage financier clair et un accès à des spécialistes agréés.",
-      "nl": "Verken investeringsopportuniteiten in Dubai met helder financieel inzicht en toegang tot erkende specialisten."
+      "en": "Clear financial analysis before you commit to a property or business investment in Dubai.",
+      "ar": "تحليل مالي واضح قبل أن تلتزم باستثمار عقاري أو تجاري في دبي.",
+      "fr": "Une analyse financière claire avant de vous engager dans un investissement immobilier ou d'entreprise à Dubaï.",
+      "nl": "Een heldere financiële analyse voor u zich engageert in een vastgoed- of bedrijfsinvestering in Dubai.",
+      "sv": "Tydlig finansiell analys innan du binder dig vid en fastighets- eller företagsinvestering i Dubai."
     },
     "inv_cta": {
-      "en": "Send an Investment Inquiry",
-      "ar": "أرسل استفسارًا استثماريًا",
-      "sv": "Skicka en investeringsförfrågan",
-      "fr": "Envoyer une demande d'investissement",
-      "nl": "Verstuur een investeringsaanvraag"
+      "en": "Request investment advice",
+      "ar": "اطلب استشارة استثمارية",
+      "fr": "Demander un conseil",
+      "nl": "Vraag investeringsadvies aan",
+      "sv": "Begär investeringsrådgivning"
     },
     "inv_h_eye": {
       "en": "How we help",
@@ -1131,11 +1376,11 @@
       "nl": "Voor internationale investeerders en particulieren: vastgoed, ondernemingen en kansen in Dubai."
     },
     "inv_disc": {
-      "en": "We do not act as a real estate broker or investment manager. Regulated activities and transactions are undertaken by appropriately licensed providers. We do not hold client funds or guarantee returns.",
-      "ar": "لا نعمل وسيطًا عقاريًا ولا مديرًا للاستثمار. تتولّى الأنشطة والمعاملات الخاضعة للتنظيم جهاتٌ مرخّصة لذلك. ولا نحتفظ بأموال العملاء ولا نضمن أي عائد.",
-      "sv": "Vi agerar inte som fastighetsmäklare eller förvaltare. Reglerad verksamhet och transaktioner utförs av licensierade aktörer. Vi förvaltar inga kundmedel och garanterar ingen avkastning.",
-      "fr": "Nous n'agissons ni comme agent immobilier ni comme gestionnaire d'investissement. Les activités et transactions réglementées sont réalisées par des prestataires dûment agréés. Nous ne détenons pas de fonds clients et ne garantissons aucun rendement.",
-      "nl": "Wij treden niet op als vastgoedmakelaar of vermogensbeheerder. Gereglementeerde activiteiten en transacties worden uitgevoerd door erkende dienstverleners. Wij beheren geen cliëntengelden en garanderen geen rendement."
+      "en": "Our role is advisory. We do not act as a real estate broker or investment manager and do not hold client funds; purchases and regulated transactions are carried out by appropriately licensed providers.",
+      "ar": "دورنا استشاري. لا نعمل وسيطًا عقاريًا ولا مديرًا للاستثمار ولا نحتفظ بأموال العملاء، وتتولّى جهات مرخّصة عمليات الشراء والمعاملات الخاضعة للتنظيم.",
+      "fr": "Notre rôle est consultatif. Nous n'agissons ni comme courtier immobilier ni comme gestionnaire d'investissement et ne détenons pas de fonds de clients ; les achats et opérations réglementées sont réalisés par des prestataires agréés.",
+      "nl": "Onze rol is adviserend. We treden niet op als vastgoedmakelaar of vermogensbeheerder en beheren geen cliëntengelden; aankopen en gereglementeerde transacties worden uitgevoerd door erkende dienstverleners.",
+      "sv": "Vår roll är rådgivande. Vi agerar inte som fastighetsmäklare eller förvaltare och hanterar inga klientmedel; köp och reglerade transaktioner utförs av licensierade aktörer."
     },
     "inv_band": {
       "en": "Explore opportunities with greater clarity.",
@@ -1147,32 +1392,32 @@
   },
   "page_concierge": {
     "con_eye": {
-      "en": "Pillar 03",
-      "ar": "الركيزة الثالثة",
-      "sv": "Pelare 03",
-      "fr": "Pilier 03",
-      "nl": "Pijler 03"
+      "en": "Private Client Advisory",
+      "ar": "استشارات العملاء الخاصين",
+      "fr": "Conseil clients privés",
+      "nl": "Advies voor privécliënten",
+      "sv": "Rådgivning för privatkunder"
     },
     "con_t": {
-      "en": "Dubai Private Concierge",
-      "ar": "الكونسيرج الخاص في دبي",
-      "sv": "Privat concierge i Dubai",
-      "fr": "Conciergerie privée à Dubaï",
-      "nl": "Private concierge in Dubai"
+      "en": "Relocation & Private Client Advisory",
+      "ar": "استشارات الانتقال والعملاء الخاصين",
+      "fr": "Conseil installation et clients privés",
+      "nl": "Advies voor verhuis en privécliënten",
+      "sv": "Rådgivning för flytt och privatkunder"
     },
     "con_s": {
-      "en": "Discreet, personalised coordination for visitors, executives and private clients.",
-      "ar": "تنسيق شخصي وبكل تكتّم للزوار والتنفيذيين والعملاء الخاصين.",
-      "sv": "Diskret, personlig samordning för besökare, chefer och privatkunder.",
-      "fr": "Une coordination discrète et personnalisée pour les visiteurs, les dirigeants et les clients privés.",
-      "nl": "Discrete, persoonlijke coördinatie voor bezoekers, leidinggevenden en privécliënten."
+      "en": "Planning and advice for your move and stay in Dubai, with one trusted point of contact.",
+      "ar": "تخطيط واستشارة لانتقالك وإقامتك في دبي، مع محاور واحد موثوق.",
+      "fr": "Planification et conseil pour votre installation et votre séjour à Dubaï, avec un interlocuteur de confiance.",
+      "nl": "Planning en advies voor uw verhuis en verblijf in Dubai, met één vertrouwd aanspreekpunt.",
+      "sv": "Planering och råd för din flytt och vistelse i Dubai, med en betrodd kontakt."
     },
     "con_cta": {
-      "en": "Send a Concierge Request",
-      "ar": "أرسل طلب كونسيرج",
-      "sv": "Skicka en concierge-förfrågan",
-      "fr": "Envoyer une demande de conciergerie",
-      "nl": "Verstuur een concierge-aanvraag"
+      "en": "Request advice",
+      "ar": "اطلب استشارة",
+      "fr": "Demander un conseil",
+      "nl": "Vraag advies aan",
+      "sv": "Begär rådgivning"
     },
     "con_h_eye": {
       "en": "Our private services",
@@ -1189,18 +1434,18 @@
       "nl": "Uw tijd, zorgvuldig geregeld."
     },
     "con_h_s": {
-      "en": "A single point of contact coordinating with trusted, licensed providers, so you can focus on why you came.",
-      "ar": "محاور واحد يتولى التنسيق مع مزوّدين مرخّصين وموثوقين، لتتفرغ لما جئت من أجله.",
-      "sv": "En kontaktperson som samarbetar med pålitliga, licensierade partner – så att du kan fokusera på det viktiga.",
-      "fr": "Un interlocuteur unique, en lien avec des prestataires agréés de confiance, pour que vous restiez concentré sur l'essentiel.",
-      "nl": "Eén aanspreekpunt dat samenwerkt met betrouwbare, erkende partners, zodat u zich op het essentiële kunt richten."
+      "en": "We advise and coordinate with trusted, licensed providers, so you can focus on why you came.",
+      "ar": "نقدّم الاستشارة وننسّق مع مزوّدين مرخّصين وموثوقين، لتتفرغ لما جئت من أجله.",
+      "fr": "Nous conseillons et coordonnons avec des prestataires agréés et de confiance, pour que vous vous consacriez à l'essentiel.",
+      "nl": "We adviseren en coördineren met betrouwbare, erkende dienstverleners, zodat u zich kunt richten op waarvoor u kwam.",
+      "sv": "Vi ger råd och samordnar med betrodda, licensierade leverantörer så att du kan fokusera på det du kom för."
     },
     "con_disc": {
-      "en": "Medical services and clinical decisions remain solely with licensed healthcare professionals. We provide coordination, not medical treatment or advice.",
-      "ar": "تبقى الخدمات الطبية والقرارات العلاجية من اختصاص المهنيين الصحيين المرخّصين وحدهم. نحن نقدّم التنسيق فقط، لا العلاج ولا المشورة الطبية.",
-      "sv": "Medicinska tjänster och kliniska beslut ligger helt hos legitimerad vårdpersonal. Vi samordnar – vi ger ingen medicinsk behandling eller rådgivning.",
-      "fr": "Les services médicaux et les décisions cliniques relèvent exclusivement de professionnels de santé agréés. Nous assurons la coordination, sans traitement ni conseil médical.",
-      "nl": "Medische diensten en klinische beslissingen blijven uitsluitend bij erkende zorgverleners. Wij coördineren; wij bieden geen medische behandeling of advies."
+      "en": "We provide advice and coordination only. Medical services and clinical decisions remain solely with licensed healthcare professionals.",
+      "ar": "نقدّم الاستشارة والتنسيق فقط، وتبقى الخدمات الطبية والقرارات العلاجية من اختصاص المهنيين الصحيين المرخّصين وحدهم.",
+      "fr": "Nous fournissons uniquement conseil et coordination. Les services médicaux et décisions cliniques relèvent exclusivement de professionnels de santé agréés.",
+      "nl": "We bieden uitsluitend advies en coördinatie. Medische diensten en klinische beslissingen blijven uitsluitend bij erkende zorgverleners.",
+      "sv": "Vi erbjuder endast rådgivning och samordning. Medicinska tjänster och kliniska beslut ligger enbart hos licensierad vårdpersonal."
     },
     "con_band": {
       "en": "Tell us what you need during your stay in Dubai.",
@@ -1331,6 +1576,369 @@
       "sv": "Senast uppdaterad: november 2026",
       "fr": "Dernière mise à jour : novembre 2026",
       "nl": "Laatst bijgewerkt: november 2026"
+    }
+  },
+  "page_restaurants": {
+    "rs_eye": {
+      "en": "Hospitality Management Consultancy",
+      "ar": "الاستشارات الإدارية للضيافة",
+      "fr": "Conseil en gestion de la restauration",
+      "nl": "Managementadvies voor horeca",
+      "sv": "Managementrådgivning för hospitality"
+    },
+    "rs_t": {
+      "en": "Restaurant & Hospitality Consultancy",
+      "ar": "استشارات إدارة المطاعم والضيافة",
+      "fr": "Conseil en restauration et hôtellerie",
+      "nl": "Advies voor restaurants en horeca",
+      "sv": "Rådgivning för restauranger och hospitality"
+    },
+    "rs_s": {
+      "en": "Know your real profit from every dish, every branch and every month.",
+      "ar": "اعرف ربحك الحقيقي من كل طبق وكل فرع وكل شهر.",
+      "fr": "Connaissez votre vraie marge sur chaque plat, chaque établissement et chaque mois.",
+      "nl": "Ken uw echte winst per gerecht, per vestiging en per maand.",
+      "sv": "Känn din verkliga vinst per rätt, per enhet och per månad."
+    },
+    "rs_cta": {
+      "en": "Request a Restaurant Health Check",
+      "ar": "اطلب الفحص الإداري والربحي",
+      "fr": "Demander un bilan restaurant",
+      "nl": "Vraag een restaurantdoorlichting aan",
+      "sv": "Begär en restaurangkontroll"
+    },
+    "rs_h_eye": {
+      "en": "What we do",
+      "ar": "ما نقدّمه",
+      "fr": "Ce que nous faisons",
+      "nl": "Wat we doen",
+      "sv": "Vad vi gör"
+    },
+    "rs_h_t": {
+      "en": "Control that shows on the bottom line",
+      "ar": "رقابة تظهر في صافي الربح",
+      "fr": "Un contrôle qui se voit sur le résultat",
+      "nl": "Controle die u terugziet in de winst",
+      "sv": "Kontroll som syns på sista raden"
+    },
+    "rs_h_s": {
+      "en": "A monthly service for owners who want numbers they can trust, not guesswork.",
+      "ar": "خدمة شهرية لأصحاب المطاعم الذين يريدون أرقامًا يثقون بها، لا تخمينًا.",
+      "fr": "Un service mensuel pour les propriétaires qui veulent des chiffres fiables, pas des suppositions.",
+      "nl": "Een maandelijkse dienst voor eigenaars die cijfers willen waarop ze kunnen bouwen, geen giswerk.",
+      "sv": "En månadstjänst för ägare som vill ha siffror att lita på, inte gissningar."
+    },
+    "rs_who_t": {
+      "en": "Who we work with",
+      "ar": "لمن نقدّم هذه الخدمات",
+      "fr": "Avec qui nous travaillons",
+      "nl": "Met wie we werken",
+      "sv": "Vilka vi arbetar med"
+    },
+    "rs_w1_t": {
+      "en": "Independent Restaurants",
+      "ar": "المطاعم المستقلة",
+      "fr": "Restaurants indépendants",
+      "nl": "Onafhankelijke restaurants",
+      "sv": "Fristående restauranger"
+    },
+    "rs_w1_d": {
+      "en": "From one to five branches.",
+      "ar": "من فرع واحد إلى خمسة فروع.",
+      "fr": "D'un à cinq établissements.",
+      "nl": "Van één tot vijf vestigingen.",
+      "sv": "Från en till fem enheter."
+    },
+    "rs_w2_t": {
+      "en": "Cafés & Coffee Shops",
+      "ar": "المقاهي",
+      "fr": "Cafés et coffee shops",
+      "nl": "Cafés en koffiebars",
+      "sv": "Kaféer och kaffebarer"
+    },
+    "rs_w2_d": {
+      "en": "Where small leaks add up fast.",
+      "ar": "حيث تتراكم التسرّبات الصغيرة بسرعة.",
+      "fr": "Là où les petites fuites s'additionnent vite.",
+      "nl": "Waar kleine lekken snel oplopen.",
+      "sv": "Där små läckor snabbt blir stora."
+    },
+    "rs_w3_t": {
+      "en": "Cloud Kitchens",
+      "ar": "المطابخ السحابية",
+      "fr": "Dark kitchens",
+      "nl": "Dark kitchens",
+      "sv": "Molnkök"
+    },
+    "rs_w3_d": {
+      "en": "Platform fees, packaging and food cost under control.",
+      "ar": "رسوم المنصات والتغليف وتكلفة الطعام تحت السيطرة.",
+      "fr": "Commissions des plateformes, emballages et coût matière maîtrisés.",
+      "nl": "Platformkosten, verpakking en foodcost onder controle.",
+      "sv": "Plattformsavgifter, förpackningar och råvarukostnad under kontroll."
+    },
+    "rs_w4_t": {
+      "en": "Hotels & Hospitality Groups",
+      "ar": "الفنادق ومجموعات الضيافة",
+      "fr": "Hôtels et groupes hôteliers",
+      "nl": "Hotels en horecagroepen",
+      "sv": "Hotell och hospitalitygrupper"
+    },
+    "rs_w4_d": {
+      "en": "Cost and control reviews across outlets.",
+      "ar": "مراجعة التكاليف والرقابة عبر المنافذ.",
+      "fr": "Revue des coûts et des contrôles sur tous les points de vente.",
+      "nl": "Doorlichting van kosten en controles over alle outlets.",
+      "sv": "Granskning av kostnader och kontroller i alla enheter."
+    },
+    "rs_band": {
+      "en": "Every dish should earn its place. Let's check yours.",
+      "ar": "يجب أن يستحق كل طبق مكانه. لنفحص أطباقك.",
+      "fr": "Chaque plat doit mériter sa place. Vérifions les vôtres.",
+      "nl": "Elk gerecht moet zijn plaats verdienen. Laten we de uwe nakijken.",
+      "sv": "Varje rätt ska förtjäna sin plats. Låt oss granska dina."
+    }
+  },
+  "page_tax": {
+    "tx_eye": {
+      "en": "FTA Approved Tax Agent",
+      "ar": "وكيلة ضرائب معتمدة",
+      "fr": "Agent fiscal agréé par la FTA",
+      "nl": "Door de FTA erkende belastingagent",
+      "sv": "Av FTA godkänt skatteombud"
+    },
+    "tx_t": {
+      "en": "Tax Services",
+      "ar": "الخدمات الضريبية",
+      "fr": "Services fiscaux",
+      "nl": "Fiscale diensten",
+      "sv": "Skattetjänster"
+    },
+    "tx_s": {
+      "en": "UAE Corporate Tax and VAT handled with precision, from advice to representation before the FTA.",
+      "ar": "ضريبة الشركات والقيمة المضافة في الإمارات بدقة، من الاستشارة حتى التمثيل أمام الهيئة الاتحادية للضرائب.",
+      "fr": "Impôt sur les sociétés et TVA aux Émirats traités avec précision, du conseil jusqu'à la représentation auprès de la FTA.",
+      "nl": "Vennootschapsbelasting en btw in de VAE nauwkeurig opgevolgd, van advies tot vertegenwoordiging bij de FTA.",
+      "sv": "Bolagsskatt och moms i Förenade Arabemiraten med precision, från rådgivning till representation inför FTA."
+    },
+    "tx_cta": {
+      "en": "Book a tax consultation",
+      "ar": "احجز استشارة ضريبية",
+      "fr": "Réserver une consultation fiscale",
+      "nl": "Boek een fiscaal adviesgesprek",
+      "sv": "Boka en skattekonsultation"
+    },
+    "tx_h_eye": {
+      "en": "What we do",
+      "ar": "ما نقدّمه",
+      "fr": "Ce que nous faisons",
+      "nl": "Wat we doen",
+      "sv": "Vad vi gör"
+    },
+    "tx_h_t": {
+      "en": "Compliance without surprises",
+      "ar": "امتثال بلا مفاجآت",
+      "fr": "La conformité sans surprises",
+      "nl": "Compliance zonder verrassingen",
+      "sv": "Efterlevnad utan överraskningar"
+    },
+    "tx_h_s": {
+      "en": "Advice, filings and reviews that keep your company ready for any question from the authority.",
+      "ar": "استشارات وإقرارات ومراجعات تبقي شركتك جاهزة لأي سؤال من الهيئة.",
+      "fr": "Conseil, déclarations et revues qui gardent votre entreprise prête pour toute question de l'administration.",
+      "nl": "Advies, aangiften en controles die uw onderneming klaar houden voor elke vraag van de autoriteit.",
+      "sv": "Rådgivning, deklarationer och genomgångar som håller företaget redo för myndighetens frågor."
+    },
+    "tx_who_t": {
+      "en": "Who we work with",
+      "ar": "لمن نقدّم هذه الخدمات",
+      "fr": "Avec qui nous travaillons",
+      "nl": "Met wie we werken",
+      "sv": "Vilka vi arbetar med"
+    },
+    "tx_w1_t": {
+      "en": "SMEs",
+      "ar": "الشركات الصغيرة والمتوسطة",
+      "fr": "PME",
+      "nl": "Kmo's",
+      "sv": "Små och medelstora företag"
+    },
+    "tx_w1_d": {
+      "en": "Building solid tax compliance from the start.",
+      "ar": "تبني امتثالًا ضريبيًا متينًا من البداية.",
+      "fr": "Une conformité fiscale solide dès le départ.",
+      "nl": "Vanaf de start een stevige fiscale compliance.",
+      "sv": "Stabil skatteefterlevnad från start."
+    },
+    "tx_w2_t": {
+      "en": "Free Zone Companies",
+      "ar": "شركات المناطق الحرة",
+      "fr": "Sociétés en zone franche",
+      "nl": "Vrijezonebedrijven",
+      "sv": "Frizonsföretag"
+    },
+    "tx_w2_d": {
+      "en": "Understanding qualifying income and obligations.",
+      "ar": "تفهم الدخل المؤهل والالتزامات.",
+      "fr": "Comprendre le revenu éligible et les obligations.",
+      "nl": "Inzicht in kwalificerend inkomen en verplichtingen.",
+      "sv": "Förstå kvalificerande inkomst och skyldigheter."
+    },
+    "tx_w3_t": {
+      "en": "Restaurants & Retail",
+      "ar": "المطاعم والتجزئة",
+      "fr": "Restaurants et commerce",
+      "nl": "Restaurants en retail",
+      "sv": "Restauranger och handel"
+    },
+    "tx_w3_d": {
+      "en": "VAT on daily sales, done right.",
+      "ar": "ضريبة القيمة المضافة على المبيعات اليومية بشكل صحيح.",
+      "fr": "La TVA sur les ventes quotidiennes, bien gérée.",
+      "nl": "Btw op dagelijkse verkoop, correct verwerkt.",
+      "sv": "Moms på daglig försäljning, rätt hanterad."
+    },
+    "tx_w4_t": {
+      "en": "Groups & Family Businesses",
+      "ar": "المجموعات والشركات العائلية",
+      "fr": "Groupes et entreprises familiales",
+      "nl": "Groepen en familiebedrijven",
+      "sv": "Koncerner och familjeföretag"
+    },
+    "tx_w4_d": {
+      "en": "Structures reviewed for tax efficiency and risk.",
+      "ar": "مراجعة الهياكل من حيث الكفاءة الضريبية والمخاطر.",
+      "fr": "Des structures revues sous l'angle fiscal et des risques.",
+      "nl": "Structuren doorgelicht op fiscale efficiëntie en risico.",
+      "sv": "Strukturer granskade för skatteeffektivitet och risk."
+    },
+    "tx_band": {
+      "en": "Keep your tax position clear and calm.",
+      "ar": "اجعل وضعك الضريبي واضحًا ومطمئنًا.",
+      "fr": "Gardez une situation fiscale claire et sereine.",
+      "nl": "Houd uw fiscale positie helder en rustig.",
+      "sv": "Håll skatteläget tydligt och tryggt."
+    }
+  },
+  "page_brokerage": {
+    "br_eye": {
+      "en": "Business Brokerage",
+      "ar": "الوساطة التجارية",
+      "fr": "Cession d'entreprises",
+      "nl": "Bedrijfsoverdracht",
+      "sv": "Företagsförmedling"
+    },
+    "br_t": {
+      "en": "Business Brokerage & Valuation",
+      "ar": "الوساطة في بيع الشركات وتقييمها",
+      "fr": "Cession et évaluation d'entreprises",
+      "nl": "Bedrijfsoverdracht en waardering",
+      "sv": "Företagsförmedling och värdering"
+    },
+    "br_s": {
+      "en": "Sell your business at the right value, or buy one with clear numbers, with discretion at every step.",
+      "ar": "بِع شركتك بالقيمة الصحيحة، أو اشترِ شركة بأرقام واضحة، بتكتّم في كل خطوة.",
+      "fr": "Vendez votre entreprise à sa juste valeur, ou achetez-en une avec des chiffres clairs, en toute discrétion.",
+      "nl": "Verkoop uw onderneming tegen de juiste waarde, of koop er een met heldere cijfers, discreet bij elke stap.",
+      "sv": "Sälj ditt företag till rätt värde eller köp ett med tydliga siffror, diskret i varje steg."
+    },
+    "br_cta": {
+      "en": "Start a confidential conversation",
+      "ar": "ابدأ محادثة سرّية",
+      "fr": "Démarrer un échange confidentiel",
+      "nl": "Start een vertrouwelijk gesprek",
+      "sv": "Starta ett konfidentiellt samtal"
+    },
+    "br_h_eye": {
+      "en": "What we do",
+      "ar": "ما نقدّمه",
+      "fr": "Ce que nous faisons",
+      "nl": "Wat we doen",
+      "sv": "Vad vi gör"
+    },
+    "br_h_t": {
+      "en": "From valuation to closing",
+      "ar": "من التقييم إلى إتمام الصفقة",
+      "fr": "De l'évaluation à la signature",
+      "nl": "Van waardering tot closing",
+      "sv": "Från värdering till avslut"
+    },
+    "br_h_s": {
+      "en": "We connect sellers and buyers and make sure both sides decide on real numbers.",
+      "ar": "نربط البائع بالمشتري، ونحرص على أن يقرر الطرفان بناءً على أرقام حقيقية.",
+      "fr": "Nous mettons en relation vendeurs et acheteurs et veillons à ce que chacun décide sur des chiffres réels.",
+      "nl": "We brengen verkopers en kopers samen en zorgen dat beide partijen beslissen op basis van echte cijfers.",
+      "sv": "Vi kopplar ihop säljare och köpare och ser till att båda beslutar på verkliga siffror."
+    },
+    "br_who_t": {
+      "en": "Who we work with",
+      "ar": "لمن نقدّم هذه الخدمات",
+      "fr": "Avec qui nous travaillons",
+      "nl": "Met wie we werken",
+      "sv": "Vilka vi arbetar med"
+    },
+    "br_w1_t": {
+      "en": "Owners Planning an Exit",
+      "ar": "أصحاب شركات يخططون للخروج",
+      "fr": "Dirigeants préparant une cession",
+      "nl": "Eigenaars die een exit plannen",
+      "sv": "Ägare som planerar exit"
+    },
+    "br_w1_d": {
+      "en": "Preparing the company to sell at its best value.",
+      "ar": "يجهّزون الشركة للبيع بأفضل قيمة.",
+      "fr": "Préparer l'entreprise pour la vendre au meilleur prix.",
+      "nl": "De onderneming klaarmaken voor verkoop tegen de beste waarde.",
+      "sv": "Förbereder företaget för försäljning till bästa värde."
+    },
+    "br_w2_t": {
+      "en": "Buyers & Investors",
+      "ar": "المشترون والمستثمرون",
+      "fr": "Acheteurs et investisseurs",
+      "nl": "Kopers en investeerders",
+      "sv": "Köpare och investerare"
+    },
+    "br_w2_d": {
+      "en": "Looking for an established business with real numbers.",
+      "ar": "يبحثون عن شركة قائمة بأرقام حقيقية.",
+      "fr": "À la recherche d'une entreprise établie aux chiffres réels.",
+      "nl": "Op zoek naar een gevestigde onderneming met echte cijfers.",
+      "sv": "Som söker ett etablerat företag med verkliga siffror."
+    },
+    "br_w3_t": {
+      "en": "Partners Restructuring",
+      "ar": "الشركاء عند إعادة الهيكلة",
+      "fr": "Associés en réorganisation",
+      "nl": "Vennoten bij herstructurering",
+      "sv": "Delägare vid omstrukturering"
+    },
+    "br_w3_d": {
+      "en": "Valuing shares when a partner enters or leaves.",
+      "ar": "تقييم الحصص عند دخول شريك أو خروجه.",
+      "fr": "Valoriser les parts lors de l'entrée ou de la sortie d'un associé.",
+      "nl": "Aandelen waarderen wanneer een vennoot in- of uitstapt.",
+      "sv": "Värdera andelar när en delägare kliver in eller ut."
+    },
+    "br_w4_t": {
+      "en": "Restaurants & SMEs for Sale",
+      "ar": "مطاعم وشركات صغيرة للبيع",
+      "fr": "Restaurants et PME à vendre",
+      "nl": "Restaurants en kmo's te koop",
+      "sv": "Restauranger och småföretag till salu"
+    },
+    "br_w4_d": {
+      "en": "Ready businesses looking for the right buyer.",
+      "ar": "شركات جاهزة تبحث عن المشتري المناسب.",
+      "fr": "Des affaires prêtes qui cherchent le bon acheteur.",
+      "nl": "Bedrijven die klaar zijn voor de juiste koper.",
+      "sv": "Färdiga verksamheter som söker rätt köpare."
+    },
+    "br_band": {
+      "en": "Thinking of selling or buying a business? Let's talk privately.",
+      "ar": "تفكّر في بيع شركة أو شرائها؟ لنتحدث على انفراد.",
+      "fr": "Vous pensez vendre ou acheter une entreprise ? Parlons-en en privé.",
+      "nl": "Denkt u aan het verkopen of kopen van een onderneming? Laten we vertrouwelijk praten.",
+      "sv": "Funderar du på att sälja eller köpa ett företag? Låt oss prata i förtroende."
     }
   }
 }

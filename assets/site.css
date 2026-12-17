@@ -852,3 +852,24 @@ html[lang=ar] .hd .nav a,html[lang=ar] .hd .mnav a{letter-spacing:0!important;fo
 @media (max-width:1120px){
   .mnav.open,.hd.nav-collapse .mnav.open{position:absolute!important;top:calc(100% + 6px)!important;inset-inline-end:16px!important;inset-inline-start:auto!important;margin:0!important;z-index:80}
 }
+
+/* ---------- four service areas + private client band (Dec 2026) ---------- */
+.pillars.four{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.pillars.four .bd{padding:26px 24px 28px}
+.pillars.four .ph{height:180px}
+@media (max-width:1180px){.pillars.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.pillars.four{grid-template-columns:1fr}}
+.pc-band{margin-top:34px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:stretch;background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:28px}
+.pc-band-h{display:flex;flex-direction:column;justify-content:center}
+.pc-band-h .h3{margin:12px 0 10px}
+.pc-band-h p{margin:0;color:var(--ink2);font-size:15px}
+.pc-link{display:flex;gap:16px;align-items:stretch;border:1px solid var(--line);border-radius:16px;overflow:hidden;color:var(--ink);text-decoration:none;transition:border-color .3s,box-shadow .3s}
+.pc-link:hover{border-color:var(--blush);box-shadow:var(--shadow)}
+.pc-link img{width:120px;flex:none;object-fit:cover}
+.pc-link>span{display:flex;flex-direction:column;gap:6px;padding:16px 16px 16px 0}
+[dir=rtl] .pc-link>span{padding:16px 0 16px 16px}
+.pc-link b{font-weight:600;font-size:16px;line-height:1.35}
+.pc-link>span>span{font-size:14px;color:var(--ink2);line-height:1.55}
+.pc-link .link{margin-top:auto;font-style:normal}
+@media (max-width:980px){.pc-band{grid-template-columns:1fr}}
+@media (max-width:480px){.pc-link img{width:92px}}

@@ -17,7 +17,7 @@ export const THRESHOLDS = { priority: 70, qualified: 50 }; // score >= threshold
 // (0.5) so a client is never disqualified for not sharing a budget.
 export const SERVICES = {
   realestate: {
-    label: "Real Estate Investment",
+    label: "Real Estate Investment Advisory",
     fit: 0.9,
     priorityNeedsBudget: true,
     budget: { lt1m: 0.35, "1-3m": 0.65, "3-5m": 0.85, "5-10m": 1, "10m+": 1, undecided: 0.5 },
@@ -29,14 +29,14 @@ export const SERVICES = {
     vague: { property: ["unsure"] },
   },
   advisory: {
-    label: "Business & Financial Advisory",
+    label: "Management, Tax & Brokerage",
     fit: 1,
     priorityNeedsBudget: false,
     // Business size is optional and only lightly informs budget alignment.
     budget: { startup: 0.5, lt5m: 0.65, "5-20m": 0.85, "20-100m": 1, "100m+": 1, undisclosed: 0.5, "": 0.5 },
     budgetField: "size",
     questions: {
-      support: { setup: "Business Setup & Structuring", transformation: "Financial Advisory & Business Transformation", tax: "Tax Advisory & Compliance", governance: "Corporate Governance & Risk Management", opportunities: "Investment & Business Opportunities", other: "Other" },
+      support: { setup: "Business Health Check & Management Consultancy", transformation: "Cost Control & Risk Management", tax: "Tax Advisory, FTA Representation & Accounts Certification", governance: "Restaurant & Hospitality Consultancy", opportunities: "Business Brokerage & Valuation", other: "Other" },
       profile: { owner: "Business Owner / Founder", investor: "Investor", executive: "Corporate Executive", family: "Family Business Representative", entrepreneur: "Entrepreneur / Startup Founder", other: "Other" },
       size: { startup: "Startup / Pre-Revenue", lt5m: "Below AED 5 million annual revenue", "5-20m": "AED 5–20 million", "20-100m": "AED 20–100 million", "100m+": "AED 100 million+", undisclosed: "Prefer not to disclose" },
     },
@@ -45,7 +45,7 @@ export const SERVICES = {
     vague: { support: ["other"] },
   },
   medical: {
-    label: "Medical & Aesthetic Concierge",
+    label: "Medical & Aesthetic Coordination",
     fit: 0.85,
     priorityNeedsBudget: true,
     budget: { lt15k: 0.4, "15-30k": 0.7, "30-60k": 0.9, "60k+": 1, private: 0.5 },
@@ -57,7 +57,7 @@ export const SERVICES = {
     vague: { procedure: ["other"] },
   },
   travel: {
-    label: "Luxury Travel & Lifestyle",
+    label: "Relocation & Lifestyle Planning",
     fit: 0.75,
     priorityNeedsBudget: true,
     budget: { lt20k: 0.4, "20-50k": 0.7, "50-100k": 0.9, "100k+": 1, private: 0.5 },

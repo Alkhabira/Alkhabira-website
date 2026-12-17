@@ -70,7 +70,8 @@ const SERVICES = {
     ["hand","Personalized Assistance for International Visitors","مساعدة شخصية للزوار الدوليين","A single point of contact throughout your time in Dubai.","محاور واحد يرافقك طوال وجودك في دبي."]
   ]
 };
-const PILLAR_NAMES={p1:["Business & Financial Advisory","الاستشارات المالية والأعمال","Affärs- och finansiell rådgivning","Conseil financier et aux entreprises","Zakelijk en financieel advies"],p2:["Investment & Real Estate","الاستثمار والعقارات","Investeringar och fastigheter","Investissement et immobilier","Investeringen en vastgoed"],p3:["Dubai Private Concierge","الكونسيرج الخاص في دبي","Privat concierge i Dubai","Conciergerie privée à Dubaï","Private concierge in Dubai"]};
+SERVICES.p4=[];SERVICES.p5=[];SERVICES.p6=[];
+const PILLAR_NAMES={p4:["Restaurant & Hospitality Consultancy","استشارات إدارة المطاعم والضيافة","Rådgivning för restauranger och hospitality","Conseil en restauration et hôtellerie","Advies voor restaurants en horeca"],p5:["Tax Services","الخدمات الضريبية","Skattetjänster","Services fiscaux","Fiscale diensten"],p6:["Business Brokerage & Valuation","الوساطة في بيع الشركات وتقييمها","Företagsförmedling och värdering","Cession et évaluation d'entreprises","Bedrijfsoverdracht en waardering"],p1:["Management Consultancy","الاستشارات الإدارية","Managementrådgivning","Conseil en management","Managementadvies"],p2:["Investment & Real Estate Advisory","استشارات الاستثمار والعقار","Investerings- och fastighetsrådgivning","Conseil en investissement et immobilier","Investerings- en vastgoedadvies"],p3:["Relocation & Private Client Advisory","استشارات الانتقال والعملاء الخاصين","Rådgivning för flytt och privatkunder","Conseil installation et clients privés","Advies voor verhuis en privécliënten"]};
 
 /* ---------- Arabic dictionary (English is the HTML source text) ---------- */
 const AR = {
@@ -196,10 +197,11 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
     <a href="index.html" class="logo" aria-label="Saida Afly Business Gateway"><img class="mark" src="img/logo-mark.png" alt="" width="92" height="46" onload="window.fitNav&&fitNav()"><span class="logo-t"><b>SAIDA AFLY</b><span>BUSINESS GATEWAY</span></span></a>
     <nav class="nav" aria-label="Main">
       <a href="index.html"${cur("home")} data-i="nav_home">Home</a>
-      <a href="advisory.html"${cur("advisory")} data-i="nav_s_services">Financial & Tax</a>
-      <a href="business-health-check.html"${cur("health")} data-i="nav_s_health">Health Check</a>
-      <a href="investment.html"${cur("investment")} data-i="nav_s_invest">Investment</a>
-      <a href="concierge.html"${cur("concierge")} data-i="nav_s_concierge">Concierge</a>
+      <a href="advisory.html"${cur("advisory")||cur("health")} data-i="nav_s_services">Consultancy</a>
+      <a href="restaurants.html"${cur("restaurants")} data-i="nav_s_rest">Restaurants</a>
+      <a href="tax.html"${cur("tax")} data-i="nav_s_tax">Tax</a>
+      <a href="brokerage.html"${cur("brokerage")} data-i="nav_s_broker">Brokerage</a>
+      <a href="investment.html"${cur("investment")||cur("concierge")} data-i="nav_s_private">Private Clients</a>
       <a href="insights.html"${cur("insights")} data-i="nav_insights">Insights</a>
       <a href="${home}#contact" data-i="nav_contact">Contact</a>
     </nav>
@@ -210,7 +212,7 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
     </div></div>
     <div class="mnav" id="mnav">
       <a href="index.html" data-i="nav_home">Home</a>
-      <a href="advisory.html" data-i="nav_services">Business & Financial Services</a><a href="business-health-check.html" data-i="nav_health">Business Health Check</a><a href="investment.html" data-i="nav_invest">Investment Opportunities</a><a href="concierge.html" data-i="nav_concierge">Private Concierge</a>
+      <a href="advisory.html" data-i="nav_services">Management Consultancy</a><a href="business-health-check.html" data-i="nav_health">Business Health Check</a><a href="restaurants.html" data-i="dd_p4">Restaurant & Hospitality Consultancy</a><a href="tax.html" data-i="dd_p5">Tax Services</a><a href="brokerage.html" data-i="dd_p6">Business Brokerage & Valuation</a><a href="investment.html" data-i="nav_invest">Investment & Real Estate Advisory</a><a href="concierge.html" data-i="nav_concierge">Relocation & Private Client Advisory</a>
       <a href="insights.html" data-i="nav_insights">Insights</a><a href="${home}#contact" data-i="nav_contact">Contact</a>
       <button type="button" class="btn btn-blush" style="margin-top:10px" data-open="consultation" data-i="hd_cta">Book a Private Consultation</button>
     </div></div>`;
@@ -227,11 +229,11 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
         <p style="margin:20px 0 0;max-width:340px" data-i="ft_desc">Premium business advisory and private client services in Dubai, combining professional expertise with personal attention.</p>
         <div class="social"><a href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener" aria-label="WhatsApp">${WA_SVG}</a>${li}<a href="mailto:${CONFIG.email}" aria-label="Email">${ico("doc",18)}</a></div></div>
       <div><h4 data-i="ft_nav">Navigate</h4><ul><li><a href="index.html" data-i="nav_home">Home</a></li><li><a href="insights.html" data-i="nav_insights">Insights</a></li><li><a href="${home}#contact" data-i="nav_contact">Contact</a></li></ul></div>
-      <div><h4 data-i="ft_services">Services</h4><ul><li><a href="advisory.html" data-i="dd_p1">Business & Financial Advisory</a></li><li><a href="business-health-check.html" data-i="nav_health">Business Health Check</a></li><li><a href="investment.html" data-i="dd_p2">Investment & Real Estate</a></li><li><a href="concierge.html" data-i="dd_p3">Dubai Private Concierge</a></li></ul></div>
+      <div><h4 data-i="ft_services">Services</h4><ul><li><a href="advisory.html" data-i="dd_p1">Management Consultancy</a></li><li><a href="business-health-check.html" data-i="nav_health">Business Health Check</a></li><li><a href="restaurants.html" data-i="dd_p4">Restaurant & Hospitality Consultancy</a></li><li><a href="tax.html" data-i="dd_p5">Tax Services</a></li><li><a href="brokerage.html" data-i="dd_p6">Business Brokerage & Valuation</a></li><li><a href="investment.html" data-i="dd_p2">Investment & Real Estate Advisory</a></li><li><a href="concierge.html" data-i="dd_p3">Relocation & Private Client Advisory</a></li></ul></div>
       <div><h4 data-i="ft_contact">Contact</h4><ul><li><a href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener" dir="ltr">${CONFIG.whatsappDisplay}</a></li><li><a href="mailto:${CONFIG.email}">${CONFIG.email}</a></li><li data-i="city">Dubai, United Arab Emirates</li></ul></div>
     </div>
     <p class="ft-disc" data-i="ft_disc">Saida Afly Business Gateway provides advisory, introduction and coordination services. Regulated activities — including real estate brokerage, investment management and medical services — are carried out by appropriately licensed providers. Nothing on this website constitutes investment advice or a guarantee of any return.</p>
-    <div class="ft-bot"><span data-i="ft_rights">© 2026 Saida Afly Business Gateway. All rights reserved.</span><nav><a href="privacy.html" data-i="ft_privacy">Privacy Policy</a><a href="terms.html" data-i="ft_terms">Terms & Conditions</a></nav></div>
+    <div class="ft-bot"><span data-i="ft_rights">© 2026 SAI Business Gateway FZ-LLC. All rights reserved.</span><nav><a href="privacy.html" data-i="ft_privacy">Privacy Policy</a><a href="terms.html" data-i="ft_terms">Terms & Conditions</a></nav></div>
   </div>`;
   document.body.append(ft);
 
@@ -274,8 +276,8 @@ let QTYPE="consultation";
 function buildServiceSelect(){
   const s=document.getElementById("qService");if(!s)return;
   const keep=s.value;const i={ar:1,sv:2,fr:3,nl:4}[LANG]||0;
-  const order=QTYPE==="investment"?["p2","p1","p3"]:QTYPE==="concierge"?["p3","p1","p2"]:["p1","p2","p3"];
-  s.innerHTML=`<option value="">${T("f_choose","Select a service")}</option>`+order.map(p=>`<optgroup label="${PILLAR_NAMES[p][i]}">`+SERVICES[p].map(x=>`<option value="${x[1]}">${svcT(x)}</option>`).join("")+`</optgroup>`).join("");
+  const order=QTYPE==="investment"?["p2","p3","p1","p4","p5","p6"]:QTYPE==="concierge"?["p3","p2","p1","p4","p5","p6"]:["p1","p4","p5","p6","p2","p3"];
+  s.innerHTML=`<option value="">${T("f_choose","Select a service")}</option>`+order.filter(p=>SERVICES[p]&&SERVICES[p].length&&PILLAR_NAMES[p]).map(p=>`<optgroup label="${PILLAR_NAMES[p][i]}">`+SERVICES[p].map(x=>`<option value="${x[1]}">${svcT(x)}</option>`).join("")+`</optgroup>`).join("");
   if(keep)s.value=keep;
 }
 function setType(t){
@@ -361,7 +363,7 @@ async function loadContent(){
   if(settings)["whatsapp","whatsappDisplay","email","linkedin"].forEach(k=>{if(settings[k]!==undefined)CONFIG[k]=String(settings[k]).trim()});
   CONFIG.whatsapp=CONFIG.whatsapp.replace(/\D/g,"");
   if(images)IMAGES=images;
-  if(services){const m={advisory:"p1",investment:"p2",concierge:"p3"};Object.entries(m).forEach(([k,p])=>{if(Array.isArray(services[k])&&services[k].length)SERVICES[p]=services[k].map(x=>[x.icon||"star",x.title_en||"",x.title_ar||x.title_en||"",x.desc_en||"",x.desc_ar||x.desc_en||"",x.title_sv||x.title_en||"",x.desc_sv||x.desc_en||"",x.title_fr||x.title_en||"",x.desc_fr||x.desc_en||"",x.title_nl||x.title_en||"",x.desc_nl||x.desc_en||""])})}
+  if(services){const m={advisory:"p1",investment:"p2",concierge:"p3",hospitality:"p4",tax:"p5",brokerage:"p6"};Object.entries(m).forEach(([k,p])=>{if(Array.isArray(services[k])&&services[k].length)SERVICES[p]=services[k].map(x=>[x.icon||"star",x.title_en||"",x.title_ar||x.title_en||"",x.desc_en||"",x.desc_ar||x.desc_en||"",x.title_sv||x.title_en||"",x.desc_sv||x.desc_en||"",x.title_fr||x.title_en||"",x.desc_fr||x.desc_en||"",x.title_nl||x.title_en||"",x.desc_nl||x.desc_en||""])})}
   if(ins&&Array.isArray(ins.articles))INSIGHTS=ins.articles.map(a=>({id:a.slug,cat:a.category,minutes:a.minutes||3,en:{title:a.title_en,excerpt:a.excerpt_en||""},ar:{title:a.title_ar||a.title_en,excerpt:a.excerpt_ar||a.excerpt_en||""},sv:{title:a.title_sv||a.title_en,excerpt:a.excerpt_sv||a.excerpt_en||""},fr:{title:a.title_fr||a.title_en,excerpt:a.excerpt_fr||a.excerpt_en||""},nl:{title:a.title_nl||a.title_en,excerpt:a.excerpt_nl||a.excerpt_en||""},body:a.published&&a.body_en?{en:a.body_en,ar:a.body_ar||a.body_en,sv:a.body_sv||a.body_en,fr:a.body_fr||a.body_en,nl:a.body_nl||a.body_en}:null}));
 }
 function applyImages(){document.querySelectorAll("[data-ico]").forEach(e=>{e.innerHTML=ico(e.dataset.ico,24)});
@@ -387,7 +389,7 @@ async function init(){
   const bg=document.getElementById("burger"),mn=document.getElementById("mnav");
   bg.addEventListener("click",()=>{const o=mn.classList.toggle("open");bg.setAttribute("aria-expanded",o)});
   mn.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mn.classList.remove("open");bg.setAttribute("aria-expanded",false)}));
-  document.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o){e.preventDefault();mn.classList.remove("open");const pg=document.body.dataset.page,tp=o.dataset.open;const sv=tp==="investment"?"realestate":tp==="health"?"advisory":(tp==="consultation"&&(pg==="advisory"||pg==="health"))?"advisory":"";location.href="private-consultation.html"+(sv?"?s="+sv:"");return}if(e.target.closest("[data-close]"))closeModal()});
+  document.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o){e.preventDefault();mn.classList.remove("open");const pg=document.body.dataset.page,tp=o.dataset.open;const sv=tp==="investment"?"realestate":tp==="health"?"advisory":(tp==="consultation"&&["advisory","health","restaurants","tax","brokerage"].includes(pg))?"advisory":"";location.href="private-consultation.html"+(sv?"?s="+sv:"");return}if(e.target.closest("[data-close]"))closeModal()});
   document.getElementById("mClose").addEventListener("click",closeModal);
   document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")closeModal()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});

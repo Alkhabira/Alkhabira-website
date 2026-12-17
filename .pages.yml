@@ -25,6 +25,9 @@ content:
       - { name: pillar1, label: "Advisory image", type: image }
       - { name: pillar2, label: "Investment image", type: image }
       - { name: pillar3, label: "Concierge image", type: image }
+      - { name: pillar4, label: "Restaurants image", type: image }
+      - { name: pillar5, label: "Tax image", type: image }
+      - { name: pillar6, label: "Brokerage image", type: image }
       - { name: banner_left, label: "Banner — left image", type: image }
       - { name: banner_right, label: "Banner — right image", type: image }
   - name: insights
@@ -67,7 +70,64 @@ content:
     format: json
     fields:
       - name: advisory
-        label: "Business & Financial Advisory services"
+        label: "Management Consultancy services"
+        type: object
+        list: true
+        fields:
+          - name: icon
+            label: Icon
+            type: select
+            options: { values: [chart, tax, shield, doc, cycle, building, compass, gear, tower, key, search, users, briefcase, globe, link, med, plane, bed, car, home, star, hand] }
+          - { name: title_en, label: "Title (English)", type: string }
+          - { name: title_ar, label: "العنوان (عربي)", type: string }
+          - { name: title_sv, label: "Titel (svenska)", type: string }
+          - { name: title_fr, label: "Titre (français)", type: string }
+          - { name: title_nl, label: "Titel (Nederlands)", type: string }
+          - { name: desc_en, label: "Description (English)", type: text }
+          - { name: desc_ar, label: "الوصف (عربي)", type: text }
+          - { name: desc_sv, label: "Beskrivning (svenska)", type: text }
+          - { name: desc_fr, label: "Description (français)", type: text }
+          - { name: desc_nl, label: "Beschrijving (Nederlands)", type: text }
+      - name: hospitality
+        label: "Restaurant & Hospitality Consultancy services"
+        type: object
+        list: true
+        fields:
+          - name: icon
+            label: Icon
+            type: select
+            options: { values: [chart, tax, shield, doc, cycle, building, compass, gear, tower, key, search, users, briefcase, globe, link, med, plane, bed, car, home, star, hand] }
+          - { name: title_en, label: "Title (English)", type: string }
+          - { name: title_ar, label: "العنوان (عربي)", type: string }
+          - { name: title_sv, label: "Titel (svenska)", type: string }
+          - { name: title_fr, label: "Titre (français)", type: string }
+          - { name: title_nl, label: "Titel (Nederlands)", type: string }
+          - { name: desc_en, label: "Description (English)", type: text }
+          - { name: desc_ar, label: "الوصف (عربي)", type: text }
+          - { name: desc_sv, label: "Beskrivning (svenska)", type: text }
+          - { name: desc_fr, label: "Description (français)", type: text }
+          - { name: desc_nl, label: "Beschrijving (Nederlands)", type: text }
+      - name: tax
+        label: "Tax services"
+        type: object
+        list: true
+        fields:
+          - name: icon
+            label: Icon
+            type: select
+            options: { values: [chart, tax, shield, doc, cycle, building, compass, gear, tower, key, search, users, briefcase, globe, link, med, plane, bed, car, home, star, hand] }
+          - { name: title_en, label: "Title (English)", type: string }
+          - { name: title_ar, label: "العنوان (عربي)", type: string }
+          - { name: title_sv, label: "Titel (svenska)", type: string }
+          - { name: title_fr, label: "Titre (français)", type: string }
+          - { name: title_nl, label: "Titel (Nederlands)", type: string }
+          - { name: desc_en, label: "Description (English)", type: text }
+          - { name: desc_ar, label: "الوصف (عربي)", type: text }
+          - { name: desc_sv, label: "Beskrivning (svenska)", type: text }
+          - { name: desc_fr, label: "Description (français)", type: text }
+          - { name: desc_nl, label: "Beschrijving (Nederlands)", type: text }
+      - name: brokerage
+        label: "Business Brokerage & Valuation services"
         type: object
         list: true
         fields:
@@ -86,7 +146,7 @@ content:
           - { name: desc_fr, label: "Description (français)", type: text }
           - { name: desc_nl, label: "Beschrijving (Nederlands)", type: text }
       - name: investment
-        label: "Investment & Real Estate services"
+        label: "Investment & Real Estate Advisory services"
         type: object
         list: true
         fields:
@@ -105,7 +165,7 @@ content:
           - { name: desc_fr, label: "Description (français)", type: text }
           - { name: desc_nl, label: "Beschrijving (Nederlands)", type: text }
       - name: concierge
-        label: "Private Concierge services"
+        label: "Relocation & Private Client Advisory services"
         type: object
         list: true
         fields:
