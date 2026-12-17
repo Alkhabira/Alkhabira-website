@@ -982,39 +982,39 @@
       "sv": "Managementrådgivning"
     },
     "s1_d": {
-      "en": "We show where your business makes and loses money, and stop the leaks.",
-      "ar": "نكشف أين تربح شركتك وأين تخسر، ونوقف التسرّب.",
-      "fr": "Nous montrons où votre entreprise gagne et perd de l'argent, et stoppons les fuites.",
-      "nl": "We tonen waar uw onderneming geld verdient en verliest, en stoppen de lekken.",
-      "sv": "Vi visar var företaget tjänar och förlorar pengar, och stoppar läckorna."
+      "en": "When decisions stall or responsibilities overlap, we help you clarify who owns what, improve how work gets done, and keep projects moving.",
+      "ar": "عندما تتعثر القرارات أو تتداخل المسؤوليات، نساعدك على تحديد من يملك كل مهمة، وتحسين طريقة إنجاز العمل، والحفاظ على سير المشاريع.",
+      "fr": "Quand les décisions bloquent ou que les responsabilités se chevauchent, nous vous aidons à clarifier qui fait quoi, à améliorer l’organisation du travail et à faire avancer les projets.",
+      "nl": "Wanneer beslissingen vastlopen of verantwoordelijkheden overlappen, helpen we u duidelijk te maken wie waarvoor verantwoordelijk is, de werking te verbeteren en projecten in beweging te houden.",
+      "sv": "När beslut fastnar eller ansvar överlappar hjälper vi dig att klargöra vem som äger vad, förbättra arbetssätten och hålla projekten i rörelse."
     },
     "s1_l1": {
       "en": "Business Health Check",
       "ar": "فحص صحة الأعمال",
-      "fr": "Bilan de santé d'entreprise",
+      "fr": "Bilan de santé d’entreprise",
       "nl": "Bedrijfsdoorlichting",
       "sv": "Företagshälsokontroll"
     },
     "s1_l2": {
-      "en": "Cost control & risk management",
+      "en": "Operational processes and team responsibilities",
+      "ar": "العمليات التشغيلية ومسؤوليات الفريق",
+      "fr": "Processus opérationnels et responsabilités des équipes",
+      "nl": "Operationele processen en teamverantwoordelijkheden",
+      "sv": "Operativa processer och teamansvar"
+    },
+    "s1_l3": {
+      "en": "Cost control and risk management",
       "ar": "ضبط التكاليف وإدارة المخاطر",
-      "fr": "Maîtrise des coûts et des risques",
+      "fr": "Maîtrise des coûts et gestion des risques",
       "nl": "Kostenbeheersing en risicobeheer",
       "sv": "Kostnadskontroll och riskhantering"
     },
-    "s1_l3": {
-      "en": "Project management",
-      "ar": "إدارة المشاريع",
-      "fr": "Gestion de projet",
-      "nl": "Projectmanagement",
-      "sv": "Projektledning"
-    },
     "s1_l4": {
-      "en": "Team coaching on the numbers",
-      "ar": "كوتشينغ الفرق على فهم الأرقام",
-      "fr": "Coaching des équipes sur les chiffres",
-      "nl": "Teamcoaching rond de cijfers",
-      "sv": "Teamcoachning kring siffrorna"
+      "en": "Project management and team coaching",
+      "ar": "إدارة المشاريع وكوتشينغ الفرق",
+      "fr": "Gestion de projet et coaching d’équipes",
+      "nl": "Projectmanagement en teamcoaching",
+      "sv": "Projektledning och teamcoachning"
     },
     "s2_t": {
       "en": "Hospitality Management",
@@ -1024,39 +1024,39 @@
       "sv": "Hospitality Management"
     },
     "s2_d": {
-      "en": "Know your real profit from every dish and every branch, every month.",
-      "ar": "اعرف ربحك الحقيقي من كل طبق وكل فرع، كل شهر.",
-      "fr": "Connaissez votre vraie marge sur chaque plat et chaque établissement, chaque mois.",
-      "nl": "Ken uw echte winst per gerecht en per vestiging, elke maand.",
-      "sv": "Känn din verkliga vinst per rätt och per enhet, varje månad."
+      "en": "Our Restaurant & Café Health Check covers every area of your operation, from sales and menu pricing to purchasing, inventory, staffing, internal controls, and tax compliance. We review your operations on site, show you where profits are slipping and what to fix first, then follow up monthly to track progress.",
+      "ar": "يغطي «الفحص الإداري والربحي للمطاعم والمقاهي» كل جوانب عملك، من المبيعات وتسعير القائمة إلى المشتريات والمخزون والموظفين والرقابة الداخلية والامتثال الضريبي. نراجع عملياتك في موقعك، ونريك أين يتسرّب ربحك وما الذي يجب إصلاحه أولًا، ثم نتابع معك شهريًا لقياس التقدّم.",
+      "fr": "Notre bilan de santé restaurants et cafés couvre chaque aspect de votre activité, des ventes et du prix des plats aux achats, aux stocks, au personnel, au contrôle interne et à la conformité fiscale. Nous examinons votre activité sur place, vous montrons où la marge s’échappe et quoi corriger en priorité, puis assurons un suivi mensuel des progrès.",
+      "nl": "Onze doorlichting voor restaurants en cafés behandelt elk onderdeel van uw zaak, van verkoop en menuprijzen tot aankoop, voorraad, personeel, interne controle en fiscale compliance. We bekijken uw werking ter plaatse, tonen waar de winst wegloopt en wat u eerst moet aanpakken, en volgen de vooruitgang maandelijks op.",
+      "sv": "Vår hälsokontroll för restauranger och kaféer täcker hela verksamheten, från försäljning och menypriser till inköp, lager, personal, intern kontroll och skatteefterlevnad. Vi granskar verksamheten på plats, visar var vinsten läcker och vad som ska åtgärdas först, och följer sedan upp varje månad."
     },
     "s2_l1": {
-      "en": "Monthly management & profit review",
-      "ar": "مراجعة إدارية وربحية شهرية",
-      "fr": "Revue mensuelle de gestion et de rentabilité",
-      "nl": "Maandelijkse beheer- en winstanalyse",
-      "sv": "Månatlig genomgång av styrning och lönsamhet"
+      "en": "Sales performance, menu engineering, and pricing",
+      "ar": "أداء المبيعات وهندسة القائمة والتسعير",
+      "fr": "Performance des ventes, ingénierie de menu et prix",
+      "nl": "Verkoopprestaties, menu-engineering en prijszetting",
+      "sv": "Försäljning, menyanalys och prissättning"
     },
     "s2_l2": {
-      "en": "Waste & inventory control",
-      "ar": "ضبط الهدر والمخزون",
-      "fr": "Maîtrise des pertes et des stocks",
-      "nl": "Beheersing van verspilling en voorraad",
-      "sv": "Kontroll av svinn och lager"
+      "en": "Purchasing, inventory, food waste, and labour costs",
+      "ar": "المشتريات والمخزون وهدر الطعام وتكاليف العمالة",
+      "fr": "Achats, stocks, gaspillage alimentaire et coûts de personnel",
+      "nl": "Aankoop, voorraad, voedselverspilling en personeelskosten",
+      "sv": "Inköp, lager, matsvinn och personalkostnader"
     },
     "s2_l3": {
-      "en": "POS, cash & bank reconciliation",
-      "ar": "مطابقة نقاط البيع والنقد والبنك",
-      "fr": "Rapprochement caisse, espèces et banque",
-      "nl": "Afstemming kassa, cash en bank",
-      "sv": "Avstämning av kassa, kontanter och bank"
+      "en": "Internal controls and reconciliation of POS, cash, and bank records",
+      "ar": "الرقابة الداخلية ومطابقة نقاط البيع والنقد والبنك",
+      "fr": "Contrôle interne et rapprochement caisse, espèces et banque",
+      "nl": "Interne controle en afstemming van kassa, cash en bank",
+      "sv": "Intern kontroll och avstämning av kassa, kontanter och bank"
     },
     "s2_l4": {
-      "en": "Menu & dish profitability",
-      "ar": "ربحية القائمة وكل طبق",
-      "fr": "Rentabilité de la carte",
-      "nl": "Rendabiliteit van het menu",
-      "sv": "Menyns lönsamhet"
+      "en": "Profitability, cash flow, and tax compliance review",
+      "ar": "مراجعة الربحية والتدفق النقدي والامتثال الضريبي",
+      "fr": "Rentabilité, trésorerie et conformité fiscale",
+      "nl": "Rendabiliteit, cashflow en fiscale compliance",
+      "sv": "Lönsamhet, kassaflöde och skatteefterlevnad"
     },
     "s3_t": {
       "en": "Tax Services",
@@ -1066,39 +1066,39 @@
       "sv": "Skattetjänster"
     },
     "s3_d": {
-      "en": "VAT, Excise Tax and Corporate Tax, handled by a Tax Agent approved by the Federal Tax Authority.",
-      "ar": "ضريبة القيمة المضافة والضريبة الانتقائية وضريبة الشركات، مع وكيل ضرائب معتمد لدى الهيئة الاتحادية للضرائب.",
-      "fr": "TVA, droits d'accise et impôt sur les sociétés, pris en charge par un agent fiscal agréé par l'Autorité fédérale des impôts.",
-      "nl": "Btw, accijnzen en vennootschapsbelasting, verzorgd door een belastingagent erkend door de Federale Belastingautoriteit.",
-      "sv": "Moms, punktskatt och bolagsskatt, hanterat av ett skatteombud godkänt av den federala skattemyndigheten."
+      "en": "Know what to register for, what to file, and when. Get support with VAT, Excise Tax, and Corporate Tax from a tax agent registered with the UAE Federal Tax Authority.",
+      "ar": "اعرف ما الذي يجب التسجيل فيه، وما الذي يجب تقديمه، ومتى. احصل على دعم في ضريبة القيمة المضافة والضريبة الانتقائية وضريبة الشركات من وكيل ضرائب مسجّل لدى الهيئة الاتحادية للضرائب.",
+      "fr": "Sachez à quoi vous inscrire, quoi déclarer et quand. Bénéficiez d’un accompagnement en TVA, droits d’accise et impôt sur les sociétés par un agent fiscal enregistré auprès de l’Autorité fédérale des impôts.",
+      "nl": "Weet waarvoor u zich moet registreren, wat u moet aangeven en wanneer. Krijg ondersteuning voor btw, accijnzen en vennootschapsbelasting van een belastingagent geregistreerd bij de Federale Belastingautoriteit.",
+      "sv": "Vet vad du ska registrera dig för, vad du ska deklarera och när. Få stöd med moms, punktskatt och bolagsskatt från ett skatteombud registrerat hos den federala skattemyndigheten."
     },
     "s3_l1": {
-      "en": "Registration & tax returns",
-      "ar": "التسجيل الضريبي والإقرارات",
-      "fr": "Immatriculation et déclarations",
-      "nl": "Registratie en aangiften",
-      "sv": "Registrering och deklarationer"
+      "en": "Tax registration and return preparation",
+      "ar": "التسجيل الضريبي وإعداد الإقرارات",
+      "fr": "Immatriculation fiscale et préparation des déclarations",
+      "nl": "Fiscale registratie en opmaak van aangiften",
+      "sv": "Skatteregistrering och upprättande av deklarationer"
     },
     "s3_l2": {
-      "en": "Tax advisory",
-      "ar": "الاستشارات الضريبية",
-      "fr": "Conseil fiscal",
-      "nl": "Fiscaal advies",
-      "sv": "Skatterådgivning"
+      "en": "Tax advisory and compliance reviews",
+      "ar": "الاستشارات الضريبية ومراجعات الامتثال",
+      "fr": "Conseil fiscal et revues de conformité",
+      "nl": "Fiscaal advies en compliancecontroles",
+      "sv": "Skatterådgivning och efterlevnadsgranskning"
     },
     "s3_l3": {
-      "en": "Representation before the FTA",
+      "en": "Representation before the Federal Tax Authority",
       "ar": "التمثيل أمام الهيئة الاتحادية للضرائب",
-      "fr": "Représentation auprès de la FTA",
-      "nl": "Vertegenwoordiging bij de FTA",
-      "sv": "Representation inför FTA"
+      "fr": "Représentation auprès de l’Autorité fédérale des impôts",
+      "nl": "Vertegenwoordiging bij de Federale Belastingautoriteit",
+      "sv": "Representation inför den federala skattemyndigheten"
     },
     "s3_l4": {
-      "en": "Accounts examination & certification",
-      "ar": "فحص الحسابات والتصديق عليها",
-      "fr": "Examen et certification des comptes",
-      "nl": "Onderzoek en certificering van rekeningen",
-      "sv": "Granskning och intygande av räkenskaper"
+      "en": "Review of accounting records for tax compliance",
+      "ar": "مراجعة السجلات المحاسبية للامتثال الضريبي",
+      "fr": "Revue des écritures comptables pour la conformité fiscale",
+      "nl": "Controle van de boekhouding op fiscale compliance",
+      "sv": "Granskning av bokföringen för skatteefterlevnad"
     },
     "s4_t": {
       "en": "Deal Gateway",
@@ -1108,39 +1108,39 @@
       "sv": "Deal Gateway"
     },
     "s4_d": {
-      "en": "Sell your business or buy one at the right value, in full confidence.",
-      "ar": "اعرض شركتك للبيع أو اشترِ شركة بالقيمة الصحيحة، وبسرّية تامة.",
-      "fr": "Vendez votre entreprise ou achetez-en une à sa juste valeur, en toute confidentialité.",
-      "nl": "Verkoop of koop een onderneming tegen de juiste waarde, volledig vertrouwelijk.",
-      "sv": "Sälj eller köp ett företag till rätt värde, helt konfidentiellt."
+      "en": "If you’re selling your business or looking to buy one, we help you understand its value, connect with potential buyers or sellers confidentially, and move the deal forward.",
+      "ar": "إن كنت تبيع شركتك أو تبحث عن شركة لشرائها، نساعدك على معرفة قيمتها، والتواصل بسرّية مع المشترين أو البائعين المحتملين، والمضي بالصفقة إلى الأمام.",
+      "fr": "Que vous vendiez votre entreprise ou cherchiez à en acheter une, nous vous aidons à en connaître la valeur, à entrer en contact en toute confidentialité avec des acheteurs ou vendeurs potentiels et à faire avancer l’opération.",
+      "nl": "Verkoopt u uw onderneming of zoekt u er een om te kopen? Wij helpen u de waarde te kennen, vertrouwelijk in contact te komen met mogelijke kopers of verkopers en de deal vooruit te helpen.",
+      "sv": "Säljer du ditt företag eller vill du köpa ett? Vi hjälper dig att förstå värdet, ta konfidentiell kontakt med möjliga köpare eller säljare och driva affären framåt."
     },
     "s4_l1": {
       "en": "Business valuation",
       "ar": "تقييم الشركات",
-      "fr": "Évaluation d'entreprise",
+      "fr": "Évaluation d’entreprise",
       "nl": "Bedrijfswaardering",
       "sv": "Företagsvärdering"
     },
     "s4_l2": {
       "en": "Preparing your business for sale",
-      "ar": "تجهيز الشركة للبيع",
-      "fr": "Préparation à la cession",
-      "nl": "Verkoopklaar maken",
-      "sv": "Säljberedskap"
+      "ar": "تجهيز شركتك للبيع",
+      "fr": "Préparation de votre entreprise à la vente",
+      "nl": "Uw onderneming verkoopklaar maken",
+      "sv": "Förbereda företaget för försäljning"
     },
     "s4_l3": {
-      "en": "Confidential buyer–seller matching",
-      "ar": "ربط سرّي بين البائع والمشتري",
-      "fr": "Mise en relation confidentielle",
-      "nl": "Vertrouwelijke matching",
-      "sv": "Konfidentiell matchning"
+      "en": "Confidential buyer–seller introductions",
+      "ar": "تعارف سرّي بين البائع والمشتري",
+      "fr": "Mises en relation confidentielles acheteurs–vendeurs",
+      "nl": "Vertrouwelijke kennismaking tussen koper en verkoper",
+      "sv": "Konfidentiella introduktioner mellan köpare och säljare"
     },
     "s4_l4": {
-      "en": "Support until the deal closes",
-      "ar": "مرافقة حتى إتمام الصفقة",
-      "fr": "Accompagnement jusqu'à la signature",
-      "nl": "Begeleiding tot de closing",
-      "sv": "Stöd fram till avslut"
+      "en": "Support through negotiations and closing",
+      "ar": "المرافقة في التفاوض حتى إتمام الصفقة",
+      "fr": "Accompagnement jusqu’à la négociation et la signature",
+      "nl": "Begeleiding bij onderhandelingen en closing",
+      "sv": "Stöd genom förhandling och avslut"
     },
     "s5_t": {
       "en": "Private Client Advisory",
@@ -1150,39 +1150,39 @@
       "sv": "Rådgivning för privatkunder"
     },
     "s5_d": {
-      "en": "Advisory and coordination services for the best investment and an easy move to Dubai.",
-      "ar": "خدمات استشارية وتنسيقية لأفضل استثمار وانتقال سهل إلى دبي.",
-      "fr": "Des services de conseil et de coordination pour le meilleur investissement et une installation facile à Dubaï.",
-      "nl": "Advies- en coördinatiediensten voor de beste investering en een vlotte verhuis naar Dubai.",
-      "sv": "Rådgivning och samordning för den bästa investeringen och en enkel flytt till Dubai."
+      "en": "Planning a move to Dubai? Get a clear plan for settling in, with one point of contact to help you compare your options and coordinate with licensed providers.",
+      "ar": "تخطط للانتقال إلى دبي؟ احصل على خطة واضحة للاستقرار، مع محاور واحد يساعدك على مقارنة خياراتك والتنسيق مع مقدّمي خدمات مرخّصين.",
+      "fr": "Vous prévoyez de vous installer à Dubaï ? Obtenez un plan clair pour votre installation, avec un interlocuteur unique pour comparer vos options et coordonner avec des prestataires agréés.",
+      "nl": "Plant u een verhuis naar Dubai? Krijg een helder plan om u te installeren, met één aanspreekpunt dat u helpt opties te vergelijken en met erkende dienstverleners te coördineren.",
+      "sv": "Planerar du att flytta till Dubai? Få en tydlig plan för att komma på plats, med en kontaktperson som hjälper dig jämföra alternativ och samordna med licensierade leverantörer."
     },
     "s5_l1": {
-      "en": "Investment & real estate opportunity assessment",
-      "ar": "تقييم الفرص الاستثمارية والعقارية",
-      "fr": "Évaluation des opportunités d'investissement et immobilières",
-      "nl": "Beoordeling van investerings- en vastgoedkansen",
-      "sv": "Bedömning av investerings- och fastighetsmöjligheter"
-    },
-    "s5_l2": {
-      "en": "Relocation & settling-in planning",
+      "en": "Relocation and settling-in planning",
       "ar": "تخطيط الانتقال والاستقرار",
-      "fr": "Planification de l'installation",
+      "fr": "Planification du déménagement et de l’installation",
       "nl": "Planning van verhuis en installatie",
       "sv": "Planering av flytt och etablering"
     },
+    "s5_l2": {
+      "en": "Guidance on housing options and neighbourhoods",
+      "ar": "إرشاد في خيارات السكن والأحياء",
+      "fr": "Conseils sur le logement et les quartiers",
+      "nl": "Advies over woonopties en wijken",
+      "sv": "Vägledning om boende och bostadsområden"
+    },
     "s5_l3": {
-      "en": "Choosing trusted licensed providers",
-      "ar": "اختيار مقدّمي خدمات مرخّصين وموثوقين",
-      "fr": "Choix de prestataires agréés de confiance",
-      "nl": "Keuze van betrouwbare erkende dienstverleners",
-      "sv": "Val av betrodda licensierade leverantörer"
+      "en": "Introductions to licensed service providers",
+      "ar": "التعريف بمقدّمي خدمات مرخّصين",
+      "fr": "Mise en relation avec des prestataires agréés",
+      "nl": "Kennismaking met erkende dienstverleners",
+      "sv": "Introduktioner till licensierade leverantörer"
     },
     "s5_l4": {
-      "en": "One point of contact",
-      "ar": "محاور واحد لكل شيء",
-      "fr": "Un interlocuteur unique",
-      "nl": "Eén aanspreekpunt",
-      "sv": "En kontaktperson"
+      "en": "Ongoing coordination through one point of contact",
+      "ar": "تنسيق مستمر عبر محاور واحد",
+      "fr": "Coordination continue par un interlocuteur unique",
+      "nl": "Doorlopende coördinatie via één aanspreekpunt",
+      "sv": "Löpande samordning via en kontaktperson"
     }
   },
   "home_philosophy": {
