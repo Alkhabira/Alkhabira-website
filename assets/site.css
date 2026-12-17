@@ -1065,3 +1065,30 @@ html[lang=ar] .hm-story p{font-size:15.5px!important;line-height:1.9!important}
 .hm-creds svg{flex:none;margin-top:4px;color:var(--blush)}
 .hm-ph{position:sticky;top:96px}
 @media (max-width:860px){.hm-ph{position:static}}
+
+/* ===== welcome block, tidy & elegant (Dec 2026, round 4) ===== */
+body .hd .nav>a{letter-spacing:0!important;text-transform:none!important;font-size:14px!important;font-weight:500!important;text-shadow:none!important}
+.hd:not(.solid) .nav a,.hd:not(.solid) .logo{text-shadow:none!important}
+.hero-me{padding:104px 0 18px!important}
+.hero-me .wrap{width:min(1080px,100% - 40px)!important;grid-template-columns:minmax(0,1fr) 300px!important;gap:48px!important;padding:44px 48px!important;align-items:start!important}
+.hm-txt .eyebrow{font-size:11px!important;letter-spacing:.16em!important}
+.hm-txt .display{font-size:28px!important;line-height:1.25!important;font-weight:700!important;margin:8px 0 18px!important;letter-spacing:-.01em!important}
+.hm-story{border-inline-start:2px solid #EFE7F2;padding-inline-start:18px}
+.hm-story p{font-size:13.5px!important;line-height:1.8!important;color:#555!important;margin:0 0 10px!important;max-width:none!important;text-align:start!important}
+.hm-story p:last-child{margin-bottom:0!important}
+html[lang=ar] .hm-story p{font-size:14.5px!important;line-height:1.95!important}
+.hm-creds{display:flex!important;flex-wrap:wrap;gap:8px!important;border:0!important;padding:0!important;margin:20px 0 22px!important}
+.hm-creds li{font-size:12px!important;font-weight:500!important;color:#4B1460!important;background:#F6F0F8;border:1px solid #EADCF0;border-radius:999px;padding:6px 12px;align-items:center!important}
+.hm-creds svg{margin-top:0!important;width:12px;height:12px}
+.hm-txt .cta .btn{min-height:46px;padding:0 24px;font-size:14px}
+.hm-ph{position:static!important;aspect-ratio:3/4!important;border-radius:18px!important}
+@media (max-width:860px){
+  .hero-me .wrap{grid-template-columns:1fr!important;padding:24px 20px!important;gap:22px!important;width:calc(100% - 24px)!important}
+  .hm-ph{max-width:240px!important}
+  .hm-txt .display{font-size:24px!important}
+}
+@media (max-width:860px){.hm-creds li{border-radius:12px!important;font-size:12px!important}}
+/* welcome story justified, as requested */
+.hm-story p{text-align:justify!important;text-justify:inter-word;text-align-last:start!important;hyphens:auto!important;-webkit-hyphens:auto!important}
+html[lang=ar] .hm-story p{text-justify:inter-character;hyphens:manual!important}
+@media (max-width:480px){.hm-story p{text-align:start!important}}
