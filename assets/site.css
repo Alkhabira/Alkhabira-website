@@ -1092,3 +1092,15 @@ html[lang=ar] .hm-story p{font-size:14.5px!important;line-height:1.95!important}
 .hm-story p{text-align:justify!important;text-justify:inter-word;text-align-last:start!important;hyphens:auto!important;-webkit-hyphens:auto!important}
 html[lang=ar] .hm-story p{text-justify:inter-character;hyphens:manual!important}
 @media (max-width:480px){.hm-story p{text-align:start!important}}
+/* welcome block uses the full page width, like the other sections; no word breaks */
+.hero-me .wrap{width:min(1240px,100% - 48px)!important;grid-template-columns:minmax(0,1fr) 340px!important;gap:56px!important;padding:48px 56px!important}
+.hm-story p{hyphens:manual!important;-webkit-hyphens:manual!important}
+
+/* ===== full-width layout on computer screens (Dec 2026) ===== */
+.wrap,.hero-me .wrap,main .sec>.wrap,.ft .wrap,.hd .wrap{width:calc(100% - 40px)!important;max-width:none!important}
+@media (min-width:861px){
+  .hero-me .wrap{grid-template-columns:minmax(0,1fr) 380px!important;gap:64px!important;padding:52px 64px!important}
+  main .sec>.wrap{padding:52px 64px!important}
+  .hm-story p{max-width:none!important}
+}
+@media (max-width:860px){.wrap,.hero-me .wrap,main .sec>.wrap{width:calc(100% - 24px)!important}}
