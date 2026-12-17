@@ -1471,3 +1471,30 @@ html body .sec.mk-fs>.wrap{box-shadow:none!important;background:transparent!impo
 html body .sec.mk-fs>.wrap>.head{padding-inline:4px}
 html body .pc-step fieldset:has(input[name=contact_method]) .pc-opts{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 @media (max-width:760px){html body .pc-step fieldset:has(input[name=contact_method]) .pc-opts{grid-template-columns:minmax(0,1fr)!important}}
+/* ---- forms on phones ---- */
+html body .mk-send .mk-msg:empty{display:none}
+@media (max-width:760px){
+ html body .pc-page input[type=text],html body .pc-page input[type=email],html body .pc-page input[type=tel],html body .pc-page textarea,
+ html body .mk-f input,html body .mk-f select,html body .mk-f textarea{font-size:16px!important;min-height:50px!important}
+ html body .pc-step .pc-opts,html body .pc-opts{grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+ html body .pc-opt span{min-height:50px;font-size:15px!important}
+ html body .pc-step fieldset{margin-bottom:22px}
+ html body .pc-q,html body .pc-field>label.pc-q{font-size:16.5px!important;margin-bottom:12px!important}
+ html body .pc-head{margin-bottom:20px!important}
+ html body .pc-title{margin:12px 0 8px!important}
+ html[lang] body .pc-title{font-size:26px!important}
+ html[lang] body .pc-sub{font-size:15px!important;line-height:1.6!important}
+ html body .pc-card{padding:14px!important}
+ html body .pc-card .ic{width:40px;height:40px}
+ html body .pc-nav{position:sticky;bottom:0;background:#fff;margin-inline:-16px!important;padding:14px 16px 16px!important;border-radius:0 0 20px 20px;z-index:3}
+ html body .pc-nav .pc-next{flex:1;justify-content:center}
+ html body .mk-grid{gap:14px!important}
+ html body .mk-sec{font-size:16px!important;margin:26px 0 14px!important}
+ html body .mk-fs .head .h2{font-size:24px!important}
+ html body .mk-chk{font-size:14px!important;padding:12px!important}
+ html body .mk-f textarea,html body .pc-page textarea{resize:none}
+ html body .wa{width:50px!important;height:50px!important;bottom:16px!important}
+}
+@media (max-width:760px){html body .mk-grid .mk-f:has(input[name=year_founded]),html body .mk-grid .mk-f:has(input[name=employees]){grid-column:auto}
+ html body .mk-grid:has(input[name=year_founded]){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ html body .mk-grid:has(input[name=year_founded]) .mk-f:has(select){grid-column:1/-1}}
