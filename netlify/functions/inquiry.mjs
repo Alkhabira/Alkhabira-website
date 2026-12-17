@@ -16,67 +16,12 @@ export const THRESHOLDS = { priority: 70, qualified: 50 }; // score >= threshold
 // Budget alignment per service (0–1). "Undisclosed" options score neutrally
 // (0.5) so a client is never disqualified for not sharing a budget.
 export const SERVICES = {
-  realestate: {
-    label: "Real Estate Investment Advisory",
-    fit: 0.9,
-    priorityNeedsBudget: true,
-    budget: { lt1m: 0.35, "1-3m": 0.65, "3-5m": 0.85, "5-10m": 1, "10m+": 1, undecided: 0.5 },
-    questions: {
-      budget: { lt1m: "Below AED 1 million", "1-3m": "AED 1–3 million", "3-5m": "AED 3–5 million", "5-10m": "AED 5–10 million", "10m+": "AED 10 million+", undecided: "Not decided yet" },
-      property: { residential: "Residential Property", villa: "Luxury Villa", commercial: "Commercial Property", offplan: "Off-Plan Investment", portfolio: "Investment Portfolio", unsure: "Not Sure Yet" },
-    },
-    required: ["budget", "property"],
-    vague: { property: ["unsure"] },
-  },
-  advisory: {
-    label: "Management, Tax & Brokerage",
-    fit: 1,
-    priorityNeedsBudget: false,
-    // Business size is optional and only lightly informs budget alignment.
-    budget: { startup: 0.5, lt5m: 0.65, "5-20m": 0.85, "20-100m": 1, "100m+": 1, undisclosed: 0.5, "": 0.5 },
-    budgetField: "size",
-    questions: {
-      support: { setup: "Business Health Check & Management Consultancy", transformation: "Cost Control & Risk Management", tax: "Tax Advisory, FTA Representation & Accounts Certification", governance: "Restaurant & Hospitality Consultancy", opportunities: "Business Brokerage & Valuation", other: "Other" },
-      profile: { owner: "Business Owner / Founder", investor: "Investor", executive: "Corporate Executive", family: "Family Business Representative", entrepreneur: "Entrepreneur / Startup Founder", other: "Other" },
-      size: { startup: "Startup / Pre-Revenue", lt5m: "Below AED 5 million annual revenue", "5-20m": "AED 5–20 million", "20-100m": "AED 20–100 million", "100m+": "AED 100 million+", undisclosed: "Prefer not to disclose" },
-    },
-    required: ["support", "profile"],
-    optional: ["size"],
-    vague: { support: ["other"] },
-  },
-  medical: {
-    label: "Medical & Aesthetic Coordination",
-    fit: 0.85,
-    priorityNeedsBudget: true,
-    budget: { lt15k: 0.4, "15-30k": 0.7, "30-60k": 0.9, "60k+": 1, private: 0.5 },
-    questions: {
-      procedure: { cosmetic: "Cosmetic Surgery", dental: "Dental & Smile Design", dermatology: "Dermatology & Skin Treatments", hair: "Hair Restoration", wellness: "Wellness & Aesthetic Treatments", other: "Other / Private Consultation" },
-      budget: { lt15k: "Below AED 15,000", "15-30k": "AED 15,000–30,000", "30-60k": "AED 30,000–60,000", "60k+": "AED 60,000+", private: "Prefer to discuss privately" },
-    },
-    required: ["procedure", "budget"],
-    vague: { procedure: ["other"] },
-  },
-  travel: {
-    label: "Relocation & Lifestyle Planning",
-    fit: 0.75,
-    priorityNeedsBudget: true,
-    budget: { lt20k: 0.4, "20-50k": 0.7, "50-100k": 0.9, "100k+": 1, private: 0.5 },
-    questions: {
-      experience: { accommodation: "Luxury Accommodation", experiences: "Private Dubai Experiences", vip: "VIP Concierge Services", executive: "Executive Business Travel", bespoke: "Bespoke Travel Planning", other: "Other" },
-      budget: { lt20k: "Below AED 20,000", "20-50k": "AED 20,000–50,000", "50-100k": "AED 50,000–100,000", "100k+": "AED 100,000+", private: "Prefer to discuss privately" },
-    },
-    required: ["experience", "budget"],
-    vague: { experience: ["other"] },
-  },
-  other: {
-    label: "Other Private Services",
-    fit: 0.55,
-    priorityNeedsBudget: false,
-    budget: {}, // free-text budget → neutral unless provided
-    questions: {},
-    required: ["requirements"],
-    text: { requirements: 600, budget_text: 80 },
-  },
+  management: {"label": "Management Consultancy", "fit": 1, "priorityNeedsBudget": false, "budget": {"startup": 0.5, "lt5m": 0.65, "5-20m": 0.85, "20-100m": 1, "100m+": 1, "undisclosed": 0.5, "": 0.5}, "budgetField": "size", "questions": {"need": {"health": "Business Health Check", "process": "Processes and team responsibilities", "cost": "Cost control and risk", "projects": "Project management and team coaching", "unsure": "Not sure yet"}, "size": {"startup": "Start-up", "lt5m": "Under AED 5M", "5-20m": "AED 5–20M", "20-100m": "AED 20–100M", "100m+": "Over AED 100M", "undisclosed": "Prefer not to say"}, "location": {"uae": "In the UAE (on-site visits)", "abroad": "Outside the UAE (Zoom meetings)"}}, "required": ["need", "location"], "optional": ["size"], "vague": {"need": ["unsure"]}},
+  hospitality: {"label": "Hospitality Management", "fit": 1, "priorityNeedsBudget": false, "budget": {"1": 0.6, "2-5": 0.85, "6+": 1}, "budgetField": "branches", "questions": {"venue": {"restaurant": "Restaurant", "cafe": "Café or bakery", "cloud": "Cloud kitchen", "group": "Group with several brands"}, "branches": {"1": "One", "2-5": "2 to 5", "6+": "6 or more"}, "location": {"uae": "In the UAE (on-site visits)", "abroad": "Outside the UAE (Zoom meetings)"}}, "required": ["venue", "branches", "location"], "vague": {}},
+  tax: {"label": "Tax Services", "fit": 1, "priorityNeedsBudget": false, "budget": {}, "questions": {"need": {"registration": "Tax registration", "returns": "Preparing and filing returns", "advisory": "Advice or a compliance review", "fta": "Representation before the FTA", "books": "Review of accounting records"}, "taxes": {"vat": "VAT", "excise": "Excise Tax", "ct": "Corporate Tax", "several": "More than one", "unsure": "Not sure"}, "location": {"uae": "In the UAE (on-site visits)", "abroad": "Outside the UAE (Zoom meetings)"}}, "required": ["need", "taxes", "location"], "vague": {"taxes": ["unsure"]}},
+  deals: {"label": "Deal Gateway", "fit": 0.95, "priorityNeedsBudget": false, "budget": {"startup": 0.5, "lt5m": 0.65, "5-20m": 0.85, "20-100m": 1, "100m+": 1, "undisclosed": 0.5, "": 0.5}, "budgetField": "size", "questions": {"role": {"sell": "Sell my business", "buy": "Buy a business", "valuation": "Value my business"}, "size": {"startup": "Start-up", "lt5m": "Under AED 5M", "5-20m": "AED 5–20M", "20-100m": "AED 20–100M", "100m+": "Over AED 100M", "undisclosed": "Prefer not to say"}, "location": {"uae": "In the UAE (on-site visits)", "abroad": "Outside the UAE (Zoom meetings)"}}, "required": ["role", "location"], "optional": ["size"], "vague": {}},
+  private: {"label": "Private Client Advisory", "fit": 0.8, "priorityNeedsBudget": false, "budget": {}, "questions": {"need": {"plan": "A plan for my move", "housing": "Help choosing a home and an area", "providers": "Introductions to licensed providers", "full": "Full coordination of my move"}, "household": {"single": "Just me", "couple": "A couple", "family": "A family with children"}}, "required": ["need", "household"], "vague": {}},
+  other: {"label":"Other request","fit":0.55,"priorityNeedsBudget":false,"budget":{},"questions":{},"required":["requirements"],"text":{"requirements":600}},
 };
 
 export const TIMELINE = {

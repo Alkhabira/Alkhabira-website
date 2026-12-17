@@ -386,7 +386,7 @@ async function init(){
   const bg=document.getElementById("burger"),mn=document.getElementById("mnav");
   bg.addEventListener("click",()=>{const o=mn.classList.toggle("open");bg.setAttribute("aria-expanded",o)});
   mn.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mn.classList.remove("open");bg.setAttribute("aria-expanded",false)}));
-  document.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o){e.preventDefault();mn.classList.remove("open");const pg=document.body.dataset.page,tp=o.dataset.open;const sv=(tp==="consultation"&&pg==="private")?"travel":(tp==="consultation"&&["management","hospitality","tax"].includes(pg))?"advisory":tp==="investment"?"realestate":tp==="health"?"advisory":(tp==="consultation"&&["advisory","health","restaurants","tax","brokerage"].includes(pg))?"advisory":"";location.href="private-consultation.html"+(sv?"?s="+sv:"");return}if(e.target.closest("[data-close]"))closeModal()});
+  document.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o){e.preventDefault();mn.classList.remove("open");const pg=document.body.dataset.page,tp=o.dataset.open;const sv=tp!=="consultation"?"":["management","hospitality","tax"].includes(pg)?pg:pg==="private"?"private":pg==="brokerage"?"deals":"";location.href="private-consultation.html"+(sv?"?s="+sv:"");return}if(e.target.closest("[data-close]"))closeModal()});
   document.getElementById("mClose").addEventListener("click",closeModal);
   document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")closeModal()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
