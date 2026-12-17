@@ -129,16 +129,6 @@ function render(){
   root.querySelectorAll("form.mk-form").forEach(f=>{st.vals[f.dataset.f]=Object.fromEntries([...f.elements].filter(e=>e.name).map(e=>[e.name,e.type==="checkbox"?e.checked:e.value]))});
   const sale=(LISTINGS.for_sale||[]).filter(x=>x&&x.published!==false),want=(LISTINGS.wanted||[]).filter(x=>x&&x.published!==false);
   root.innerHTML=`
-<section class="sec mk-intro"><div class="wrap">
-  <h3 class="h3 mk-h" style="margin-top:0!important">${esc(t("how_t"))}</h3>
-  <ol class="mk-steps">${t("st").map((s,i)=>`<li><span>${i+1}</span><b>${esc(s[0])}</b><p>${esc(s[1])}</p></li>`).join("")}</ol>
-  <div class="mk-pol"><h3 class="h3">${esc(t("pol_t"))}</h3><ul>${t("pol").map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>
-</div></section>
-<section class="sec mk-sr"><div class="wrap">
-  <div class="head"><span class="eyebrow">${esc(t("sr_eye"))}</span><h2 class="h2">${esc(t("sr_t"))}</h2><p class="lead">${esc(t("sr_s"))}</p></div>
-  <div class="mk-srg">${t("sr").map((s,i)=>`<div><span class="mk-n">0${i+1}</span><h4>${esc(s[0])}</h4><p>${esc(s[1])}</p></div>`).join("")}</div>
-  <div class="mk-cta"><a class="btn btn-blush" href="#mk-forms" data-go="sell" data-ready="1"><span>${esc(t("sr_cta"))}</span>${ARR}</a></div>
-</div></section>
 <section class="sec mk-ls" id="mk-listings"><div class="wrap">
   <div class="head"><span class="eyebrow">${esc(t("ls_eye"))}</span><h2 class="h2">${esc(t("ls_t"))}</h2></div>
   <div class="mk-tabs" role="tablist"><button type="button" role="tab" aria-selected="${st.tab==="sale"}" data-tab="sale">${esc(t("tab_sale"))} <i>${sale.length}</i></button><button type="button" role="tab" aria-selected="${st.tab==="buy"}" data-tab="buy">${esc(t("tab_buy"))} <i>${want.length}</i></button></div>
@@ -148,6 +138,16 @@ function render(){
   <div class="head"><span class="eyebrow">${esc(t("fm_eye"))}</span><h2 class="h2">${esc(t("fm_t"))}</h2></div>
   <div class="mk-tabs" role="tablist"><button type="button" role="tab" aria-selected="${st.form==="sell"}" data-form="sell">${esc(t("sell"))}</button><button type="button" role="tab" aria-selected="${st.form==="buy"}" data-form="buy">${esc(t("buy"))}</button></div>
   <div class="mk-box">${st.sent[st.form]?done(st.form):(st.form==="sell"?sellForm():buyForm())}</div>
+</div></section>
+<section class="sec mk-sr"><div class="wrap">
+  <div class="head"><span class="eyebrow">${esc(t("sr_eye"))}</span><h2 class="h2">${esc(t("sr_t"))}</h2><p class="lead">${esc(t("sr_s"))}</p></div>
+  <div class="mk-srg">${t("sr").map((s,i)=>`<div><span class="mk-n">0${i+1}</span><h4>${esc(s[0])}</h4><p>${esc(s[1])}</p></div>`).join("")}</div>
+  <div class="mk-cta"><a class="btn btn-blush" href="#mk-forms" data-go="sell" data-ready="1"><span>${esc(t("sr_cta"))}</span>${ARR}</a></div>
+</div></section>
+<section class="sec mk-intro"><div class="wrap">
+  <h3 class="h3 mk-h" style="margin-top:0!important">${esc(t("how_t"))}</h3>
+  <ol class="mk-steps">${t("st").map((s,i)=>`<li><span>${i+1}</span><b>${esc(s[0])}</b><p>${esc(s[1])}</p></li>`).join("")}</ol>
+  <div class="mk-pol"><h3 class="h3">${esc(t("pol_t"))}</h3><ul>${t("pol").map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>
 </div></section>
 <div class="modal mk-modal" id="mkInt" aria-hidden="true"><div class="mk-dlg" role="dialog" aria-modal="true" aria-labelledby="mkIntT">
   <button type="button" class="mk-x" data-close aria-label="${esc(t("close"))}">×</button>

@@ -2158,11 +2158,11 @@
   },
   "page_brokerage": {
     "br_eye": {
-      "en": "Deal Gateway",
-      "ar": "بوابة الصفقات",
-      "fr": "Deal Gateway",
-      "nl": "Deal Gateway",
-      "sv": "Deal Gateway"
+      "en": "SAI Deal Gateway",
+      "ar": "SAI Deal Gateway · بوابة الصفقات",
+      "fr": "SAI Deal Gateway",
+      "nl": "SAI Deal Gateway",
+      "sv": "SAI Deal Gateway"
     },
     "br_t": {
       "en": "Buy and sell businesses, confidentially",
@@ -2289,6 +2289,34 @@
       "fr": "Je veux acheter une entreprise",
       "nl": "Ik wil een onderneming kopen",
       "sv": "Jag vill köpa ett företag"
+    },
+    "dg_sell_d": {
+      "en": "Value, prepare and sell your business confidentially.",
+      "ar": "قيّم شركتك وجهّزها واعرضها للبيع بسرّية.",
+      "fr": "Évaluez, préparez et vendez votre entreprise en toute confidentialité.",
+      "nl": "Waardeer, bereid voor en verkoop uw onderneming vertrouwelijk.",
+      "sv": "Värdera, förbered och sälj ditt företag konfidentiellt."
+    },
+    "dg_buy_d": {
+      "en": "Tell us what you are looking for, or browse current opportunities.",
+      "ar": "أخبرنا بما تبحث عنه، أو تصفّح الفرص الحالية.",
+      "fr": "Dites-nous ce que vous cherchez, ou parcourez les opportunités actuelles.",
+      "nl": "Vertel ons wat u zoekt, of bekijk de huidige opportuniteiten.",
+      "sv": "Berätta vad du söker, eller se aktuella möjligheter."
+    },
+    "dg_trust": {
+      "en": "Every request is reviewed by SAI. Names are never published.",
+      "ar": "تراجع SAI كل طلب، ولا تُنشر الأسماء أبدًا.",
+      "fr": "Chaque demande est examinée par SAI. Aucun nom n'est publié.",
+      "nl": "SAI bekijkt elke aanvraag. Namen worden nooit gepubliceerd.",
+      "sv": "SAI granskar varje förfrågan. Inga namn publiceras."
+    },
+    "dg_view": {
+      "en": "View opportunities",
+      "ar": "تصفّح الفرص",
+      "fr": "Voir les opportunités",
+      "nl": "Bekijk opportuniteiten",
+      "sv": "Se möjligheter"
     }
   }
 }
