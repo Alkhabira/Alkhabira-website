@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap");
 /* SAIDA AFLY | BUSINESS GATEWAY — design system */
 :root{
   --navy:#2B2B2B;--navy2:#0E2A47;--navy3:#132F4F;
@@ -932,3 +933,60 @@ html[lang=ar] .hd .nav a,html[lang=ar] .hd .mnav a{letter-spacing:0!important;fo
 .mk-x{position:absolute;top:12px;inset-inline-end:14px;width:40px;height:40px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:var(--ink2)}
 @media (max-width:980px){.mk-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.mk-srg{grid-template-columns:1fr}}
 @media (max-width:600px){.mk-steps,.mk-grid{grid-template-columns:1fr}.mk-cta .btn{width:100%}}
+
+
+/* =====================================================================
+   CLEAN REDESIGN (Dec 2026): one typeface, no justified text,
+   no decorative accents, every section in a clean white frame.
+   ===================================================================== */
+:root{--serif:"Inter","Tajawal",system-ui,sans-serif;--sans:"Inter","Tajawal",system-ui,sans-serif;--page:#F5F4F1;--frame:#FFFFFF;--edge:#E9E6E0}
+html[lang=ar]{--serif:"Tajawal","Inter",system-ui,sans-serif;--sans:"Tajawal","Inter",system-ui,sans-serif}
+body{font-family:var(--sans)!important;background:var(--page)!important;line-height:1.7}
+body *:not(svg):not(path){font-family:inherit}
+.display,.h2,.h3,h1,h2,h3,h4,main h3,.pc-title,.pc-q,.ft .sig,.hero .signature,.mk-n{font-family:var(--serif)!important;font-style:normal!important;letter-spacing:-.02em}
+html[lang=ar] .display,html[lang=ar] .h2,html[lang=ar] .h3,html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] h4{letter-spacing:0}
+.display,.phero .display,.hero .display{font-weight:700!important}
+.h2,.cta-band .h2,.cta-band h2{font-weight:700!important;font-size:36px!important;line-height:1.2!important}
+.phero .display{font-size:48px!important;line-height:1.12!important}
+.h3,main h3,main h4{font-weight:600!important;font-size:20px!important;line-height:1.35!important}
+html[lang=ar] .h3,html[lang=ar] main h3,html[lang=ar] main h4{font-size:20px!important;font-weight:700!important}
+.display em,.h2 em,h1 em,h2 em,.ft .sig em,.hero .signature em{font-style:normal!important;color:inherit!important}
+.tl,em.hl::after{display:none!important}
+/* readable text: no justification, no hyphen breaks */
+main p,main li,.ft p,.head p,.sec .head p,.cta-band p,.lead{text-align:start!important;text-align-last:auto!important;hyphens:manual!important;-webkit-hyphens:manual!important}
+main p,main li{font-size:16px;line-height:1.75}
+main .lead,.head p,.phero .lead{font-size:17px!important;line-height:1.7!important;max-width:640px}
+/* consistent section headers */
+.head,.head.center{text-align:start!important;margin-inline:0!important;max-width:680px;margin-bottom:36px!important}
+.head.center .eyebrow,.center .eyebrow{justify-content:flex-start!important}
+.head .h2{margin:10px 0 12px!important}
+.eyebrow{font-size:12px!important;font-weight:600!important;letter-spacing:.14em!important}
+.eyebrow::before,.eyebrow::after{display:none!important}
+/* every section sits in one clean white frame */
+main .sec{padding:22px 0!important;background:transparent!important;border:0!important}
+main .sec>.wrap{background:var(--frame);border:1px solid var(--edge);border-radius:24px;padding:clamp(26px,4.5vw,60px)!important;box-shadow:0 1px 2px rgba(20,20,30,.03),0 10px 30px rgba(20,20,30,.04)}
+main .sec:first-of-type{padding-top:34px!important}
+main .sec:last-of-type{padding-bottom:44px!important}
+main .sec.dark>.wrap,main .sec.dark>.wrap *{color:var(--ink)}
+main .sec.dark>.wrap p,main .sec.dark>.wrap .lead{color:var(--ink2)!important}
+main .sec.dark .h2,main .sec.dark h3{color:var(--ink)!important}
+/* inner cards: flat with a fine border instead of heavy shadows */
+.pillar,.svc-item,.who>div,.mk-steps li,.mk-srg>div,.mk-card,.mk-box,.pc-band,.c-card,.path,.ins-card,.card{box-shadow:none!important;border:1px solid var(--edge)!important}
+.pillar:hover,.mk-card:hover,.path:hover{box-shadow:0 10px 26px rgba(20,20,30,.06)!important;transform:none!important}
+.pc-band{padding:24px!important;margin-top:28px!important}
+.mk-box{padding:clamp(20px,3.5vw,34px)!important}
+.mk-fs .narrow{width:100%;max-width:none}
+.mk-cta,.mk-tabs{justify-content:flex-start!important}
+.mk-h{text-align:start!important;margin:44px 0 18px!important}
+.mk-steps li span{background:var(--ink)!important}
+.mk-sr{background:transparent!important}
+.mk-pol{border-inline-start-width:1px!important;background:#FAF9F7!important}
+.cta-band .wrap{padding:56px 0!important}
+.mk-srg h4,.mk-card h4,.svc-item h3,.who h3{font-size:18px!important}
+@media (max-width:720px){
+  .h2,.cta-band .h2,.cta-band h2{font-size:27px!important}
+  .phero .display,.display{font-size:34px!important}
+  main .sec{padding:12px 0!important}
+  main .sec>.wrap{border-radius:18px;padding:24px 20px!important;width:calc(100% - 24px)}
+}
+main .sec.dark>.wrap [data-i="t_s"]{color:#fff!important}
