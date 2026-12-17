@@ -1055,3 +1055,13 @@ html[dir=rtl] .sv-b{padding:0 calc(26px + 22px + 4px) 26px 4px}
 .am-side{background:#FAF9F7;border:1px solid var(--edge);border-radius:18px;padding:24px}
 .am-side .creds{margin:0 0 20px}
 @media (max-width:860px){.am-grid{grid-template-columns:1fr}}
+/* full founder story beside the portrait, small elegant type */
+.hero-me .wrap{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr)!important;align-items:start!important}
+.hm-txt .display{font-size:clamp(30px,3.4vw,42px)!important;margin:10px 0 20px!important}
+.hm-story p{margin:0 0 12px!important;font-size:14.5px!important;line-height:1.85!important;font-weight:400;color:#4A4A4A!important;max-width:640px;letter-spacing:.005em}
+html[lang=ar] .hm-story p{font-size:15.5px!important;line-height:1.9!important}
+.hm-creds{list-style:none;margin:18px 0 24px;padding:16px 0 0;border-top:1px solid var(--edge);display:grid;gap:8px}
+.hm-creds li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--ink);font-weight:500}
+.hm-creds svg{flex:none;margin-top:4px;color:var(--blush)}
+.hm-ph{position:sticky;top:96px}
+@media (max-width:860px){.hm-ph{position:static}}
