@@ -14,6 +14,43 @@ content:
       - { name: whatsappDisplay, label: "WhatsApp number as displayed", type: string }
       - { name: email, label: "Email", type: string }
       - { name: linkedin, label: "LinkedIn URL (leave empty to hide)", type: string }
+  - name: listings
+    label: "Business Marketplace · سوق الأعمال (approved listings only)"
+    type: file
+    path: content/listings.json
+    format: json
+    fields:
+      - name: for_sale
+        label: "Businesses for sale · شركات للبيع"
+        description: "Add a listing only after you have reviewed and approved it. Never enter names or contact details. money ranges: r1 <500K, r2 500K-1M, r3 1-3M, r4 3-10M, r5 >10M AED"
+        type: object
+        list: true
+        fields:
+          - { name: ref, label: "Reference (e.g. S-001)", type: string, required: true }
+          - { name: published, label: "Show on website", type: boolean, default: true }
+          - { name: sector, label: "Activity", type: select, options: { values: [restaurant, hospitality, retail, trading, services, beauty, realestate, tech, industry, logistics, aviation, education, other] } }
+          - { name: emirate, label: "Emirate", type: select, options: { values: [dubai, abudhabi, sharjah, ajman, rak, fujairah, uaq, outside] } }
+          - { name: founded, label: "Year founded", type: string }
+          - { name: revenue, label: "Annual revenue range", type: select, options: { values: [r1, r2, r3, r4, r5] } }
+          - { name: profit, label: "Net profit (loss, be=break-even, p1 <250K, p2 250K-1M, p3 1-3M, p4 >3M)", type: select, options: { values: [loss, be, p1, p2, p3, p4] } }
+          - { name: employees, label: "Employees", type: string }
+          - { name: price, label: "Asking price (e.g. AED 1,200,000) — leave empty for 'Price on request'", type: string }
+          - { name: summary, label: "Short anonymous summary (optional)", type: text }
+      - name: wanted
+        label: "Buyer requests · طلبات شراء"
+        description: "Publish only requests where the buyer ticked 'publish anonymously'. Never enter names or contact details."
+        type: object
+        list: true
+        fields:
+          - { name: ref, label: "Reference (e.g. B-001)", type: string, required: true }
+          - { name: published, label: "Show on website", type: boolean, default: true }
+          - { name: sector, label: "Activity wanted (any = any activity)", type: select, options: { values: [any, restaurant, hospitality, retail, trading, services, beauty, realestate, tech, industry, logistics, aviation, education, other] } }
+          - { name: emirate, label: "Emirate (any = any emirate)", type: select, options: { values: [any, dubai, abudhabi, sharjah, ajman, rak, fujairah, uaq, outside] } }
+          - { name: budget, label: "Budget range", type: select, options: { values: [r1, r2, r3, r4, r5] } }
+          - { name: size, label: "Size", type: select, options: { values: [small, multi, mid, large] } }
+          - { name: deal, label: "Deal type", type: select, options: { values: [full, partner, either] } }
+          - { name: timeline, label: "Timeline", type: select, options: { values: [now, m3, m6, explore] } }
+          - { name: summary, label: "Short anonymous summary (optional)", type: text }
   - name: images
     label: "Images · الصور"
     type: file

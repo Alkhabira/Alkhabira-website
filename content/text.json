@@ -1939,6 +1939,20 @@
       "fr": "Vous pensez vendre ou acheter une entreprise ? Parlons-en en privé.",
       "nl": "Denkt u aan het verkopen of kopen van een onderneming? Laten we vertrouwelijk praten.",
       "sv": "Funderar du på att sälja eller köpa ett företag? Låt oss prata i förtroende."
+    },
+    "br_sell": {
+      "en": "I want to sell my business",
+      "ar": "أريد بيع شركتي",
+      "fr": "Je veux vendre mon entreprise",
+      "nl": "Ik wil mijn onderneming verkopen",
+      "sv": "Jag vill sälja mitt företag"
+    },
+    "br_buy": {
+      "en": "I want to buy a business",
+      "ar": "أريد شراء شركة",
+      "fr": "Je veux acheter une entreprise",
+      "nl": "Ik wil een onderneming kopen",
+      "sv": "Jag vill köpa ett företag"
     }
   }
 }

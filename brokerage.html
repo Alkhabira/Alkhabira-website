@@ -10,10 +10,15 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js" defer></script>
+<script src="assets/brokerage.js" defer></script>
 <title>Business Brokerage & Valuation | SAI Business Gateway</title>
 <meta name="description" content="Business brokerage and valuation in Dubai: selling or buying a business, confidential buyer-seller matching and pre-sale financial review.">
 </head>
 <body data-page="brokerage" data-title-ar="الوساطة في بيع الشركات وتقييمها | SAI Business Gateway" data-title-sv="Företagsförmedling och värdering | SAI Business Gateway" data-title-nl="Bedrijfsoverdracht en waardering | SAI Business Gateway" data-title-fr="Cession et évaluation d'entreprises | SAI Business Gateway">
+<!-- Netlify Forms: field lists for confidential marketplace requests (submitted by assets/brokerage.js) -->
+<form name="business-sale" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="activity"><input name="emirate"><input name="year_founded"><input name="employees"><input name="annual_revenue"><input name="net_profit"><input name="asking_price"><input name="reason_for_sale"><input name="needs_valuation"><input name="sale_readiness"><textarea name="description"></textarea><input name="name"><input name="email"><input name="phone"><input name="consent"><input name="language"><input name="submitted_at"></form>
+<form name="business-buy" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="activity"><input name="emirate"><input name="budget"><input name="business_size"><input name="deal_type"><input name="timeline"><textarea name="requirements"></textarea><input name="publish_anonymously"><input name="name"><input name="email"><input name="phone"><input name="consent"><input name="language"><input name="submitted_at"></form>
+<form name="listing-interest" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="listing_ref"><input name="listing_type"><input name="role"><textarea name="message"></textarea><input name="name"><input name="email"><input name="phone"><input name="consent"><input name="language"><input name="submitted_at"></form>
 <main id="main">
 <section class="phero">
   <div class="wrap">
@@ -22,11 +27,12 @@
       <span class="eyebrow rv" data-i="br_eye">Business Brokerage</span>
       <h1 class="display rv d1" data-i="br_t">Business Brokerage &amp; Valuation</h1>
       <p class="lead rv d2" style="max-width:600px;margin:0 0 34px" data-i="br_s">Sell your business at the right value, or buy one with clear numbers, with discretion at every step.</p>
-      <button type="button" class="btn btn-blush rv d3" data-open="consultation"><span data-i="br_cta">Start a confidential conversation</span><svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <div class="mk-cta rv d3" style="justify-content:flex-start;margin:0"><a class="btn btn-blush" href="#mk-forms" data-mk-go="sell"><span data-i="br_sell">I want to sell my business</span><svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-line" href="#mk-forms" data-mk-go="buy"><span data-i="br_buy">I want to buy a business</span><svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
     <div class="phero-ph rv d2"><img data-img="pillar6" src="img/hero.jpg" alt=""></div>
   </div>
 </section>
+<div id="mk"></div>
 <section class="sec">
   <div class="wrap">
     <div class="head"><span class="eyebrow rv" data-i="br_h_eye">What we do</span><h2 class="h2 rv d1" data-i="br_h_t">From valuation to closing</h2><p class="lead rv d2" data-i="br_h_s">We connect sellers and buyers and make sure both sides decide on real numbers.</p></div>

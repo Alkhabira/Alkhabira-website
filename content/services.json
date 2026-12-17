@@ -241,6 +241,19 @@
       "desc_sv": "Att känna företagets verkliga värde innan du säljer eller köper."
     },
     {
+      "icon": "doc",
+      "title_en": "Sale Readiness",
+      "title_ar": "تجهيز الشركة للبيع",
+      "title_fr": "Préparation à la cession",
+      "title_nl": "Verkoopklaar maken",
+      "title_sv": "Säljberedskap",
+      "desc_en": "Valuation, clean-up of the accounts and a professional sale file, before your business goes to market.",
+      "desc_ar": "تقييم الشركة وترتيب حساباتها وتجهيز ملف بيع احترافي، قبل عرضها في السوق.",
+      "desc_fr": "Évaluation, remise en ordre des comptes et dossier de cession professionnel, avant la mise sur le marché.",
+      "desc_nl": "Waardering, opkuis van de boekhouding en een professioneel verkoopdossier, vóór uw onderneming op de markt komt.",
+      "desc_sv": "Värdering, uppstädning av bokföringen och ett professionellt försäljningsunderlag innan företaget går ut på marknaden."
+    },
+    {
       "icon": "briefcase",
       "title_en": "Selling Your Business",
       "title_ar": "بيع شركتك",
@@ -278,19 +291,6 @@
       "desc_fr": "Acheteurs et vendeurs mis en relation discrètement, votre identité restant protégée jusqu'au bon moment.",
       "desc_nl": "Discrete matching van kopers en verkopers, met uw identiteit beschermd tot het juiste moment.",
       "desc_sv": "Diskret matchning av köpare och säljare där din identitet skyddas tills rätt tidpunkt."
-    },
-    {
-      "icon": "doc",
-      "title_en": "Pre-Sale Financial Review",
-      "title_ar": "المراجعة المالية قبل البيع",
-      "title_fr": "Revue financière avant cession",
-      "title_nl": "Financiële doorlichting vóór verkoop",
-      "title_sv": "Finansiell genomgång före försäljning",
-      "desc_en": "Putting the numbers in order so the business is ready for a buyer's questions.",
-      "desc_ar": "ترتيب الأرقام لتكون الشركة جاهزة لأسئلة المشتري.",
-      "desc_fr": "Mettre de l'ordre dans les chiffres pour que l'entreprise soit prête aux questions d'un acheteur.",
-      "desc_nl": "De cijfers op orde brengen zodat de onderneming klaar is voor de vragen van een koper.",
-      "desc_sv": "Vi ordnar siffrorna så att företaget är redo för köparens frågor."
     }
   ],
   "investment": [
