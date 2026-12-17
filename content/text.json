@@ -202,6 +202,13 @@
       "fr": "Fiscalité",
       "nl": "Fiscaliteit",
       "sv": "Skatt"
+    },
+    "nav_p": {
+      "en": "Private Clients",
+      "ar": "العملاء الخاصون",
+      "fr": "Clients privés",
+      "nl": "Privéklanten",
+      "sv": "Privatkunder"
     }
   },
   "footer": {
@@ -2317,6 +2324,372 @@
       "fr": "Voir les opportunités",
       "nl": "Bekijk opportuniteiten",
       "sv": "Se möjligheter"
+    }
+  },
+  "page_service": {
+    "sv_cover": {
+      "en": "What we cover",
+      "ar": "ما الذي نقدّمه",
+      "fr": "Ce que nous couvrons",
+      "nl": "Wat we doen",
+      "sv": "Det här ingår"
+    },
+    "sv_who": {
+      "en": "Who it's for",
+      "ar": "لمن هذه الخدمة",
+      "fr": "Pour qui",
+      "nl": "Voor wie",
+      "sv": "För vem"
+    },
+    "sv_how": {
+      "en": "How we work",
+      "ar": "كيف نعمل",
+      "fr": "Notre méthode",
+      "nl": "Hoe we werken",
+      "sv": "Så arbetar vi"
+    },
+    "sv_st1_t": {
+      "en": "First conversation",
+      "ar": "المحادثة الأولى",
+      "fr": "Premier échange",
+      "nl": "Eerste gesprek",
+      "sv": "Första samtalet"
+    },
+    "sv_st1_d": {
+      "en": "You tell us about your situation and what you need.",
+      "ar": "تحدّثنا عن وضعك وما تحتاجه.",
+      "fr": "Vous nous parlez de votre situation et de vos besoins.",
+      "nl": "U vertelt ons over uw situatie en wat u nodig hebt.",
+      "sv": "Du berättar om din situation och vad du behöver."
+    },
+    "sv_st2_t": {
+      "en": "Review & proposal",
+      "ar": "المراجعة والعرض",
+      "fr": "Analyse et proposition",
+      "nl": "Analyse en voorstel",
+      "sv": "Genomgång och förslag"
+    },
+    "sv_st2_d": {
+      "en": "We review the details and propose a clear scope, timeline and fee.",
+      "ar": "نراجع التفاصيل ونقترح نطاق عمل ومدة وأتعابًا واضحة.",
+      "fr": "Nous étudions les détails et proposons un périmètre, un calendrier et des honoraires clairs.",
+      "nl": "We bekijken de details en stellen een duidelijke scope, planning en vergoeding voor.",
+      "sv": "Vi går igenom detaljerna och föreslår tydlig omfattning, tidsplan och arvode."
+    },
+    "sv_st3_t": {
+      "en": "Delivery & follow-up",
+      "ar": "التنفيذ والمتابعة",
+      "fr": "Réalisation et suivi",
+      "nl": "Uitvoering en opvolging",
+      "sv": "Genomförande och uppföljning"
+    },
+    "sv_st3_d": {
+      "en": "We do the work with you and follow up until the results are in place.",
+      "ar": "ننفّذ العمل معك ونتابع حتى تتحقق النتائج.",
+      "fr": "Nous réalisons le travail avec vous et assurons le suivi jusqu'aux résultats.",
+      "nl": "We voeren het werk samen met u uit en volgen op tot de resultaten er zijn.",
+      "sv": "Vi gör arbetet tillsammans med dig och följer upp tills resultaten är på plats."
+    },
+    "sv_band_t": {
+      "en": "Tell us what you need",
+      "ar": "أخبرنا بما تحتاجه",
+      "fr": "Dites-nous ce dont vous avez besoin",
+      "nl": "Vertel ons wat u nodig hebt",
+      "sv": "Berätta vad du behöver"
+    },
+    "sv_band_s": {
+      "en": "A first conversation to understand your situation and the right next step.",
+      "ar": "محادثة أولى لفهم وضعك وتحديد الخطوة المناسبة.",
+      "fr": "Un premier échange pour comprendre votre situation et la bonne prochaine étape.",
+      "nl": "Een eerste gesprek om uw situatie en de juiste volgende stap te begrijpen.",
+      "sv": "Ett första samtal för att förstå din situation och rätt nästa steg."
+    },
+    "sv_other": {
+      "en": "Other services",
+      "ar": "خدمات أخرى",
+      "fr": "Autres services",
+      "nl": "Andere diensten",
+      "sv": "Andra tjänster"
+    },
+    "sv_jump": {
+      "en": "What we cover",
+      "ar": "ما الذي نقدّمه",
+      "fr": "Ce que nous couvrons",
+      "nl": "Wat we doen",
+      "sv": "Det här ingår"
+    },
+    "nav_p": {
+      "en": "Private Clients",
+      "ar": "العملاء الخاصون",
+      "fr": "Clients privés",
+      "nl": "Privéklanten",
+      "sv": "Privatkunder"
+    },
+    "sv_m_h1": {
+      "en": "Clear roles, smoother operations, projects that move.",
+      "ar": "أدوار واضحة، وعمل أكثر سلاسة، ومشاريع تتقدّم.",
+      "fr": "Des rôles clairs, des opérations fluides, des projets qui avancent.",
+      "nl": "Duidelijke rollen, vlotte werking, projecten die vooruitgaan.",
+      "sv": "Tydliga roller, smidigare drift, projekt som går framåt."
+    },
+    "sv_m_i1": {
+      "en": "An independent review of your finances, operations and controls, with a prioritised action plan.",
+      "ar": "مراجعة مستقلة لماليتك وعملياتك وأنظمة الرقابة، مع خطة عمل مرتبة حسب الأولوية.",
+      "fr": "Un examen indépendant de vos finances, opérations et contrôles, avec un plan d'action priorisé.",
+      "nl": "Een onafhankelijke doorlichting van uw financiën, werking en controles, met een geprioriteerd actieplan.",
+      "sv": "En oberoende genomgång av ekonomi, verksamhet och kontroller, med en prioriterad handlingsplan."
+    },
+    "sv_m_i2": {
+      "en": "We map how work flows and clarify who owns each task and decision.",
+      "ar": "نرسم مسار العمل ونحدّد المسؤول عن كل مهمة وكل قرار.",
+      "fr": "Nous cartographions le travail et précisons qui porte chaque tâche et chaque décision.",
+      "nl": "We brengen de werkstroom in kaart en maken duidelijk wie elke taak en beslissing draagt.",
+      "sv": "Vi kartlägger arbetsflödet och tydliggör vem som äger varje uppgift och beslut."
+    },
+    "sv_m_i3": {
+      "en": "We find where money leaks and put simple controls in place to protect your margin.",
+      "ar": "نحدّد أين يتسرّب المال ونضع ضوابط بسيطة تحمي هامش ربحك.",
+      "fr": "Nous repérons les fuites d'argent et mettons en place des contrôles simples pour protéger votre marge.",
+      "nl": "We vinden waar geld weglekt en voeren eenvoudige controles in om uw marge te beschermen.",
+      "sv": "Vi hittar var pengar läcker och inför enkla kontroller som skyddar din marginal."
+    },
+    "sv_m_i4": {
+      "en": "We keep key projects on track and help your team work towards clear goals.",
+      "ar": "نتابع المشاريع الأساسية حتى تبقى على المسار، ونساعد فريقك على العمل بأهداف واضحة.",
+      "fr": "Nous gardons vos projets clés sur les rails et aidons votre équipe à viser des objectifs clairs.",
+      "nl": "We houden belangrijke projecten op koers en helpen uw team werken met duidelijke doelen.",
+      "sv": "Vi håller viktiga projekt på rätt spår och hjälper teamet att arbeta mot tydliga mål."
+    },
+    "sv_m_w1": {
+      "en": "SME owners",
+      "ar": "أصحاب الشركات الصغيرة والمتوسطة",
+      "fr": "Dirigeants de PME",
+      "nl": "Kmo-eigenaars",
+      "sv": "Ägare av små och medelstora företag"
+    },
+    "sv_m_w2": {
+      "en": "Family businesses",
+      "ar": "الشركات العائلية",
+      "fr": "Entreprises familiales",
+      "nl": "Familiebedrijven",
+      "sv": "Familjeföretag"
+    },
+    "sv_m_w3": {
+      "en": "Companies growing with new staff or branches",
+      "ar": "الشركات التي تتوسّع بموظفين أو فروع جديدة",
+      "fr": "Entreprises qui recrutent ou ouvrent des sites",
+      "nl": "Bedrijven die groeien met nieuw personeel of vestigingen",
+      "sv": "Företag som växer med ny personal eller filialer"
+    },
+    "sv_m_w4": {
+      "en": "Companies after a change in management or ownership",
+      "ar": "الشركات التي تغيّرت إدارتها أو ملكيتها",
+      "fr": "Entreprises après un changement de direction ou d'actionnariat",
+      "nl": "Bedrijven na een wissel van management of eigenaar",
+      "sv": "Företag efter byte av ledning eller ägare"
+    },
+    "sv_h_h1": {
+      "en": "Know your real profit from every dish.",
+      "ar": "اعرف ربحك الحقيقي من كل طبق.",
+      "fr": "Connaissez votre vrai bénéfice sur chaque plat.",
+      "nl": "Ken uw echte winst op elk gerecht.",
+      "sv": "Känn din verkliga vinst på varje rätt."
+    },
+    "sv_h_lead": {
+      "en": "A full on-site review of your restaurant or café, a clear list of what to fix first, and monthly follow-up.",
+      "ar": "مراجعة كاملة لمطعمك أو مقهاك في موقعه، وقائمة واضحة بما يجب إصلاحه أولًا، ومتابعة شهرية.",
+      "fr": "Un examen complet sur place de votre restaurant ou café, une liste claire des priorités et un suivi mensuel.",
+      "nl": "Een volledige doorlichting ter plaatse van uw restaurant of café, een duidelijke lijst van wat eerst moet, en maandelijkse opvolging.",
+      "sv": "En fullständig genomgång på plats av din restaurang eller ditt café, en tydlig lista över vad som ska åtgärdas först och månatlig uppföljning."
+    },
+    "sv_h_i1": {
+      "en": "We see which dishes sell and which ones earn, and price your menu accordingly.",
+      "ar": "نرى أي الأطباق تُباع وأيها يربح، ونسعّر قائمتك على هذا الأساس.",
+      "fr": "Nous identifions les plats qui se vendent et ceux qui rapportent, et fixons vos prix en conséquence.",
+      "nl": "We zien welke gerechten verkopen en welke opbrengen, en prijzen uw kaart daarop af.",
+      "sv": "Vi ser vilka rätter som säljer och vilka som tjänar, och prissätter menyn därefter."
+    },
+    "sv_h_i2": {
+      "en": "We track purchases, stock and waste, and match staffing to your busy hours.",
+      "ar": "نتابع المشتريات والمخزون والهدر، ونوازن عدد الموظفين مع ساعات الذروة.",
+      "fr": "Nous suivons achats, stocks et gaspillage, et adaptons l'effectif à vos heures de pointe.",
+      "nl": "We volgen aankopen, voorraad en verspilling op en stemmen de bezetting af op uw drukke uren.",
+      "sv": "Vi följer inköp, lager och svinn och anpassar bemanningen efter era rusningstider."
+    },
+    "sv_h_i3": {
+      "en": "We reconcile POS sales with cash and bank, so every dirham is accounted for.",
+      "ar": "نطابق مبيعات نقاط البيع مع النقد والبنك، حتى يكون كل درهم في مكانه.",
+      "fr": "Nous rapprochons les ventes de caisse avec les espèces et la banque, pour que chaque dirham soit justifié.",
+      "nl": "We stemmen kassaverkopen af met cash en bank, zodat elke dirham verantwoord is.",
+      "sv": "Vi stämmer av kassaförsäljning mot kontanter och bank, så att varje dirham är redovisad."
+    },
+    "sv_h_i4": {
+      "en": "We review profit, cash flow and VAT, and follow up with you every month.",
+      "ar": "نراجع الربح والتدفق النقدي والقيمة المضافة، ونتابع معك كل شهر.",
+      "fr": "Nous examinons bénéfice, trésorerie et TVA, et faisons le point avec vous chaque mois.",
+      "nl": "We bekijken winst, kasstroom en btw, en volgen elke maand met u op.",
+      "sv": "Vi går igenom vinst, kassaflöde och moms och följer upp med dig varje månad."
+    },
+    "sv_h_w1": {
+      "en": "Independent restaurants",
+      "ar": "المطاعم المستقلة",
+      "fr": "Restaurants indépendants",
+      "nl": "Onafhankelijke restaurants",
+      "sv": "Fristående restauranger"
+    },
+    "sv_h_w2": {
+      "en": "Cafés and bakeries",
+      "ar": "المقاهي والمخابز",
+      "fr": "Cafés et boulangeries",
+      "nl": "Cafés en bakkerijen",
+      "sv": "Caféer och bagerier"
+    },
+    "sv_h_w3": {
+      "en": "Cloud kitchens",
+      "ar": "المطابخ السحابية",
+      "fr": "Dark kitchens",
+      "nl": "Dark kitchens",
+      "sv": "Molnkök"
+    },
+    "sv_h_w4": {
+      "en": "Owners opening a new branch",
+      "ar": "أصحاب المشاريع الذين يفتتحون فرعًا جديدًا",
+      "fr": "Propriétaires qui ouvrent un nouvel établissement",
+      "nl": "Eigenaars die een nieuwe vestiging openen",
+      "sv": "Ägare som öppnar en ny enhet"
+    },
+    "sv_t_h1": {
+      "en": "Know what to register, what to file, and when.",
+      "ar": "اعرف ما الذي تسجّله، وما الذي تقدّمه، ومتى.",
+      "fr": "Sachez quoi enregistrer, quoi déclarer, et quand.",
+      "nl": "Weet wat u moet registreren, wat u moet indienen en wanneer.",
+      "sv": "Vet vad du ska registrera, vad du ska deklarera och när."
+    },
+    "sv_t_lead": {
+      "en": "VAT, Excise Tax and Corporate Tax support from a tax agent registered with the UAE Federal Tax Authority.",
+      "ar": "دعم في ضريبة القيمة المضافة والضريبة الانتقائية وضريبة الشركات من وكيل ضرائب مسجّل لدى الهيئة الاتحادية للضرائب.",
+      "fr": "Un accompagnement en TVA, droits d'accise et impôt sur les sociétés par un agent fiscal enregistré auprès de l'Autorité fédérale des impôts des Émirats.",
+      "nl": "Ondersteuning bij btw, accijnzen en vennootschapsbelasting door een belastingagent geregistreerd bij de Federale Belastingautoriteit van de VAE.",
+      "sv": "Stöd med moms, punktskatt och bolagsskatt från ett skatteombud registrerat hos Förenade Arabemiratens federala skattemyndighet."
+    },
+    "sv_t_i1": {
+      "en": "We handle your registration and prepare your returns on time.",
+      "ar": "نتولّى تسجيلك ونُعدّ إقراراتك في موعدها.",
+      "fr": "Nous gérons votre enregistrement et préparons vos déclarations dans les délais.",
+      "nl": "We regelen uw registratie en bereiden uw aangiften tijdig voor.",
+      "sv": "Vi sköter registreringen och förbereder dina deklarationer i tid."
+    },
+    "sv_t_i2": {
+      "en": "We answer your tax questions and check that your position is compliant.",
+      "ar": "نجيب عن أسئلتك الضريبية ونتأكّد من سلامة وضعك الضريبي.",
+      "fr": "Nous répondons à vos questions fiscales et vérifions la conformité de votre situation.",
+      "nl": "We beantwoorden uw fiscale vragen en controleren of uw situatie in orde is.",
+      "sv": "Vi svarar på dina skattefrågor och kontrollerar att allt är korrekt."
+    },
+    "sv_t_i3": {
+      "en": "We represent you in correspondence and reviews with the FTA.",
+      "ar": "نمثّلك في المراسلات والمراجعات مع الهيئة الاتحادية للضرائب.",
+      "fr": "Nous vous représentons dans les échanges et contrôles avec la FTA.",
+      "nl": "We vertegenwoordigen u in correspondentie en controles met de FTA.",
+      "sv": "Vi företräder dig i kontakter och granskningar med FTA."
+    },
+    "sv_t_i4": {
+      "en": "We review your books so your returns rest on accurate records.",
+      "ar": "نراجع دفاترك حتى تُبنى إقراراتك على سجلات دقيقة.",
+      "fr": "Nous examinons votre comptabilité pour que vos déclarations reposent sur des données exactes.",
+      "nl": "We controleren uw boekhouding zodat uw aangiften op juiste gegevens steunen.",
+      "sv": "Vi granskar bokföringen så att deklarationerna bygger på korrekta uppgifter."
+    },
+    "sv_t_w1": {
+      "en": "New companies registering for tax",
+      "ar": "الشركات الجديدة التي تحتاج إلى التسجيل الضريبي",
+      "fr": "Nouvelles sociétés à enregistrer",
+      "nl": "Nieuwe bedrijven die zich moeten registreren",
+      "sv": "Nya företag som ska registreras"
+    },
+    "sv_t_w2": {
+      "en": "Businesses filing VAT or Corporate Tax returns",
+      "ar": "الشركات التي تقدّم إقرارات القيمة المضافة أو ضريبة الشركات",
+      "fr": "Entreprises qui déposent des déclarations de TVA ou d'IS",
+      "nl": "Bedrijven die btw- of vennootschapsaangiften indienen",
+      "sv": "Företag som lämnar moms- eller bolagsskattedeklarationer"
+    },
+    "sv_t_w3": {
+      "en": "Companies that received an FTA query",
+      "ar": "الشركات التي وصلها استفسار من الهيئة",
+      "fr": "Entreprises ayant reçu une demande de la FTA",
+      "nl": "Bedrijven die een vraag van de FTA ontvingen",
+      "sv": "Företag som fått en förfrågan från FTA"
+    },
+    "sv_t_w4": {
+      "en": "Free zone companies",
+      "ar": "شركات المناطق الحرة",
+      "fr": "Sociétés en zone franche",
+      "nl": "Bedrijven in een vrije zone",
+      "sv": "Frizonsföretag"
+    },
+    "sv_p_h1": {
+      "en": "One clear plan for settling in Dubai.",
+      "ar": "خطة واحدة واضحة للاستقرار في دبي.",
+      "fr": "Un plan clair pour vous installer à Dubaï.",
+      "nl": "Eén duidelijk plan om u in Dubai te vestigen.",
+      "sv": "En tydlig plan för att etablera dig i Dubai."
+    },
+    "sv_p_i1": {
+      "en": "A step-by-step plan for your move, timed around your arrival.",
+      "ar": "خطة خطوة بخطوة لانتقالك، مرتبطة بموعد وصولك.",
+      "fr": "Un plan étape par étape pour votre déménagement, calé sur votre arrivée.",
+      "nl": "Een stappenplan voor uw verhuizing, afgestemd op uw aankomst.",
+      "sv": "En plan steg för steg för flytten, anpassad efter din ankomst."
+    },
+    "sv_p_i2": {
+      "en": "We help you compare neighbourhoods and homes that suit your family and budget.",
+      "ar": "نساعدك على مقارنة الأحياء وخيارات السكن المناسبة لعائلتك وميزانيتك.",
+      "fr": "Nous vous aidons à comparer quartiers et logements adaptés à votre famille et à votre budget.",
+      "nl": "We helpen u wijken en woningen vergelijken die bij uw gezin en budget passen.",
+      "sv": "Vi hjälper dig att jämföra områden och bostäder som passar familjen och budgeten."
+    },
+    "sv_p_i3": {
+      "en": "We introduce you to licensed providers, from real estate to schools and healthcare.",
+      "ar": "نعرّفك بمقدّمي خدمات مرخّصين، من العقارات إلى المدارس والرعاية الصحية.",
+      "fr": "Nous vous présentons des prestataires agréés, de l'immobilier aux écoles et à la santé.",
+      "nl": "We stellen u voor aan erkende dienstverleners, van vastgoed tot scholen en zorg.",
+      "sv": "Vi introducerar dig för licensierade leverantörer, från fastigheter till skolor och vård."
+    },
+    "sv_p_i4": {
+      "en": "One person follows up on every step, so you don't have to.",
+      "ar": "شخص واحد يتابع كل خطوة بدلًا منك.",
+      "fr": "Une seule personne suit chaque étape, pour que vous n'ayez pas à le faire.",
+      "nl": "Eén persoon volgt elke stap op, zodat u dat niet hoeft te doen.",
+      "sv": "En person följer upp varje steg, så att du slipper."
+    },
+    "sv_p_w1": {
+      "en": "Families moving to Dubai",
+      "ar": "العائلات التي تنتقل إلى دبي",
+      "fr": "Familles qui s'installent à Dubaï",
+      "nl": "Gezinnen die naar Dubai verhuizen",
+      "sv": "Familjer som flyttar till Dubai"
+    },
+    "sv_p_w2": {
+      "en": "Executives and professionals on assignment",
+      "ar": "التنفيذيون والمهنيون المنتقلون للعمل",
+      "fr": "Cadres et professionnels en mission",
+      "nl": "Leidinggevenden en professionals op uitzending",
+      "sv": "Chefer och yrkesverksamma på uppdrag"
+    },
+    "sv_p_w3": {
+      "en": "Investors exploring Dubai",
+      "ar": "المستثمرون الذين يستكشفون دبي",
+      "fr": "Investisseurs qui découvrent Dubaï",
+      "nl": "Investeerders die Dubai verkennen",
+      "sv": "Investerare som utforskar Dubai"
+    },
+    "sv_p_w4": {
+      "en": "Business owners setting up in the UAE",
+      "ar": "أصحاب الأعمال الذين يؤسسون في الإمارات",
+      "fr": "Entrepreneurs qui s'établissent aux Émirats",
+      "nl": "Ondernemers die zich in de VAE vestigen",
+      "sv": "Företagare som etablerar sig i Emiraten"
     }
   }
 }

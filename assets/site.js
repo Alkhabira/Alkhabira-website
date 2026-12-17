@@ -197,9 +197,10 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
     <a href="index.html" class="logo" aria-label="Saida Afly Business Gateway"><img class="mark" src="img/logo-mark.png" alt="" width="92" height="46" onload="window.fitNav&&fitNav()"><span class="logo-t"><b>SAIDA AFLY</b><span>BUSINESS GATEWAY</span></span></a>
     <nav class="nav" aria-label="Main">
       <a href="index.html"${cur("home")} data-i="nav_home">Home</a>
-      <a href="index.html#svc-management" data-i="nav_m">Management</a>
-      <a href="index.html#svc-hospitality" data-i="nav_h">Hospitality</a>
-      <a href="index.html#svc-tax" data-i="nav_t">Taxation</a>
+      <a href="management.html"${cur("management")} data-i="nav_m">Management</a>
+      <a href="hospitality.html"${cur("hospitality")} data-i="nav_h">Hospitality</a>
+      <a href="tax.html"${cur("tax")} data-i="nav_t">Taxation</a>
+      <a href="private-client.html"${cur("private")} data-i="nav_p">Private Clients</a>
       <a href="brokerage.html"${cur("brokerage")} data-i="nav_s_market">Deal Gateway</a>
       <a href="${home}#contact" data-i="nav_contact">Contact</a>
     </nav>
@@ -210,7 +211,7 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
     </div></div>
     <div class="mnav" id="mnav">
       <a href="index.html" data-i="nav_home">Home</a>
-      <a href="index.html#svc-management" data-i="nav_m">Management</a><a href="index.html#svc-hospitality" data-i="nav_h">Hospitality</a><a href="index.html#svc-tax" data-i="nav_t">Taxation</a><a href="brokerage.html" data-i="nav_s_market">Deal Gateway</a><a href="${home}#contact" data-i="nav_contact">Contact</a>
+      <a href="management.html" data-i="nav_m">Management</a><a href="hospitality.html" data-i="nav_h">Hospitality</a><a href="tax.html" data-i="nav_t">Taxation</a><a href="private-client.html" data-i="nav_p">Private Clients</a><a href="brokerage.html" data-i="nav_s_market">Deal Gateway</a><a href="${home}#contact" data-i="nav_contact">Contact</a>
       <button type="button" class="btn btn-blush" style="margin-top:10px" data-open="consultation" data-i="hd_cta">Book a Private Consultation</button>
     </div></div>`;
   document.body.prepend(hd);
@@ -225,7 +226,7 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
       <div><a href="index.html" class="logo ft-brand" aria-label="Saida Afly Business Gateway"><img class="mark" src="img/logo-mark.png" alt="" width="92" height="46"><span class="logo-t"><b>SAIDA AFLY</b><span>BUSINESS GATEWAY</span></span></a>
         <p style="margin:20px 0 0;max-width:340px" data-i="ft_desc">Premium business advisory and private client services in Dubai, combining professional expertise with personal attention.</p>
         <div class="social"><a href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener" aria-label="WhatsApp">${WA_SVG}</a>${li}<a href="mailto:${CONFIG.email}" aria-label="Email">${ico("doc",18)}</a></div></div>
-      <div><h4 data-i="ft_services">Services</h4><ul><li><a href="index.html#svc-management" data-i="s1_t">Management Consultancy</a></li><li><a href="index.html#svc-hospitality" data-i="s2_t">Hospitality Management</a></li><li><a href="index.html#svc-tax" data-i="s3_t">Tax Services</a></li><li><a href="brokerage.html" data-i="s4_t">Deal Gateway</a></li><li><a href="index.html#svc-private" data-i="s5_t">Private Client Advisory</a></li></ul></div>
+      <div><h4 data-i="ft_services">Services</h4><ul><li><a href="management.html" data-i="s1_t">Management Consultancy</a></li><li><a href="hospitality.html" data-i="s2_t">Hospitality Management</a></li><li><a href="tax.html" data-i="s3_t">Tax Services</a></li><li><a href="brokerage.html" data-i="s4_t">Deal Gateway</a></li><li><a href="private-client.html" data-i="s5_t">Private Client Advisory</a></li></ul></div>
       <div><h4 data-i="ft_contact">Contact</h4><ul><li><a href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener" dir="ltr">${CONFIG.whatsappDisplay}</a></li><li><a href="mailto:${CONFIG.email}">${CONFIG.email}</a></li><li data-i="city">Dubai, United Arab Emirates</li></ul></div>
     </div>
     <p class="ft-disc" data-i="ft_disc">Saida Afly Business Gateway provides advisory, introduction and coordination services. Regulated activities — including real estate brokerage, investment management and medical services — are carried out by appropriately licensed providers. Nothing on this website constitutes investment advice or a guarantee of any return.</p>
@@ -385,7 +386,7 @@ async function init(){
   const bg=document.getElementById("burger"),mn=document.getElementById("mnav");
   bg.addEventListener("click",()=>{const o=mn.classList.toggle("open");bg.setAttribute("aria-expanded",o)});
   mn.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mn.classList.remove("open");bg.setAttribute("aria-expanded",false)}));
-  document.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o){e.preventDefault();mn.classList.remove("open");const pg=document.body.dataset.page,tp=o.dataset.open;const sv=tp==="investment"?"realestate":tp==="health"?"advisory":(tp==="consultation"&&["advisory","health","restaurants","tax","brokerage"].includes(pg))?"advisory":"";location.href="private-consultation.html"+(sv?"?s="+sv:"");return}if(e.target.closest("[data-close]"))closeModal()});
+  document.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o){e.preventDefault();mn.classList.remove("open");const pg=document.body.dataset.page,tp=o.dataset.open;const sv=(tp==="consultation"&&pg==="private")?"travel":(tp==="consultation"&&["management","hospitality","tax"].includes(pg))?"advisory":tp==="investment"?"realestate":tp==="health"?"advisory":(tp==="consultation"&&["advisory","health","restaurants","tax","brokerage"].includes(pg))?"advisory":"";location.href="private-consultation.html"+(sv?"?s="+sv:"");return}if(e.target.closest("[data-close]"))closeModal()});
   document.getElementById("mClose").addEventListener("click",closeModal);
   document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")closeModal()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
