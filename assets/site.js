@@ -197,7 +197,9 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
     <a href="index.html" class="logo" aria-label="Saida Afly Business Gateway"><img class="mark" src="img/logo-mark.png" alt="" width="92" height="46" onload="window.fitNav&&fitNav()"><span class="logo-t"><b>SAIDA AFLY</b><span>BUSINESS GATEWAY</span></span></a>
     <nav class="nav" aria-label="Main">
       <a href="index.html"${cur("home")} data-i="nav_home">Home</a>
-      <a href="index.html#services" data-i="nav_s_all">Services</a>
+      <a href="index.html#svc-management" data-i="nav_m">Management</a>
+      <a href="index.html#svc-hospitality" data-i="nav_h">Hospitality</a>
+      <a href="index.html#svc-tax" data-i="nav_t">Taxation</a>
       <a href="brokerage.html"${cur("brokerage")} data-i="nav_s_market">Deal Gateway</a>
       <a href="${home}#contact" data-i="nav_contact">Contact</a>
     </nav>
@@ -208,7 +210,7 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
     </div></div>
     <div class="mnav" id="mnav">
       <a href="index.html" data-i="nav_home">Home</a>
-      <a href="index.html#services" data-i="nav_s_all">Services</a><a href="brokerage.html" data-i="nav_s_market">Deal Gateway</a><a href="${home}#contact" data-i="nav_contact">Contact</a>
+      <a href="index.html#svc-management" data-i="nav_m">Management</a><a href="index.html#svc-hospitality" data-i="nav_h">Hospitality</a><a href="index.html#svc-tax" data-i="nav_t">Taxation</a><a href="brokerage.html" data-i="nav_s_market">Deal Gateway</a><a href="${home}#contact" data-i="nav_contact">Contact</a>
       <button type="button" class="btn btn-blush" style="margin-top:10px" data-open="consultation" data-i="hd_cta">Book a Private Consultation</button>
     </div></div>`;
   document.body.prepend(hd);
@@ -397,4 +399,6 @@ async function init(){
 }
 document.addEventListener("DOMContentLoaded",init);
 /* open a service row when its link (#svc-…) is followed */
-(function(){function op(){var h=location.hash;if(!h||h.indexOf("#svc-")!==0)return;var d=document.getElementById(h.slice(1));if(d&&d.tagName==="DETAILS"){d.open=true;setTimeout(function(){d.scrollIntoView({behavior:"smooth",block:"center"})},60)}}addEventListener("hashchange",op);document.addEventListener("DOMContentLoaded",op);})();
+(function(){function op(){var h=location.hash;if(!h||h.indexOf("#svc-")!==0)return;var d=document.getElementById(h.slice(1));if(d&&d.tagName==="DETAILS"){document.querySelectorAll("details.sv[open]").forEach(function(x){if(x!==d)x.open=false});d.open=true;setTimeout(function(){d.scrollIntoView({behavior:"smooth",block:"center"})},60)}}addEventListener("hashchange",op);document.addEventListener("DOMContentLoaded",op);})();
+
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href*="#svc-"]');if(!a)return;var h="#"+a.getAttribute("href").split("#")[1];if(location.pathname.replace(/index\.html$/,"")!==a.pathname.replace(/index\.html$/,""))return;if(location.hash===h){e.preventDefault();location.hash="";location.hash=h}});

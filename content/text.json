@@ -181,6 +181,27 @@
       "fr": "Deal Gateway",
       "nl": "Deal Gateway",
       "sv": "Deal Gateway"
+    },
+    "nav_m": {
+      "en": "Management",
+      "ar": "الإدارة",
+      "fr": "Management",
+      "nl": "Management",
+      "sv": "Management"
+    },
+    "nav_h": {
+      "en": "Hospitality",
+      "ar": "الضيافة",
+      "fr": "Hôtellerie",
+      "nl": "Horeca",
+      "sv": "Hospitality"
+    },
+    "nav_t": {
+      "en": "Taxation",
+      "ar": "الضرائب",
+      "fr": "Fiscalité",
+      "nl": "Fiscaliteit",
+      "sv": "Skatt"
     }
   },
   "footer": {
