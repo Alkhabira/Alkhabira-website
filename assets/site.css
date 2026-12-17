@@ -1215,4 +1215,3 @@ html[lang=ar] .sb-l li{font-size:15px}
 @media (prefers-reduced-motion:no-preference){.sb{animation:sab-up .7s cubic-bezier(.2,.7,.2,1) both}}
 @media (max-width:960px){.sb{grid-template-columns:1fr;gap:24px;padding:24px 20px}.sb.rev .sb-ph,.sb-ph{order:-1}.sb-l{grid-template-columns:1fr}.sb h3{font-size:22px!important}}
 @media (min-width:961px){.sb.rev{grid-template-columns:420px minmax(0,1fr)}}
-.sb-conf{margin-bottom:0!important}
