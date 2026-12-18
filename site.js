@@ -6,7 +6,7 @@ let TEXT={};let IMAGES={};let INSIGHTS=[];
 const CONFIG = {
   whatsapp: "971547065800",
   whatsappDisplay: "+971 54 706 5800",
-  email: "saidaafly1@gmail.com",
+  email: "info@saidaafly.com",
   linkedin: "",               // e.g. "https://www.linkedin.com/in/your-profile"
   liveHosts: ["alkhabira.com", "www.alkhabira.com", "saidaafly.com", "www.saidaafly.com", "netlify.app"] // where the form submits online (Netlify Forms)
 };
