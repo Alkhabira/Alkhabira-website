@@ -1552,3 +1552,7 @@ html body .hd .logo-t b,html body .hd:not(.solid) .logo-t b,html body .ft .ft-br
 html body .hd .logo-t span,html body .ft .logo-t span{margin-top:5px!important;line-height:1.2!important}
 html body .hd .logo-t i,html body .ft .logo-t i{margin-top:4px}
 @media (min-width:721px){html body .hd .logo-t b{font-size:12px!important}html body .hd .logo-t span{font-size:9.5px!important}}
+/* BUSINESS GATEWAY: clearer */
+html body .hd .logo-t span,html body .ft .ft-brand .logo-t span,html body .ft .logo-t span{font-weight:700!important;color:#94701c!important;text-shadow:0 1px 0 rgba(255,255,255,.6),0 1px 2px rgba(80,55,10,.22)!important;font-size:9.5px!important;letter-spacing:.16em!important}
+@media (min-width:721px){html body .hd .logo-t span{font-size:11px!important;letter-spacing:2.6px!important}}
+@media (max-width:360px){html body .hd .logo-t span{font-size:8.5px!important}}
