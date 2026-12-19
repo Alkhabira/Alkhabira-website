@@ -1547,3 +1547,8 @@ html body .hd .logo-t i,html body .ft .logo-t i{display:block;font-family:inheri
 @media (min-width:721px){html body .hd .logo-t i{font-size:11px}}
 @media (max-width:360px){html body .hd .logo-t i{font-size:8px}}
 html body .ft .logo-t i{font-size:11px}
+/* balance brand lines: lighter name, more air between lines */
+html body .hd .logo-t b,html body .hd:not(.solid) .logo-t b,html body .ft .ft-brand .logo-t b{text-shadow:0 1px 1px rgba(30,10,40,.18)!important;line-height:1.15!important}
+html body .hd .logo-t span,html body .ft .logo-t span{margin-top:5px!important;line-height:1.2!important}
+html body .hd .logo-t i,html body .ft .logo-t i{margin-top:4px}
+@media (min-width:721px){html body .hd .logo-t b{font-size:12px!important}html body .hd .logo-t span{font-size:9.5px!important}}
