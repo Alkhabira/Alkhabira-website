@@ -1537,6 +1537,6 @@ html body .hm-story p.hm-hi,html[lang] body .hm-story p.hm-hi{font-size:17px!imp
 @media (max-width:760px){html body .hm-story p.hm-hi,html[lang] body .hm-story p.hm-hi{font-size:15.5px!important}}
 
 /* 3D logo text */
-html body .hd .logo-t b,html body .hd:not(.solid) .logo-t b,html body .ft .ft-brand .logo-t b{color:#2B2B2B!important;text-shadow:0 1px 0 #8c7f91,0 2px 0 #b5abb9,0 3px 4px rgba(30,10,40,.28)!important}
+html body .hd .logo-t b,html body .hd:not(.solid) .logo-t b,html body .ft .ft-brand .logo-t b{color:#51044c!important;text-shadow:0 1px 0 #2e022b,0 2px 0 #b996b6,0 3px 4px rgba(30,10,40,.28)!important}
 html body .hd .logo-t span,html body .ft .ft-brand .logo-t span{font-weight:600!important;text-shadow:0 1px 0 #8f6a22,0 2px 3px rgba(80,55,10,.25)!important}
 @media(max-width:700px){html body .hd .logo-t b,html body .hd:not(.solid) .logo-t b{text-shadow:0 1px 0 #9c90a1,0 2px 2px rgba(30,10,40,.25)!important}html body .hd .logo-t span{text-shadow:0 1px 1px rgba(80,55,10,.3)!important}}
