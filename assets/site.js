@@ -367,7 +367,7 @@ function applyImages(){document.querySelectorAll("[data-ico]").forEach(e=>{e.inn
   document.querySelectorAll("[data-img]").forEach(el=>{const v=IMAGES[el.dataset.img];if(v)el.src=v});
   if(IMAGES.hero)document.querySelectorAll(".phero").forEach(el=>el.style.setProperty("--phero-img",`url("${new URL(IMAGES.hero,location.href).href}")`));
   const p=document.querySelector(".portrait");
-  if(p&&!IMAGES.portrait)IMAGES.portrait="img/portrait.jpg";if(p&&IMAGES.portrait&&!p.querySelector("img")){const i=document.createElement("img");i.src=IMAGES.portrait;i.alt="Saida Afly";i.style.cssText="position:absolute;inset:0;width:100%;height:100%;object-fit:cover";p.prepend(i);p.querySelectorAll(".ini,.note").forEach(x=>x.remove())}
+  if(p&&!IMAGES.portrait)IMAGES.portrait="img/portrait.jpg?v=20261220";if(p&&IMAGES.portrait&&!p.querySelector("img")){const i=document.createElement("img");i.src=IMAGES.portrait;i.alt="Saida Afly";i.style.cssText="position:absolute;inset:0;width:100%;height:100%;object-fit:cover";p.prepend(i);p.querySelectorAll(".ini,.note").forEach(x=>x.remove())}
 }
 
 /* ---------- init ---------- */
