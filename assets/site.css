@@ -1536,8 +1536,3 @@ html body .hero-me p.hm-reach,html[lang] body .hero-me p.hm-reach{font-size:13.5
 html body .hm-story p.hm-hi,html[lang] body .hm-story p.hm-hi{font-size:17px!important;font-weight:600!important;color:#22142A!important;margin:0 0 8px!important;text-align:start!important;line-height:1.5!important}
 @media (max-width:760px){html body .hm-story p.hm-hi,html[lang] body .hm-story p.hm-hi{font-size:15.5px!important}}
 
-/* full SAI logo */
-.logo .mark.full{height:64px!important;width:auto!important;filter:none!important}
-.hd.sc .logo .mark.full,.hd.scrolled .logo .mark.full{height:54px!important}
-@media(max-width:700px){.logo .mark.full{height:50px!important}}
-.ft-brand .mark.full{height:90px!important;background:#fff;border-radius:12px;padding:8px 12px}
