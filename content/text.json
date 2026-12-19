@@ -31,7 +31,7 @@
     "nav_concierge": {
       "en": "Relocation & Private Client Advisory",
       "ar": "استشارات الانتقال والعملاء الخاصين",
-      "fr": "Conseil installation et clients privés",
+      "fr": "Installation et clients privés",
       "nl": "Advies voor verhuis en privécliënten",
       "sv": "Rådgivning för flytt och privatkunder"
     },
@@ -80,7 +80,7 @@
     "dd_p3": {
       "en": "Relocation & Private Client Advisory",
       "ar": "استشارات الانتقال والعملاء الخاصين",
-      "fr": "Conseil installation et clients privés",
+      "fr": "Installation et clients privés",
       "nl": "Advies voor verhuis en privécliënten",
       "sv": "Rådgivning för flytt och privatkunder"
     },
@@ -216,20 +216,20 @@
       "en": "Connecting Ambition",
       "ar": "نربط الطموح",
       "sv": "Vi förenar ambition",
-      "fr": "Relier l'ambition",
+      "fr": "Là où l'ambition",
       "nl": "Ambitie verbinden"
     },
     "ft_sig2": {
       "en": "with Opportunity.",
       "ar": "بالفرص.",
       "sv": "med möjligheter.",
-      "fr": "aux opportunités.",
+      "fr": "rencontre l'opportunité.",
       "nl": "met opportuniteiten."
     },
     "ft_desc": {
       "en": "Management and tax consultancy in Dubai, with a confidential gateway to buy and sell businesses.",
       "ar": "استشارات إدارية وضريبية في دبي، مع بوابة سرّية لبيع الشركات وشرائها.",
-      "fr": "Conseil en management et fiscalité à Dubaï, avec une porte d'entrée confidentielle pour acheter et vendre des entreprises.",
+      "fr": "Conseil en management et en fiscalité à Dubaï, et un accès confidentiel à la cession et à la reprise d'entreprises.",
       "nl": "Management- en fiscaal advies in Dubai, met een vertrouwelijke toegang tot het kopen en verkopen van ondernemingen.",
       "sv": "Management- och skatterådgivning i Dubai, med en konfidentiell port för att köpa och sälja företag."
     },
@@ -507,7 +507,7 @@
       "en": "Premium Business Advisory · Dubai",
       "ar": "استشارات أعمال متميزة · دبي",
       "sv": "Exklusiv affärsrådgivning · Dubai",
-      "fr": "Conseil haut de gamme · Dubaï",
+      "fr": "Conseil aux entreprises · Dubaï",
       "nl": "Exclusief zakelijk advies · Dubai"
     },
     "h_t1": {
@@ -534,7 +534,7 @@
     "h_lead": {
       "en": "Management and tax consultancy, and a confidential gateway to buy and sell businesses in Dubai.",
       "ar": "استشارات إدارية وضريبية، وبوابة سرّية لبيع الشركات وشرائها في دبي.",
-      "fr": "Conseil en management et fiscalité, et une porte d'entrée confidentielle pour acheter et vendre des entreprises à Dubaï.",
+      "fr": "Conseil en management et en fiscalité, et un accès confidentiel à la cession et à la reprise d'entreprises à Dubaï.",
       "nl": "Management- en fiscaal advies, en een vertrouwelijke toegang tot het kopen en verkopen van ondernemingen in Dubai.",
       "sv": "Management- och skatterådgivning, och en konfidentiell port för att köpa och sälja företag i Dubai."
     },
@@ -556,7 +556,7 @@
       "en": "Financial Clarity. Strategic Confidence.",
       "ar": "وضوح مالي. ثقة استراتيجية.",
       "sv": "Finansiell tydlighet. Strategisk trygghet.",
-      "fr": "Clarté financière. Confiance stratégique.",
+      "fr": "Des chiffres clairs. Des décisions sereines.",
       "nl": "Financiële helderheid. Strategisch vertrouwen."
     },
     "hm_eye": {
@@ -576,14 +576,14 @@
     "hm_s": {
       "en": "I’m Saida Afly, founder of SAI Business Gateway, with a DBA and more than 15 years in audit, management and tax advisory.",
       "ar": "أنا سعيدة عفلي، مؤسسة SAI Business Gateway، حاصلة على دكتوراه في إدارة الأعمال، وبخبرة تتجاوز 15 عامًا في التدقيق والإدارة والاستشارات الضريبية.",
-      "fr": "Je suis Saida Afly, fondatrice de SAI Business Gateway, titulaire d’un DBA et forte de plus de 15 ans en audit, management et conseil fiscal.",
+      "fr": "Je suis Saida Afly, fondatrice de SAI Business Gateway. Docteure en administration des affaires (DBA), j'ai plus de 15 ans d'expérience en audit, en gestion d'entreprise et en conseil fiscal.",
       "nl": "Ik ben Saida Afly, oprichter van SAI Business Gateway, met een DBA en meer dan 15 jaar ervaring in audit, management en fiscaal advies.",
       "sv": "Jag heter Saida Afly, grundare av SAI Business Gateway, med en DBA och över 15 års erfarenhet av revision, management och skatterådgivning."
     },
     "hm_more": {
       "en": "Read my story",
       "ar": "اقرأ قصتي",
-      "fr": "Lire mon parcours",
+      "fr": "Découvrir mon parcours",
       "nl": "Lees mijn verhaal",
       "sv": "Läs min berättelse"
     }
@@ -606,7 +606,7 @@
     "p_s": {
       "en": "Licensed in Meydan Free Zone, Dubai.",
       "ar": "مرخّصون في المنطقة الحرة بميدان، دبي.",
-      "fr": "Agréés dans la zone franche de Meydan, Dubaï.",
+      "fr": "Société agréée dans la zone franche de Meydan, à Dubaï.",
       "nl": "Met vergunning in de vrije zone Meydan, Dubai.",
       "sv": "Licensierade i Meydan Free Zone, Dubai."
     },
@@ -620,7 +620,7 @@
     "p1_d": {
       "en": "Clear numbers and practical management to protect your margin and grow with confidence.",
       "ar": "أرقام واضحة وإدارة عملية تحمي هامش ربحك وتساعدك على النمو بثقة.",
-      "fr": "Des chiffres clairs et une gestion concrète pour protéger votre marge et croître avec confiance.",
+      "fr": "Des chiffres clairs et une gestion concrète pour protéger votre marge et grandir sereinement.",
       "nl": "Heldere cijfers en praktisch management om uw marge te beschermen en met vertrouwen te groeien.",
       "sv": "Tydliga siffror och praktisk styrning som skyddar marginalen och ger trygg tillväxt."
     },
@@ -921,7 +921,7 @@
     "pc_t": {
       "en": "Advice for the decisions around your life in Dubai.",
       "ar": "استشارة للقرارات المحيطة بحياتك في دبي.",
-      "fr": "Un conseil pour les décisions qui entourent votre vie à Dubaï.",
+      "fr": "Des conseils pour les grandes décisions de votre vie à Dubaï.",
       "nl": "Advies bij de beslissingen rond uw leven in Dubai.",
       "sv": "Råd inför besluten kring ditt liv i Dubai."
     },
@@ -977,7 +977,7 @@
     "dg_cta": {
       "en": "Enter Deal Gateway",
       "ar": "ادخل بوابة الصفقات",
-      "fr": "Entrer dans Deal Gateway",
+      "fr": "Accéder à Deal Gateway",
       "nl": "Naar Deal Gateway",
       "sv": "Till Deal Gateway"
     },
@@ -1075,7 +1075,7 @@
     "s3_d": {
       "en": "Know what to register for, what to file, and when. Get support with VAT, Excise Tax, and Corporate Tax from a tax agent registered with the UAE Federal Tax Authority.",
       "ar": "اعرف ما الذي يجب التسجيل فيه، وما الذي يجب تقديمه، ومتى. احصل على دعم في ضريبة القيمة المضافة والضريبة الانتقائية وضريبة الشركات من وكيل ضرائب مسجّل لدى الهيئة الاتحادية للضرائب.",
-      "fr": "Sachez à quoi vous inscrire, quoi déclarer et quand. Bénéficiez d’un accompagnement en TVA, droits d’accise et impôt sur les sociétés par un agent fiscal enregistré auprès de l’Autorité fédérale des impôts.",
+      "fr": "Sachez à quels régimes vous immatriculer, quelles déclarations déposer et à quelles échéances. Un accompagnement en TVA, droits d'accise et impôt sur les sociétés, assuré par une agente fiscale agréée par l'Autorité fédérale des impôts (FTA).",
       "nl": "Weet waarvoor u zich moet registreren, wat u moet aangeven en wanneer. Krijg ondersteuning voor btw, accijnzen en vennootschapsbelasting van een belastingagent geregistreerd bij de Federale Belastingautoriteit.",
       "sv": "Vet vad du ska registrera dig för, vad du ska deklarera och när. Få stöd med moms, punktskatt och bolagsskatt från ett skatteombud registrerat hos den federala skattemyndigheten."
     },
@@ -1145,7 +1145,7 @@
     "s4_l4": {
       "en": "Support through negotiations and closing",
       "ar": "المرافقة في التفاوض حتى إتمام الصفقة",
-      "fr": "Accompagnement jusqu’à la négociation et la signature",
+      "fr": "Accompagnement pendant la négociation et jusqu'à la signature",
       "nl": "Begeleiding bij onderhandelingen en closing",
       "sv": "Stöd genom förhandling och avslut"
     },
@@ -1159,7 +1159,7 @@
     "s5_d": {
       "en": "Planning a move to Dubai? Get a clear plan for settling in, with one point of contact to help you compare your options and coordinate with licensed providers.",
       "ar": "تخطط للانتقال إلى دبي؟ احصل على خطة واضحة للاستقرار، مع محاور واحد يساعدك على مقارنة خياراتك والتنسيق مع مقدّمي خدمات مرخّصين.",
-      "fr": "Vous prévoyez de vous installer à Dubaï ? Obtenez un plan clair pour votre installation, avec un interlocuteur unique pour comparer vos options et coordonner avec des prestataires agréés.",
+      "fr": "Vous prévoyez de vous installer à Dubaï ? Nous vous proposons un plan d'installation clair, avec un interlocuteur unique qui vous aide à comparer les options et coordonne les prestataires agréés.",
       "nl": "Plant u een verhuis naar Dubai? Krijg een helder plan om u te installeren, met één aanspreekpunt dat u helpt opties te vergelijken en met erkende dienstverleners te coördineren.",
       "sv": "Planerar du att flytta till Dubai? Få en tydlig plan för att komma på plats, med en kontaktperson som hjälper dig jämföra alternativ och samordna med licensierade leverantörer."
     },
@@ -1211,7 +1211,7 @@
       "en": "Over 15 years of experience across finance, tax, audit and governance. Independent perspective, personal attention and clear communication.",
       "ar": "أكثر من 15 عامًا من الخبرة في المالية والضرائب والتدقيق والحوكمة. رؤية مستقلة، واهتمام شخصي، وتواصل واضح.",
       "sv": "Över 15 års erfarenhet inom ekonomi, skatt, revision och styrning. Oberoende perspektiv, personlig uppmärksamhet och tydlig kommunikation.",
-      "fr": "Plus de 15 ans d'expérience en finance, fiscalité, audit et gouvernance. Un regard indépendant, une attention personnelle et une communication claire.",
+      "fr": "Plus de 15 ans d'expérience en finance, fiscalité, audit et gouvernance. Un regard indépendant, un suivi personnel et une communication claire.",
       "nl": "Meer dan 15 jaar ervaring in financiën, fiscaliteit, audit en governance. Een onafhankelijke blik, persoonlijke aandacht en heldere communicatie."
     },
     "v1_t": {
@@ -1239,7 +1239,7 @@
       "en": "Candid, balanced guidance that puts your interests first — with full clarity about our role and its limits.",
       "ar": "نصيحة صريحة ومتوازنة تضع مصلحتك أولًا، مع وضوح كامل في دورنا وحدوده.",
       "sv": "Rak och balanserad rådgivning, med full öppenhet om vår roll.",
-      "fr": "Un conseil franc et équilibré, avec une totale transparence sur notre rôle.",
+      "fr": "Des conseils francs et équilibrés, qui servent d'abord vos intérêts, en toute transparence sur notre rôle et ses limites.",
       "nl": "Eerlijk en evenwichtig advies, met volledige transparantie over onze rol."
     },
     "v3_t": {
@@ -1342,14 +1342,14 @@
     "a_s": {
       "en": "Founded by Saida Afly, finance expert and FTA Approved Tax Agent with over 15 years of experience.",
       "ar": "أسستها سعيدة عفلي، الخبيرة المالية ووكيلة الضرائب المعتمدة لدى الهيئة الاتحادية للضرائب، بخبرة تتجاوز 15 عامًا.",
-      "fr": "Fondée par Saida Afly, experte financière et agent fiscal agréé par la FTA, forte de plus de 15 ans d'expérience.",
+      "fr": "Fondée par Saida Afly, experte en finance et agente fiscale agréée par la FTA, forte de plus de 15 ans d'expérience.",
       "nl": "Opgericht door Saida Afly, financieel expert en door de FTA erkende belastingagent, met meer dan 15 jaar ervaring.",
       "sv": "Grundat av Saida Afly, finansexpert och av FTA godkänt skatteombud med över 15 års erfarenhet."
     },
     "a_c1": {
       "en": "FTA Approved Tax Agent, United Arab Emirates",
       "ar": "وكيلة ضرائب معتمدة لدى الهيئة الاتحادية للضرائب في الإمارات",
-      "fr": "Agent fiscal agréé par la FTA, Émirats arabes unis",
+      "fr": "Agente fiscale agréée par la FTA, Émirats arabes unis",
       "nl": "Door de FTA erkende belastingagent, Verenigde Arabische Emiraten",
       "sv": "Av FTA godkänt skatteombud, Förenade Arabemiraten"
     },
@@ -1364,7 +1364,7 @@
       "en": "Serving clients across the GCC and North Africa",
       "ar": "تخدم عملاء في دول الخليج العربي وشمال أفريقيا",
       "sv": "Kunder i Gulfstaterna och Nordafrika",
-      "fr": "Clients dans les pays du Golfe et en Afrique du Nord",
+      "fr": "Des clients dans les pays du Golfe et en Afrique du Nord",
       "nl": "Cliënten in de Golfregio en Noord-Afrika"
     },
     "a_c4": {
@@ -1391,28 +1391,28 @@
     "a_p1": {
       "en": "I’m Saida Afly, founder of SAI Business Gateway in Dubai.",
       "ar": "أنا سعيدة عفلي، مؤسسة SAI Business Gateway في دبي.",
-      "fr": "Je suis Saida Afly, fondatrice de SAI Business Gateway à Dubaï.",
+      "fr": "Je m'appelle Saida Afly et j'ai fondé SAI Business Gateway à Dubaï.",
       "nl": "Ik ben Saida Afly, oprichter van SAI Business Gateway in Dubai.",
       "sv": "Jag heter Saida Afly och är grundare av SAI Business Gateway i Dubai."
     },
     "a_p2": {
       "en": "Over more than 15 years in accounting, external audit and management roles, I’ve seen first-hand the challenges business owners face across different sectors. Today, I help companies organise their operations, control costs, manage risk and stay tax compliant. I also aim to be a trusted reference for buying and selling businesses, guiding sellers and buyers confidentially from valuation to closing.",
       "ar": "على مدى أكثر من 15 عامًا في المحاسبة والتدقيق الخارجي والمناصب الإدارية، عشت عن قرب التحديات التي يواجهها أصحاب الشركات في قطاعات مختلفة. واليوم أساعد الشركات على تنظيم عملها، وضبط تكاليفها، وإدارة مخاطرها، والالتزام بمتطلباتها الضريبية. كما أسعى لأن أكون مرجعًا موثوقًا لبيع الشركات وشرائها، أرافق فيه البائع والمشتري بسرّية، من التقييم حتى إتمام الصفقة.",
-      "fr": "En plus de 15 ans en comptabilité, en audit externe et à des postes de direction, j’ai vu de près les défis que rencontrent les chefs d’entreprise dans différents secteurs. Aujourd’hui, j’aide les entreprises à organiser leur activité, maîtriser leurs coûts, gérer leurs risques et respecter leurs obligations fiscales. J’ai aussi pour ambition d’être une référence de confiance pour l’achat et la vente d’entreprises, en accompagnant vendeurs et acheteurs en toute confidentialité, de l’évaluation à la conclusion.",
+      "fr": "Comptabilité, audit externe, puis postes de direction : en plus de quinze ans de carrière, j'ai vu de près les difficultés réelles des chefs d'entreprise, dans des secteurs très différents. Aujourd'hui, j'aide les entreprises à structurer leur organisation, à maîtriser leurs coûts, à gérer leurs risques et à rester en règle sur le plan fiscal. Je souhaite aussi devenir une référence de confiance pour la cession et la reprise d'entreprises, en accompagnant vendeurs et acquéreurs en toute discrétion, de l'évaluation jusqu'à la signature.",
       "nl": "In meer dan 15 jaar in boekhouding, externe audit en managementfuncties heb ik van dichtbij gezien voor welke uitdagingen ondernemers in verschillende sectoren staan. Vandaag help ik bedrijven hun werking te organiseren, kosten te beheersen, risico’s te beheren en fiscaal in orde te zijn. Daarnaast wil ik een betrouwbaar aanspreekpunt zijn voor de koop en verkoop van bedrijven, waarbij ik verkopers en kopers vertrouwelijk begeleid, van waardering tot afronding.",
       "sv": "Under mer än 15 år inom redovisning, extern revision och ledande roller har jag på nära håll sett vilka utmaningar företagare möter i olika branscher. I dag hjälper jag företag att organisera verksamheten, kontrollera kostnader, hantera risker och sköta sina skatter rätt. Jag vill också vara en pålitlig referens vid köp och försäljning av företag och följer säljare och köpare konfidentiellt från värdering till avslut."
     },
     "a_c0": {
       "en": "DBA, master’s in financial audit and bachelor’s in accounting",
       "ar": "دكتوراه في إدارة الأعمال (DBA)، وماجستير في التدقيق المالي، وبكالوريوس في المحاسبة",
-      "fr": "DBA, master en audit financier et licence en comptabilité",
+      "fr": "Doctorat en administration des affaires (DBA), master en audit financier, licence en comptabilité",
       "nl": "DBA, master in financiële audit en bachelor in boekhouding",
       "sv": "DBA, master i finansiell revision och kandidatexamen i redovisning"
     },
     "a_reach": {
       "en": "In the UAE, we visit you on site; outside the UAE, we work with you over Zoom.",
       "ar": "داخل الإمارات نزورك في موقعك، وخارجها نعمل معك عبر اجتماعات Zoom.",
-      "fr": "Aux Émirats, nous venons sur place ; à l’étranger, nous travaillons avec vous sur Zoom.",
+      "fr": "Aux Émirats, nous nous déplaçons dans vos locaux ; ailleurs, nous travaillons avec vous en visioconférence.",
       "nl": "In de VAE komen we bij u ter plaatse; daarbuiten werken we met u via Zoom.",
       "sv": "I Förenade Arabemiraten besöker vi dig på plats; utanför arbetar vi med dig via Zoom."
     }
@@ -1545,7 +1545,7 @@
       "en": "Financial Clarity. Strategic Confidence.",
       "ar": "وضوح مالي. ثقة استراتيجية.",
       "sv": "Finansiell tydlighet. Strategisk trygghet.",
-      "fr": "Clarté financière. Confiance stratégique.",
+      "fr": "Des chiffres clairs. Des décisions sereines.",
       "nl": "Financiële helderheid. Strategisch vertrouwen."
     },
     "adv_t": {
@@ -1737,7 +1737,7 @@
     "con_t": {
       "en": "Relocation & Private Client Advisory",
       "ar": "استشارات الانتقال والعملاء الخاصين",
-      "fr": "Conseil installation et clients privés",
+      "fr": "Installation et clients privés",
       "nl": "Advies voor verhuis en privécliënten",
       "sv": "Rådgivning för flytt och privatkunder"
     },
@@ -1953,7 +1953,7 @@
     "rs_h_t": {
       "en": "Control that shows on the bottom line",
       "ar": "رقابة تظهر في صافي الربح",
-      "fr": "Un contrôle qui se voit sur le résultat",
+      "fr": "Un contrôle qui se lit dans vos résultats",
       "nl": "Controle die u terugziet in de winst",
       "sv": "Kontroll som syns på sista raden"
     },
@@ -1995,7 +1995,7 @@
     "rs_w2_d": {
       "en": "Where small leaks add up fast.",
       "ar": "حيث تتراكم التسرّبات الصغيرة بسرعة.",
-      "fr": "Là où les petites fuites s'additionnent vite.",
+      "fr": "Où les petites pertes finissent par coûter cher.",
       "nl": "Waar kleine lekken snel oplopen.",
       "sv": "Där små läckor snabbt blir stora."
     },
@@ -2039,7 +2039,7 @@
     "tx_eye": {
       "en": "FTA Approved Tax Agent",
       "ar": "وكيلة ضرائب معتمدة",
-      "fr": "Agent fiscal agréé par la FTA",
+      "fr": "Agente fiscale agréée par la FTA",
       "nl": "Door de FTA erkende belastingagent",
       "sv": "Av FTA godkänt skatteombud"
     },
@@ -2081,7 +2081,7 @@
     "tx_h_s": {
       "en": "Advice, filings and reviews that keep your company ready for any question from the authority.",
       "ar": "استشارات وإقرارات ومراجعات تبقي شركتك جاهزة لأي سؤال من الهيئة.",
-      "fr": "Conseil, déclarations et revues qui gardent votre entreprise prête pour toute question de l'administration.",
+      "fr": "Conseil, déclarations et revues, pour que votre entreprise soit prête à répondre à toute demande de l'administration fiscale.",
       "nl": "Advies, aangiften en controles die uw onderneming klaar houden voor elke vraag van de autoriteit.",
       "sv": "Rådgivning, deklarationer och genomgångar som håller företaget redo för myndighetens frågor."
     },
@@ -2130,7 +2130,7 @@
     "tx_w3_d": {
       "en": "VAT on daily sales, done right.",
       "ar": "ضريبة القيمة المضافة على المبيعات اليومية بشكل صحيح.",
-      "fr": "La TVA sur les ventes quotidiennes, bien gérée.",
+      "fr": "Une TVA bien gérée sur les ventes du quotidien.",
       "nl": "Btw op dagelijkse verkoop, correct verwerkt.",
       "sv": "Moms på daglig försäljning, rätt hanterad."
     },
@@ -2174,7 +2174,7 @@
     "br_s": {
       "en": "We value, prepare and connect, and no name is published without your approval.",
       "ar": "نقيّم ونجهّز ونربط الطرفين، ولا يُنشر أي اسم دون موافقتك.",
-      "fr": "Nous évaluons, préparons et mettons en relation, sans publier aucun nom sans votre accord.",
+      "fr": "Nous évaluons, préparons et mettons en relation. Aucun nom n'est publié sans votre accord.",
       "nl": "We waarderen, bereiden voor en brengen samen, zonder ooit een naam te publiceren zonder uw toestemming.",
       "sv": "Vi värderar, förbereder och kopplar ihop, och inget namn publiceras utan ditt godkännande."
     },
@@ -2202,7 +2202,7 @@
     "br_h_s": {
       "en": "We connect sellers and buyers and make sure both sides decide on real numbers.",
       "ar": "نربط البائع بالمشتري، ونحرص على أن يقرر الطرفان بناءً على أرقام حقيقية.",
-      "fr": "Nous mettons en relation vendeurs et acheteurs et veillons à ce que chacun décide sur des chiffres réels.",
+      "fr": "Nous mettons en relation vendeurs et acquéreurs, et veillons à ce que chacun décide sur la base de chiffres fiables.",
       "nl": "We brengen verkopers en kopers samen en zorgen dat beide partijen beslissen op basis van echte cijfers.",
       "sv": "Vi kopplar ihop säljare och köpare och ser till att båda beslutar på verkliga siffror."
     },
@@ -2237,7 +2237,7 @@
     "br_w2_d": {
       "en": "Looking for an established business with real numbers.",
       "ar": "يبحثون عن شركة قائمة بأرقام حقيقية.",
-      "fr": "À la recherche d'une entreprise établie aux chiffres réels.",
+      "fr": "À la recherche d'une entreprise établie, aux chiffres vérifiables.",
       "nl": "Op zoek naar een gevestigde onderneming met echte cijfers.",
       "sv": "Som söker ett etablerat företag med verkliga siffror."
     },
@@ -2265,7 +2265,7 @@
     "br_w4_d": {
       "en": "Ready businesses looking for the right buyer.",
       "ar": "شركات جاهزة تبحث عن المشتري المناسب.",
-      "fr": "Des affaires prêtes qui cherchent le bon acheteur.",
+      "fr": "Des affaires prêtes à être reprises par le bon acquéreur.",
       "nl": "Bedrijven die klaar zijn voor de juiste koper.",
       "sv": "Färdiga verksamheter som söker rätt köpare."
     },
@@ -2449,7 +2449,7 @@
     "sv_m_i4": {
       "en": "We keep key projects on track and help your team work towards clear goals.",
       "ar": "نتابع المشاريع الأساسية حتى تبقى على المسار، ونساعد فريقك على العمل بأهداف واضحة.",
-      "fr": "Nous gardons vos projets clés sur les rails et aidons votre équipe à viser des objectifs clairs.",
+      "fr": "Nous veillons à l'avancement de vos projets clés et aidons votre équipe à atteindre des objectifs clairs.",
       "nl": "We houden belangrijke projecten op koers en helpen uw team werken met duidelijke doelen.",
       "sv": "Vi håller viktiga projekt på rätt spår och hjälper teamet att arbeta mot tydliga mål."
     },
@@ -2554,14 +2554,14 @@
     "sv_t_h1": {
       "en": "Know what to register, what to file, and when.",
       "ar": "اعرف ما الذي تسجّله، وما الذي تقدّمه، ومتى.",
-      "fr": "Sachez quoi enregistrer, quoi déclarer, et quand.",
+      "fr": "Immatriculation, déclarations, échéances : vous savez exactement quoi faire.",
       "nl": "Weet wat u moet registreren, wat u moet indienen en wanneer.",
       "sv": "Vet vad du ska registrera, vad du ska deklarera och när."
     },
     "sv_t_lead": {
       "en": "VAT, Excise Tax and Corporate Tax support from a tax agent registered with the UAE Federal Tax Authority.",
       "ar": "دعم في ضريبة القيمة المضافة والضريبة الانتقائية وضريبة الشركات من وكيل ضرائب مسجّل لدى الهيئة الاتحادية للضرائب.",
-      "fr": "Un accompagnement en TVA, droits d'accise et impôt sur les sociétés par un agent fiscal enregistré auprès de l'Autorité fédérale des impôts des Émirats.",
+      "fr": "Un accompagnement en TVA, droits d'accise et impôt sur les sociétés, assuré par une agente fiscale agréée par l'Autorité fédérale des impôts des Émirats.",
       "nl": "Ondersteuning bij btw, accijnzen en vennootschapsbelasting door een belastingagent geregistreerd bij de Federale Belastingautoriteit van de VAE.",
       "sv": "Stöd med moms, punktskatt och bolagsskatt från ett skatteombud registrerat hos Förenade Arabemiratens federala skattemyndighet."
     },
@@ -2652,7 +2652,7 @@
     "sv_p_i4": {
       "en": "One person follows up on every step, so you don't have to.",
       "ar": "شخص واحد يتابع كل خطوة بدلًا منك.",
-      "fr": "Une seule personne suit chaque étape, pour que vous n'ayez pas à le faire.",
+      "fr": "Un interlocuteur unique suit chaque étape à votre place.",
       "nl": "Eén persoon volgt elke stap op, zodat u dat niet hoeft te doen.",
       "sv": "En person följer upp varje steg, så att du slipper."
     },
