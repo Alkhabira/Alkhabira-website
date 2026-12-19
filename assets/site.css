@@ -1542,3 +1542,8 @@ html body .hd .logo-t span,html body .ft .ft-brand .logo-t span{font-weight:600!
 @media(max-width:700px){html body .hd .logo-t b,html body .hd:not(.solid) .logo-t b{text-shadow:0 1px 0 #9c90a1,0 2px 2px rgba(30,10,40,.25)!important}html body .hd .logo-t span{text-shadow:0 1px 1px rgba(80,55,10,.3)!important}}
 /* header name a little smaller (tablet/desktop) */
 @media (min-width:721px){html body .hd .logo-t b{font-size:12.5px!important;letter-spacing:2.4px!important}html body .hd .logo-t span{font-size:9px!important;letter-spacing:2.8px!important}}
+/* third brand line: Meydan FZ-Dubai */
+html body .hd .logo-t i,html body .ft .logo-t i{display:block;font-family:inherit;font-style:normal;font-weight:500;font-size:9px;letter-spacing:.04em;line-height:1.3;color:#6f6176!important;text-shadow:none!important;margin-top:2px;white-space:nowrap}
+@media (min-width:721px){html body .hd .logo-t i{font-size:11px}}
+@media (max-width:360px){html body .hd .logo-t i{font-size:8px}}
+html body .ft .logo-t i{font-size:11px}
