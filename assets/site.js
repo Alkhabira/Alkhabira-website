@@ -194,7 +194,7 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
   const home=page==="home"?"":"index.html";
   const hd=document.createElement("header");hd.className="hd";hd.id="hd";
   hd.innerHTML=`<div class="wrap"><div class="hd-in">
-    <a href="index.html" class="logo" aria-label="Saida Afly Business Gateway"><img class="mark" src="img/logo-mark.png" alt="" width="92" height="46" onload="window.fitNav&&fitNav()"><span class="logo-t"><b>SAIDA AFLY</b><span>BUSINESS GATEWAY</span></span></a>
+    <a href="index.html" class="logo" aria-label="Saida Afly Business Gateway"><img class="mark full" src="img/logo-sai.png" alt="SAI Business Gateway · Saida Afly" width="96" height="64" onload="window.fitNav&&fitNav()"></a>
     <nav class="nav" aria-label="Main">
       <a href="index.html"${cur("home")} data-i="nav_home">Home</a>
       <a href="management.html"${cur("management")} data-i="nav_m">Management</a>
@@ -223,7 +223,7 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
     <div class="ft-top"><p class="sig"><span data-i="ft_sig1">Connecting Ambition</span> <em data-i="ft_sig2">with Opportunity.</em></p>
       <button type="button" class="btn btn-blush" data-open="consultation" data-i="hd_cta">Book a Private Consultation</button></div>
     <div class="ft-grid">
-      <div><a href="index.html" class="logo ft-brand" aria-label="Saida Afly Business Gateway"><img class="mark" src="img/logo-mark.png" alt="" width="92" height="46"><span class="logo-t"><b>SAIDA AFLY</b><span>BUSINESS GATEWAY</span></span></a>
+      <div><a href="index.html" class="logo ft-brand" aria-label="Saida Afly Business Gateway"><img class="mark full" src="img/logo-sai.png" alt="SAI Business Gateway · Saida Afly" width="96" height="64"></a>
         <p style="margin:20px 0 0;max-width:340px" data-i="ft_desc">Premium business advisory and private client services in Dubai, combining professional expertise with personal attention.</p>
         <div class="social"><a href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener" aria-label="WhatsApp">${WA_SVG}</a>${li}<a href="mailto:${CONFIG.email}" aria-label="Email">${ico("doc",18)}</a></div></div>
       <div><h4 data-i="ft_services">Services</h4><ul><li><a href="management.html" data-i="s1_t">Management Consultancy</a></li><li><a href="hospitality.html" data-i="s2_t">Hospitality Management</a></li><li><a href="tax.html" data-i="s3_t">Tax Services</a></li><li><a href="brokerage.html" data-i="s4_t">Deal Gateway</a></li><li><a href="private-client.html" data-i="s5_t">Private Client Advisory</a></li></ul></div>
