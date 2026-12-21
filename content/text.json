@@ -2985,6 +2985,13 @@
       "fr": "Remise avec une équipe prête et suivi",
       "nl": "Oplevering met een klaar team en opvolging",
       "sv": "Överlämning med färdigt team och uppföljning"
+    },
+    "pm_s": {
+      "en": "We run your project from planning to delivery, then hand it over with a ready team and keep following up.",
+      "ar": "نُدير مشروعك من التخطيط إلى التسليم، ونسلّمك إياه بفريق جاهز مع متابعة بعد التسليم.",
+      "fr": "Nous menons votre projet de la planification à la livraison, puis vous le remettons avec une équipe prête et assurons le suivi.",
+      "nl": "We leiden uw project van planning tot oplevering, dragen het over met een klaar team en blijven opvolgen.",
+      "sv": "Vi driver ert projekt från planering till leverans, lämnar över det med ett färdigt team och fortsätter följa upp."
     }
   }
 }
