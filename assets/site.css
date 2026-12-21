@@ -1563,11 +1563,12 @@ html body .hd .logo-t span,html body .ft .ft-brand .logo-t span,html body .ft .l
 .sai-anim .sa-s,.sai-anim .sa-a,.sai-anim .sa-i{opacity:0;animation:saDropS 5s infinite}
 .sai-anim .sa-a{animation-name:saDropA}
 .sai-anim .sa-i{animation-name:saDropI}
-.sai-anim .sa-g{opacity:0;animation:saLine 5s infinite}
+.sai-anim .sa-gw{position:absolute;left:0;top:0;height:100%;width:0;overflow:hidden;opacity:0;animation:saLine 5s infinite}
+.sai-anim .sa-gw img{position:absolute;left:0;top:0;right:auto;bottom:auto;height:100%;width:auto;max-width:none}
 /* the gold line fades first, then the whole logo, so the line is never seen alone */
 @keyframes saWrap{0%{opacity:0}2%{opacity:1}80%{opacity:1;animation-timing-function:ease-in-out}96%,100%{opacity:0}}
 @keyframes saDropS{0%{opacity:0;transform:translateY(-40%);animation-timing-function:cubic-bezier(.25,.8,.3,1)}14%,100%{opacity:1;transform:none}}
 @keyframes saDropA{0%,6%{opacity:0;transform:translateY(-40%);animation-timing-function:cubic-bezier(.25,.8,.3,1)}20%,100%{opacity:1;transform:none}}
 @keyframes saDropI{0%,12%{opacity:0;transform:translateY(-40%);animation-timing-function:cubic-bezier(.25,.8,.3,1)}26%,100%{opacity:1;transform:none}}
-@keyframes saLine{0%,27%{opacity:0;clip-path:inset(0 100% 0 0);-webkit-clip-path:inset(0 100% 0 0)}27.5%{opacity:1;clip-path:inset(0 100% 0 0);-webkit-clip-path:inset(0 100% 0 0);animation-timing-function:cubic-bezier(.45,0,.25,1)}44%,72%{opacity:1;clip-path:inset(0 0 0 0);-webkit-clip-path:inset(0 0 0 0);animation-timing-function:ease-in}84%,100%{opacity:0;clip-path:inset(0 0 0 0);-webkit-clip-path:inset(0 0 0 0)}}
-@media (prefers-reduced-motion:reduce){.logo .mark.sai-anim,.sai-anim img{animation:none!important;opacity:1!important}}
+@keyframes saLine{0%,27%{opacity:0;width:0}27.5%{opacity:1;width:0;animation-timing-function:cubic-bezier(.45,0,.25,1)}44%,72%{opacity:1;width:100%;animation-timing-function:ease-in}84%,100%{opacity:0;width:100%}}
+@media (prefers-reduced-motion:reduce){.logo .mark.sai-anim,.sai-anim img,.sai-anim .sa-gw{animation:none!important;opacity:1!important}.sai-anim .sa-gw{width:100%!important}}
