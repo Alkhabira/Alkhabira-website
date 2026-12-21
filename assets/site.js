@@ -403,15 +403,3 @@ document.addEventListener("DOMContentLoaded",init);
 (function(){function op(){var h=location.hash;if(!h||h.indexOf("#svc-")!==0)return;var d=document.getElementById(h.slice(1));if(d&&d.tagName==="DETAILS"){document.querySelectorAll("details.sv[open]").forEach(function(x){if(x!==d)x.open=false});d.open=true;setTimeout(function(){d.scrollIntoView({behavior:"smooth",block:"center"})},60)}}addEventListener("hashchange",op);document.addEventListener("DOMContentLoaded",op);})();
 
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href*="#svc-"]');if(!a)return;var h="#"+a.getAttribute("href").split("#")[1];if(location.pathname.replace(/index\.html$/,"")!==a.pathname.replace(/index\.html$/,""))return;if(location.hash===h){e.preventDefault();location.hash="";location.hash=h}});
-
-/* Opening intro: SAI letters drop in, then the gold line is drawn, then the name. Once per visit. */
-(function(){
-  try{if(sessionStorage.getItem("saiIntro"))return;sessionStorage.setItem("saiIntro","1")}catch(e){}
-  if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-  var d=document.createElement("div");d.className="sai-intro";d.setAttribute("aria-hidden","true");
-  d.innerHTML='<div class="si-logo"><img class="si-l" src="img/sai-letters.png" alt=""><img class="si-g" src="img/sai-swoosh.png" alt=""></div><div class="si-t"><b>SAIDA AFLY</b><span>BUSINESS GATEWAY</span><small>Meydan FZ-Dubai</small></div>';
-  function add(){document.body.appendChild(d)}
-  if(document.body)add();else document.addEventListener("DOMContentLoaded",add);
-  var done=false;function close(){if(done)return;done=true;d.classList.add("out");setTimeout(function(){d.remove()},600)}
-  d.addEventListener("click",close);setTimeout(close,2900);
-})();
