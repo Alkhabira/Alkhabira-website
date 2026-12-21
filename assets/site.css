@@ -1609,3 +1609,19 @@ html body .hd .logo-t span.logo-shine,html body .hd .logo-t span{background:line
 /* Arabic: keep the logo block on the left as in the other languages; nav, language and menu stay right-to-left inside */
 html[dir=rtl] .hd-in{direction:ltr}
 html[dir=rtl] .hd-in>.nav{direction:rtl}
+
+/* envelope card: refined typography */
+html body .ei-card{padding:28px 24px 22px!important;background:linear-gradient(180deg,#FFFFFF,#FBF8F2)!important;border:1px solid #EFE6D2!important}
+html body .ei-card .ei-eye{font:600 10px/1.4 "Manrope","IBM Plex Sans Arabic",sans-serif!important;letter-spacing:3.2px!important;color:#A8842F!important;margin-bottom:12px!important}
+html body .ei-card h3{font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif!important;font-weight:600!important;font-size:29px!important;line-height:1.12!important;letter-spacing:-.2px!important;color:#46085A!important;margin:0!important}
+html body .ei-card h3 em{font-style:italic!important;color:#A8842F!important}
+html body .ei-card .ei-rule{display:block;width:46px;height:2px;margin:14px auto 14px;background:linear-gradient(90deg,transparent,#C9A24A,transparent)}
+html body .ei-card p{font:400 14px/1.7 "Manrope","IBM Plex Sans Arabic",sans-serif!important;color:#5E5866!important;margin:0 0 20px!important}
+html body .ei-card .ei-btns{display:flex;flex-direction:column;align-items:center;gap:8px}
+html body .ei-card .ei-go{display:inline-flex!important;align-items:center;gap:9px;padding:12px 26px!important;border-radius:999px!important;background:linear-gradient(135deg,#5C1373,#3A0749)!important;color:#fff!important;border:1px solid #C9A24A!important;font:600 14px/1 "Manrope","IBM Plex Sans Arabic",sans-serif!important;letter-spacing:.4px!important;box-shadow:0 8px 20px rgba(70,8,90,.28),inset 0 1px 0 rgba(255,255,255,.18)!important;text-decoration:none!important;transition:transform .2s,box-shadow .2s}
+html body .ei-card .ei-go:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(70,8,90,.35)!important}
+html body .ei-card .ei-go svg{flex-shrink:0}
+html body .ei-card .ei-no{background:none!important;border:0!important;padding:6px 10px!important;color:#8A8392!important;font:500 13px "Manrope","IBM Plex Sans Arabic",sans-serif!important;letter-spacing:.3px!important;text-decoration:underline;text-decoration-color:#D9C79A;text-underline-offset:4px;cursor:pointer}
+html[lang=ar] body .ei-card h3{font-family:"IBM Plex Sans Arabic",sans-serif!important;font-size:22px!important;line-height:1.55!important;letter-spacing:0!important}
+html[lang=ar] body .ei-card h3 em{font-style:normal!important}
+html[lang=ar] body .ei-card .ei-eye{letter-spacing:0!important;font-size:12px!important}
