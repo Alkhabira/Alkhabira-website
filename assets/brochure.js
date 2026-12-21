@@ -5,7 +5,8 @@
       var n=Math.floor(ctx.sampleRate*.5);buf=ctx.createBuffer(1,n,ctx.sampleRate);var d=buf.getChannelData(0),l=0;
       for(var i=0;i<n;i++){var w=Math.random()*2-1;l=l*.86+w*.14;d[i]=(w*.35+l*.9)}}
     if(ctx.state==="suspended")ctx.resume()}catch(e){}}
-  function sound(){try{if(!ctx||ctx.state!=="running"||!buf)return;var t=ctx.currentTime;
+  function sound(){try{if(!ctx||!buf)return;if(ctx.state!=="running"){ctx.resume().then(play).catch(function(){});return}play()}catch(e){}}
+  function play(){try{var t=ctx.currentTime;
     var s=ctx.createBufferSource();s.buffer=buf;s.playbackRate.value=.9+Math.random()*.25;
     var bp=ctx.createBiquadFilter();bp.type="bandpass";bp.Q.value=.7;bp.frequency.setValueAtTime(900,t);bp.frequency.exponentialRampToValueAtTime(3200,t+.18);bp.frequency.exponentialRampToValueAtTime(1500,t+.42);
     var hp=ctx.createBiquadFilter();hp.type="highpass";hp.frequency.value=250;
