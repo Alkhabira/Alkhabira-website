@@ -1606,3 +1606,6 @@ html body .hd .logo-t span.logo-shine,html body .hd .logo-t span{background:line
 .ei-ov.s4 .ei-flap{transform:translateY(60px) rotateX(180deg)}
 .ei-ov.s4 .ei-card{transform:translateY(-75px) scale(1)}
 @media (prefers-reduced-motion:reduce){.ei-ov *{transition:none!important}}
+/* Arabic: keep the logo block on the left as in the other languages; nav, language and menu stay right-to-left inside */
+html[dir=rtl] .hd-in{direction:ltr}
+html[dir=rtl] .hd-in>.nav{direction:rtl}
