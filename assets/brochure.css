@@ -154,3 +154,5 @@ html body .br-book .pp-tight .bp-in p.pp-lead{margin-bottom:6px!important}
 .pp-tight .pp-rows li:before{content:"";position:absolute;inset-inline-start:0;top:10px;width:4px;height:4px;border-radius:50%;background:#C9A24A;opacity:.75}
 .pp-tight .pp-rows b{display:none}
 html[lang=ar] .pp-tight .pp-rows li{font-size:11.6px}
+.pp-long .pp-img{height:160px!important}
+html body .br-book .pp-long .bp-in p.pp-lead{font-size:11.6px!important;line-height:1.58!important}

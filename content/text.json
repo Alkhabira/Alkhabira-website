@@ -2942,5 +2942,49 @@
       "nl": "Advies en controle",
       "sv": "Rådgivning och granskning"
     }
+  },
+  "project_management": {
+    "pm_t": {
+      "en": "Project Management",
+      "ar": "إدارة المشاريع",
+      "fr": "Gestion de projet",
+      "nl": "Projectmanagement",
+      "sv": "Projektledning"
+    },
+    "pm_d": {
+      "en": "We manage your project from planning to delivery, including recruiting the team, assigning and following up on tasks, and setting up a working system and internal controls across all departments. We hand over the project with a team ready to operate, and keep following up after handover to make sure procedures are applied and operations are stable.",
+      "ar": "نتولّى إدارة مشروعك من التخطيط إلى التسليم، بما يشمل توظيف الفريق، وتوزيع المهام ومتابعة تنفيذها، وإرساء نظام عمل ورقابة داخلية في جميع الأقسام. نسلّمك المشروع بفريق جاهز للتشغيل، ونواصل المتابعة بعد التسليم للتأكد من تطبيق الإجراءات واستقرار العمل.",
+      "fr": "Nous gérons votre projet de la planification à la livraison : recrutement de l'équipe, répartition et suivi des tâches, mise en place d'un système de travail et de contrôle interne dans tous les services. Nous vous remettons le projet avec une équipe prête à fonctionner et poursuivons le suivi après la livraison pour veiller à l'application des procédures et à la stabilité de l'activité.",
+      "nl": "We beheren uw project van planning tot oplevering: het werven van het team, het verdelen en opvolgen van taken en het opzetten van een werksysteem en interne controle in alle afdelingen. We dragen het project over met een team dat klaar is om te draaien, en blijven na de oplevering opvolgen zodat procedures worden toegepast en de werking stabiel is.",
+      "sv": "Vi leder ert projekt från planering till leverans, inklusive rekrytering av teamet, fördelning och uppföljning av uppgifter samt införande av arbetssätt och intern kontroll i alla avdelningar. Vi lämnar över projektet med ett team redo att driva verksamheten och fortsätter följa upp efter överlämningen så att rutinerna tillämpas och arbetet är stabilt."
+    },
+    "pm_l1": {
+      "en": "Planning to delivery",
+      "ar": "من التخطيط إلى التسليم",
+      "fr": "De la planification à la livraison",
+      "nl": "Van planning tot oplevering",
+      "sv": "Från planering till leverans"
+    },
+    "pm_l2": {
+      "en": "Team recruitment and task allocation",
+      "ar": "توظيف الفريق وتوزيع المهام",
+      "fr": "Recrutement de l'équipe et répartition des tâches",
+      "nl": "Werving van het team en taakverdeling",
+      "sv": "Rekrytering av team och fördelning av uppgifter"
+    },
+    "pm_l3": {
+      "en": "Working systems and internal controls in every department",
+      "ar": "نظام عمل ورقابة داخلية في جميع الأقسام",
+      "fr": "Système de travail et contrôle interne dans chaque service",
+      "nl": "Werksysteem en interne controle in elke afdeling",
+      "sv": "Arbetssätt och intern kontroll i varje avdelning"
+    },
+    "pm_l4": {
+      "en": "Handover with a ready team and follow-up",
+      "ar": "تسليم بفريق جاهز ومتابعة بعد التسليم",
+      "fr": "Remise avec une équipe prête et suivi",
+      "nl": "Oplevering met een klaar team en opvolging",
+      "sv": "Överlämning med färdigt team och uppföljning"
+    }
   }
 }
