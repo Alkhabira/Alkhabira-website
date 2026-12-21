@@ -1572,3 +1572,7 @@ html body .hd .logo-t span,html body .ft .ft-brand .logo-t span,html body .ft .l
 @keyframes saDropI{0%,12%{opacity:0;transform:translateY(-40%);animation-timing-function:cubic-bezier(.25,.8,.3,1)}26%,100%{opacity:1;transform:none}}
 @keyframes saLine{0%,27%{opacity:0;width:0}27.5%{opacity:1;width:0;animation-timing-function:cubic-bezier(.45,0,.25,1)}44%,72%{opacity:1;width:100%;animation-timing-function:ease-in}84%,100%{opacity:0;width:100%}}
 @media (prefers-reduced-motion:reduce){.logo .mark.sai-anim,.sai-anim img,.sai-anim .sa-gw{animation:none!important;opacity:1!important}.sai-anim .sa-gw{width:100%!important}}
+/* light gold shimmer on BUSINESS GATEWAY, right after the gold line is drawn (same 5s cycle as the logo) */
+html body .hd .logo-t span.logo-shine,html body .hd .logo-t span{background:linear-gradient(105deg,#94701C 0%,#94701C 40%,#F6E3A6 50%,#94701C 60%,#94701C 100%);background-size:300% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#94701C;text-shadow:none!important;animation:saShine 5s infinite}
+@keyframes saShine{0%,46%{background-position:100% 0}64%,100%{background-position:0 0}}
+@media (prefers-reduced-motion:reduce){.hd .logo-t span{animation:none}}
