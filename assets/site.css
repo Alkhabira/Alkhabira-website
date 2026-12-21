@@ -1595,7 +1595,7 @@ html body .hd .logo-t span.logo-shine,html body .hd .logo-t span{background:line
 .ei-card h3{margin:0 0 8px;font:700 19px/1.35 "Manrope","IBM Plex Sans Arabic",sans-serif;color:#22142A}
 .ei-card p{margin:0 0 16px;font:400 14.5px/1.6 "Manrope","IBM Plex Sans Arabic",sans-serif;color:#4A4A4A}
 .ei-card .ei-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.ei-card .ei-go{background:#46085A;color:#fff;border:0;border-radius:999px;padding:10px 20px;font:600 14px "Manrope","IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.ei-card .ei-go{display:inline-block;text-decoration:none;background:#46085A;color:#fff;border:0;border-radius:999px;padding:10px 20px;font:600 14px "Manrope","IBM Plex Sans Arabic",sans-serif;cursor:pointer}
 .ei-card .ei-no{background:none;color:#6B7480;border:1px solid #E2DCE6;border-radius:999px;padding:10px 18px;font:500 14px "Manrope","IBM Plex Sans Arabic",sans-serif;cursor:pointer}
 .ei-x{position:absolute;top:8px;right:10px;background:none;border:0;font-size:20px;line-height:1;color:#9A93A0;cursor:pointer}
 [dir=rtl] .ei-x{right:auto;left:10px}

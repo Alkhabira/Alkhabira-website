@@ -2741,6 +2741,13 @@
       "fr": "Plus tard",
       "nl": "Later",
       "sv": "Senare"
+    },
+    "ei_wa": {
+      "en": "Hello, I would like to book the E-Invoicing Readiness Check for my company.",
+      "ar": "مرحباً، أرغب في حجز فحص الجاهزية للفوترة الإلكترونية لشركتي.",
+      "fr": "Bonjour, je souhaite réserver le diagnostic de préparation à la facturation électronique pour mon entreprise.",
+      "nl": "Hallo, ik wil graag de e-facturatie gereedheidscheck voor mijn bedrijf boeken.",
+      "sv": "Hej, jag vill boka beredskapskontrollen för e-fakturering för mitt företag."
     }
   }
 }
