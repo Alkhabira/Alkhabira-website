@@ -24,12 +24,24 @@
     var n=pf.getPageCount();
     function upd(){if(o.count)o.count.textContent=(pf.getCurrentPageIndex()+1)+" / "+n}
     pf.on("flip",function(){upd()});
-    pf.on("changeState",function(e){if(e.data==="flipping")sound()});
+    var auto=false,last=Date.now();
+    pf.on("changeState",function(e){if(e.data==="flipping"&&!auto)sound()});
+    /* turn the pages by itself every 5 seconds; a visitor's touch pauses it for 10 seconds */
+    function touched(){last=Date.now()}
+    el.addEventListener("pointerdown",touched);el.addEventListener("touchstart",touched,{passive:true});
+    var timer=setInterval(function(){
+      if(!document.body.contains(el)){clearInterval(timer);return}
+      if(document.hidden||Date.now()-last<10000)return;
+      if(pf.getState&&pf.getState()!=="read")return;
+      auto=true;
+      if(pf.getCurrentPageIndex()>=n-1)pf.flip(0);else pf.flipNext();
+      setTimeout(function(){auto=false},1100);
+    },5000);
     function centre(){if(single)return;var i=pf.getCurrentPageIndex();el.style.transform=i===0?"translateX(-25%)":(i>=n-1?"translateX(25%)":"none")}
     pf.on("flip",centre);pf.on("changeState",function(e){if(e.data==="flipping"&&(pf.getCurrentPageIndex()===0||pf.getCurrentPageIndex()>=n-1))el.style.transform="none"});
     upd();centre();
-    if(o.prev)o.prev.onclick=function(){unlock();pf.flipPrev()};
-    if(o.next)o.next.onclick=function(){unlock();pf.flipNext()};
+    if(o.prev)o.prev.onclick=function(){unlock();last=Date.now();pf.flipPrev()};
+    if(o.next)o.next.onclick=function(){unlock();last=Date.now();pf.flipNext()};
     return pf;
   }
   window.SAIBook={init:init,sound:sound,unlock:unlock};
