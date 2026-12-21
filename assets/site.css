@@ -1625,3 +1625,33 @@ html body .ei-card .ei-no{background:none!important;border:0!important;padding:6
 html[lang=ar] body .ei-card h3{font-family:"IBM Plex Sans Arabic",sans-serif!important;font-size:22px!important;line-height:1.55!important;letter-spacing:0!important}
 html[lang=ar] body .ei-card h3 em{font-style:normal!important}
 html[lang=ar] body .ei-card .ei-eye{letter-spacing:0!important;font-size:12px!important}
+
+/* ---------- mobile: smaller text in the Contact section and the footer ---------- */
+@media (max-width:720px){
+  html body #contact .h2{font-size:28px!important;line-height:1.15!important}
+  html body #contact .lead{font-size:14.5px!important;line-height:1.6!important}
+  html body #contact .conf-note{font-size:12.5px!important}
+  html body #contact .path{padding:14px 16px!important;gap:12px!important}
+  html body #contact .path b{font-size:15px!important}
+  html body #contact .path small,html body #contact .path span span,html body #contact .path .d{font-size:12.5px!important;line-height:1.45!important}
+  html body #contact .path .ic svg{width:20px;height:20px}
+  html body #contact .c-card{padding:22px 20px!important}
+  html body #contact .c-card .h3{font-size:18px!important;margin-bottom:10px!important}
+  html body #contact .c-row{padding:12px 0!important;gap:12px!important}
+  html body #contact .c-row .ic{width:38px!important;height:38px!important;min-width:38px!important}
+  html body #contact .c-row small{font-size:11px!important}
+  html body #contact .c-row b{font-size:14.5px!important;line-height:1.4!important}
+  html body .ft{font-size:13.5px!important}
+  html body .ft p,html body .ft li,html body .ft a{font-size:13.5px!important;line-height:1.6!important}
+  html body .ft h4{font-size:11px!important;margin-bottom:8px!important}
+  html body .ft ul li{margin:0 0 4px!important;padding:0!important}html body .ft ul li a{padding:3px 0!important;display:inline-block}
+  html body .ft .ft-grid{gap:26px!important}
+  html body .ft .ft-brand .mark{height:34px!important}
+  html body .ft .ft-brand .logo-t b{font-size:13px!important}
+  html body .ft .ft-brand .logo-t span{font-size:9.5px!important}
+  html body .ft .ft-brand .logo-t i{font-size:10.5px!important}
+  html body .ft .social a{width:38px!important;height:38px!important}
+  html body .ft .ft-disc{font-size:11px!important;line-height:1.6!important}
+  html body .ft .ft-bot,html body .ft .ft-bot a,html body .ft .ft-bot span{font-size:11.5px!important}
+  html body .ft .sig{font-size:22px!important}
+}
