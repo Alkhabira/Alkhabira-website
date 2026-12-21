@@ -2749,5 +2749,49 @@
       "nl": "Hallo, ik wil graag de e-facturatie gereedheidscheck voor mijn bedrijf boeken.",
       "sv": "Hej, jag vill boka beredskapskontrollen för e-fakturering för mitt företag."
     }
+  },
+  "brochure": {
+    "br_eye": {
+      "en": "Services Brochure",
+      "ar": "كتيّب الخدمات",
+      "fr": "Brochure des services",
+      "nl": "Dienstenbrochure",
+      "sv": "Tjänstebroschyr"
+    },
+    "br_hint": {
+      "en": "Swipe or use the arrows to turn the pages",
+      "ar": "اسحب أو استخدم الأسهم لتقليب الصفحات",
+      "fr": "Faites glisser ou utilisez les flèches pour tourner les pages",
+      "nl": "Veeg of gebruik de pijlen om te bladeren",
+      "sv": "Svep eller använd pilarna för att bläddra"
+    },
+    "br_about": {
+      "en": "Business and tax advisory for companies and individuals, in the UAE and abroad.",
+      "ar": "استشارات أعمال وضرائب للشركات والأفراد، داخل الإمارات وخارجها.",
+      "fr": "Conseil aux entreprises et conseil fiscal pour sociétés et particuliers, aux EAU et à l'étranger.",
+      "nl": "Bedrijfs- en belastingadvies voor ondernemingen en particulieren, in de VAE en daarbuiten.",
+      "sv": "Affärs- och skatterådgivning för företag och privatpersoner, i UAE och utomlands."
+    },
+    "br_more": {
+      "en": "Learn more",
+      "ar": "اعرف المزيد",
+      "fr": "En savoir plus",
+      "nl": "Meer weten",
+      "sv": "Läs mer"
+    },
+    "br_talk": {
+      "en": "Let’s talk",
+      "ar": "لنتحدّث",
+      "fr": "Parlons-en",
+      "nl": "Laten we praten",
+      "sv": "Låt oss prata"
+    },
+    "br_btn": {
+      "en": "Browse our services brochure",
+      "ar": "تصفّح كتيّب خدماتنا",
+      "fr": "Feuilletez notre brochure",
+      "nl": "Blader door onze brochure",
+      "sv": "Bläddra i vår broschyr"
+    }
   }
 }
