@@ -403,3 +403,16 @@ document.addEventListener("DOMContentLoaded",init);
 (function(){function op(){var h=location.hash;if(!h||h.indexOf("#svc-")!==0)return;var d=document.getElementById(h.slice(1));if(d&&d.tagName==="DETAILS"){document.querySelectorAll("details.sv[open]").forEach(function(x){if(x!==d)x.open=false});d.open=true;setTimeout(function(){d.scrollIntoView({behavior:"smooth",block:"center"})},60)}}addEventListener("hashchange",op);document.addEventListener("DOMContentLoaded",op);})();
 
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href*="#svc-"]');if(!a)return;var h="#"+a.getAttribute("href").split("#")[1];if(location.pathname.replace(/index\.html$/,"")!==a.pathname.replace(/index\.html$/,""))return;if(location.hash===h){e.preventDefault();location.hash="";location.hash=h}});
+
+/* Keep the hero title "Welcome to SAI Business Gateway" on one line: shrink the font until it fits */
+(function(){
+  function fit(){var h=document.getElementById("heroT");if(!h)return;
+    h.style.removeProperty("font-size");h.style.setProperty("white-space","nowrap","important");
+    var s=parseFloat(getComputedStyle(h).fontSize),n=0;
+    while(h.scrollWidth>h.clientWidth+1&&s>14&&n<60){s-=.5;n++;h.style.setProperty("font-size",s+"px","important")}}
+  var t;function later(){clearTimeout(t);t=setTimeout(fit,60)}
+  document.addEventListener("DOMContentLoaded",function(){fit();var h=document.getElementById("heroT");
+    if(h&&window.MutationObserver)new MutationObserver(later).observe(h,{childList:true,characterData:true,subtree:true});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)});
+  addEventListener("resize",later);addEventListener("load",fit);
+})();
