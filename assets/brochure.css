@@ -114,3 +114,14 @@ html[lang=ar] .pp-list li{font-size:12px}
 .pp .pp-img-tall{height:280px;background:none;box-shadow:none;border-radius:0;display:flex;justify-content:center;overflow:visible}
 .pp .pp-img-tall:after{display:none}
 .pp .pp-img-tall img{width:auto;height:100%;object-fit:contain;border-radius:3px;border:1px solid rgba(201,162,74,.6);box-shadow:0 6px 18px rgba(46,5,64,.15)}
+/* consultation button on every page */
+.pp-cta{align-self:flex-start;margin:auto 0 12px;display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;background:linear-gradient(135deg,#5C1373,#3A0749);border:1px solid #C9A24A;color:#fff;font:600 11px/1 "Manrope","IBM Plex Sans Arabic",sans-serif;letter-spacing:.3px;cursor:pointer;box-shadow:0 4px 12px rgba(70,8,90,.2)}
+.pp-cta+.pp-foot{margin-top:0}
+.pp-cta-gold{align-self:center;margin:22px 0 0;background:linear-gradient(135deg,#C9A24A,#EED692);color:#2E0540;border-color:#F3DC9A;font-size:12px;padding:10px 20px}
+/* home opening: show the brochure like its own page, under the header (the name stays visible) */
+.bo-ov{top:var(--bo-top,0px);background:linear-gradient(180deg,#F7F3EC,#FFFFFF 70%);-webkit-backdrop-filter:none;backdrop-filter:none;justify-content:flex-start;padding-top:18px;overflow:auto}
+.bo-ov .bo-eye{margin-bottom:14px}
+.bo-wrap{filter:drop-shadow(0 18px 30px rgba(46,5,64,.22))}
+.bo-x{top:10px;right:12px;width:38px;height:38px;font-size:22px;border-color:#E2D6B8;background:#fff;color:#46085A;box-shadow:0 4px 12px rgba(70,8,90,.12)}
+.bo-bar .br-count{color:#6B7480}
+.bo-skip{color:#46085A;text-decoration-color:#C9A24A;margin-bottom:24px}

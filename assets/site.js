@@ -451,13 +451,13 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
   function tr(root){try{root.querySelectorAll("[data-i]").forEach(function(el){if(el.dataset.en===undefined)el.dataset.en=el.textContent;el.textContent=T(el.dataset.i,el.dataset.en)})}catch(e){}}
   function go(){
     if(document.body.dataset.page!=="home"&&!/[?&]book=1/.test(location.search))return;
-    Promise.all([load("assets/brochure.css?v=9",true),load("assets/page-flip.browser.js"),load("assets/brochure.js?v=9"),fetch("brochure.html",{cache:"no-cache"}).then(function(r){return r.text()})]).then(function(a){
+    Promise.all([load("assets/brochure.css?v=10",true),load("assets/page-flip.browser.js"),load("assets/brochure.js?v=9"),fetch("brochure.html",{cache:"no-cache"}).then(function(r){return r.text()})]).then(function(a){
       var doc=new DOMParser().parseFromString(a[3],"text/html"),src=doc.getElementById("book");if(!src||!window.SAIBook)return;
       var o=document.createElement("div");o.className="bo-ov";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-label","Services Brochure");
-      o.innerHTML='<button type="button" class="bo-x" aria-label="Close">×</button><div class="bo-wrap"><div class="br-book" id="boBook"></div></div><div class="bo-bar"><button type="button" class="br-btn" id="boPrev" aria-label="Previous page">‹</button><span class="br-count" id="boCount"></span><button type="button" class="br-btn" id="boNext" aria-label="Next page">›</button></div><button type="button" class="bo-skip" data-i="bo_skip">Enter the website</button>';
+      o.innerHTML='<button type="button" class="bo-x" aria-label="Close">×</button><span class="eyebrow bo-eye" data-i="br_eye">Services Brochure</span><div class="bo-wrap"><div class="br-book" id="boBook"></div></div><div class="bo-bar"><button type="button" class="br-btn" id="boPrev" aria-label="Previous page">‹</button><span class="br-count" id="boCount"></span><button type="button" class="br-btn" id="boNext" aria-label="Next page">›</button></div><button type="button" class="bo-skip" data-i="bo_skip">Enter the website</button>';
       var book=o.querySelector("#boBook");book.innerHTML=src.innerHTML;
-      document.body.appendChild(o);tr(o);
-      var pf=SAIBook.init(book,{room:170,count:o.querySelector("#boCount"),prev:o.querySelector("#boPrev"),next:o.querySelector("#boNext")});
+      var hd=document.getElementById("hd")||document.querySelector(".hd");var top=hd?Math.max(0,Math.round(hd.getBoundingClientRect().bottom)):0;o.style.setProperty("--bo-top",top+"px");document.body.appendChild(o);tr(o);
+      var pf=SAIBook.init(book,{room:top+190,count:o.querySelector("#boCount"),prev:o.querySelector("#boPrev"),next:o.querySelector("#boNext")});
       requestAnimationFrame(function(){o.classList.add("on")});
       setTimeout(function(){o.classList.add("wiggle")},1000);
       setTimeout(function(){if(pf&&pf.getCurrentPageIndex()===0)pf.flipNext()},1800);
