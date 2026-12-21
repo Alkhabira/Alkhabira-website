@@ -24,7 +24,9 @@
     function upd(){if(o.count)o.count.textContent=(pf.getCurrentPageIndex()+1)+" / "+n}
     pf.on("flip",function(){upd()});
     pf.on("changeState",function(e){if(e.data==="flipping")sound()});
-    upd();
+    function centre(){if(single)return;var i=pf.getCurrentPageIndex();el.style.transform=i===0?"translateX(-25%)":(i>=n-1?"translateX(25%)":"none")}
+    pf.on("flip",centre);pf.on("changeState",function(e){if(e.data==="flipping"&&(pf.getCurrentPageIndex()===0||pf.getCurrentPageIndex()>=n-1))el.style.transform="none"});
+    upd();centre();
     if(o.prev)o.prev.onclick=function(){unlock();pf.flipPrev()};
     if(o.next)o.next.onclick=function(){unlock();pf.flipNext()};
     return pf;

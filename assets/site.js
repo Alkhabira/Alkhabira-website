@@ -418,6 +418,32 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
 })();
 
 
+/* E-invoicing pop-up: a small envelope opens in the middle of the screen, on the Tax Services page (every load) */
+(function(){
+  if(!document.body||document.body.dataset.page!=="tax")return;
+  function tx(k,en){try{return T(k,en)}catch(e){return en}}
+  function show(){
+    
+    var o=document.createElement("div");o.className="ei-ov";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-labelledby","eiT");
+    o.innerHTML='<div class="ei-stage"><div class="ei-env"><div class="ei-back"></div>'+
+      '<div class="ei-card"><button type="button" class="ei-x" aria-label="Close">×</button>'+
+      '<span class="ei-eye" data-i="ei_eye">'+tx("ei_eye","E-Invoicing · UAE")+'</span>'+
+      '<h3 id="eiT">'+(function(){var t=tx("ei_t","E-invoicing becomes mandatory in July 2027"),m=t.match(/^(.*?)((?:July|juli|juillet|juli|يوليو)\s*2027)(.*)$/i);return m?m[1]+'<em>'+m[2]+'</em>'+m[3]:t})()+'</h3><span class="ei-rule"></span>'+
+      '<p data-i="ei_s">'+tx("ei_s","Is your business ready? Book your readiness check before the deadline.")+'</p>'+
+      '<div class="ei-btns"><a class="ei-go" target="_blank" rel="noopener" href="https://wa.me/'+(function(){try{return CONFIG.whatsapp||"971547065800"}catch(e){return "971547065800"}})()+'?text='+encodeURIComponent(tx("ei_wa","Hello, I would like to book the E-Invoicing Readiness Check for my company."))+'" ><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.6.6-.9 1.3-.9 2.1 0 .9.4 1.8 1 2.6 1.1 1.5 2.4 2.7 4 3.4.6.3 1.1.4 1.7.5.6.1 1.3 0 1.9-.3.4-.3.8-.6 1-1.1.1-.3.1-.7.1-1-.1-.1-.3-.2-.5-.3z"/></svg><span data-i="ei_b">'+tx("ei_b","Book the check")+'</span></a><button type="button" class="ei-no" data-i="ei_l">'+tx("ei_l","Later")+'</button></div></div>'+
+      '<div class="ei-front"></div><div class="ei-flap"><span class="ei-seal"><img src="img/logo-sai-mark.png" alt=""></span></div></div></div>';
+    document.body.appendChild(o);
+    var steps=[["on",30],["s2",800],["s3",1400],["s4",2200]];
+    if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)steps=[["on",0],["s2",0],["s3",0],["s4",0]];
+    steps.forEach(function(s){setTimeout(function(){o.classList.add(s[0])},s[1])});
+    function close(){o.classList.add("bye");document.removeEventListener("keydown",esc);setTimeout(function(){o.remove()},500)}
+    function esc(e){if(e.key==="Escape")close()}
+    document.addEventListener("keydown",esc);
+    o.addEventListener("click",function(e){if(e.target===o||e.target.closest(".ei-x,.ei-no,.ei-go"))setTimeout(close,e.target.closest(".ei-go")?50:0)});
+  }
+  addEventListener("load",function(){setTimeout(show,2000)});
+})();
+
 /* Home page: the services brochure comes in, opens in front of the visitor, and can be leafed through (every page load) */
 (function(){
   if(document.body&&document.body.dataset.page!=="home"&&!/[?&]book=1/.test(location.search))return;
@@ -425,7 +451,7 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
   function tr(root){try{root.querySelectorAll("[data-i]").forEach(function(el){if(el.dataset.en===undefined)el.dataset.en=el.textContent;el.textContent=T(el.dataset.i,el.dataset.en)})}catch(e){}}
   function go(){
     if(document.body.dataset.page!=="home"&&!/[?&]book=1/.test(location.search))return;
-    Promise.all([load("assets/brochure.css?v=5",true),load("assets/page-flip.browser.js"),load("assets/brochure.js?v=5"),fetch("brochure.html",{cache:"no-cache"}).then(function(r){return r.text()})]).then(function(a){
+    Promise.all([load("assets/brochure.css?v=6",true),load("assets/page-flip.browser.js"),load("assets/brochure.js?v=6"),fetch("brochure.html",{cache:"no-cache"}).then(function(r){return r.text()})]).then(function(a){
       var doc=new DOMParser().parseFromString(a[3],"text/html"),src=doc.getElementById("book");if(!src||!window.SAIBook)return;
       var o=document.createElement("div");o.className="bo-ov";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-label","Services Brochure");
       o.innerHTML='<button type="button" class="bo-x" aria-label="Close">×</button><div class="bo-wrap"><div class="br-book" id="boBook"></div></div><div class="bo-bar"><button type="button" class="br-btn" id="boPrev" aria-label="Previous page">‹</button><span class="br-count" id="boCount"></span><button type="button" class="br-btn" id="boNext" aria-label="Next page">›</button></div><button type="button" class="bo-skip" data-i="bo_skip">Enter the website</button>';

@@ -1,79 +1,121 @@
-/* Services brochure (flipbook) */
+/* ==========================================================
+   SAI services brochure (flipbook) — magazine-style pages
+   purple #46085A · gold #C9A24A · ivory #FBF8F2
+   ========================================================== */
 .br-main{padding:120px 0 60px;background:linear-gradient(180deg,#F7F3EC,#FFFFFF 60%)}
 .br-head{text-align:center;margin-bottom:18px}
 .br-stage{display:flex;justify-content:center}
-.br-book{margin:0 auto}
-.br-book .bp{background:#fff;overflow:hidden}
-.bp-in{position:relative;height:100%;box-sizing:border-box;padding:26px 26px 30px;display:flex;flex-direction:column;font-family:"Manrope","IBM Plex Sans Arabic",sans-serif;color:#2A2230;background:linear-gradient(90deg,rgba(0,0,0,.035),transparent 6%,transparent 94%,rgba(0,0,0,.035))}
-.bp-cover .bp-in,.bp-back .bp-in{align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle at 50% 30%,#6A1A84,#46085A 55%,#2E0540);color:#fff;border:1px solid #C9A24A}
-.bp-cover .bp-in:before,.bp-back .bp-in:before{content:"";position:absolute;inset:12px;border:1px solid rgba(201,162,74,.6);border-radius:4px;pointer-events:none}
-.bp-logo{width:62%;max-width:230px;height:auto;padding:14px 18px;background:#fff;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.bp-brand{direction:ltr;margin-top:16px;line-height:1.5}
-.bp-brand b{display:block;font-weight:600;font-size:14px;letter-spacing:4px}
-.bp-brand span{display:block;font-weight:700;font-size:11px;letter-spacing:3.4px;color:#E2C277}
-.bp-brand i{display:block;font-style:normal;font-size:10.5px;letter-spacing:2.4px;opacity:.8}
-.bp-rule{display:block;width:54px;height:2px;margin:18px auto;background:linear-gradient(90deg,transparent,#C9A24A,transparent)}
-.bp-ct{font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif;font-weight:600;font-size:38px;line-height:1.1;margin:0;color:#fff}
-.bp-cs{margin:10px 0 0;font-size:13px;opacity:.85}
-.bp-hint{position:absolute;bottom:30px;left:0;right:0;font-size:11px;letter-spacing:1px;color:#E2C277;opacity:.9}
-.bp-por{width:100%;height:44%;border-radius:12px;overflow:hidden;margin-bottom:18px}
-.bp-por img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
-.bp-eye{font-size:10.5px;font-weight:700;letter-spacing:2.6px;text-transform:uppercase;color:#A8842F}
-.bp-quote{font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif;font-size:25px;line-height:1.25;font-weight:600;color:#46085A;margin:10px 0 0}
-.bp-about .bp-rule{margin:16px 0}
-.bp-small{font-size:13.5px;line-height:1.7;color:#5E5866;margin:0}
-.bp-ph{position:relative;height:30%;min-height:110px;border-radius:12px;overflow:hidden;margin-bottom:14px;flex-shrink:0}
-.bp-ph img{width:100%;height:100%;object-fit:cover;display:block}
-.bp-num{position:absolute;left:12px;top:12px;width:38px;height:38px;border-radius:50%;background:rgba(70,8,90,.9);color:#F3DC9A;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;border:1px solid #C9A24A}
-[dir=rtl] .bp-num{left:auto;right:12px}
-.bp-t{font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif;font-weight:600;font-size:26px;line-height:1.15;color:#46085A;margin:0 0 8px}
-.bp-d{font-size:12.8px;line-height:1.6;color:#5E5866;margin:0 0 10px}
-.bp-l{list-style:none;margin:0;padding:0;display:grid;gap:5px}
-.bp-l li{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;line-height:1.45;color:#2A2230}
-.bp-l svg{color:#A8842F;margin-top:3px;flex-shrink:0}
-.bp-cta{margin-top:auto;align-self:flex-start;font-size:12.5px;font-weight:700;color:#46085A;text-decoration:none;border-bottom:1px solid #C9A24A;padding-bottom:2px}
-.bp-pn{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-size:10px;letter-spacing:2px;color:#B7AFBD}
-.bp-back .bp-ct{margin-top:18px}
-.bp-wa,.bp-mail,.bp-web{display:block;color:#fff;text-decoration:none;font-size:14px;margin:6px 0;direction:ltr}
-.bp-wa{display:inline-block;background:linear-gradient(135deg,#C9A24A,#E8CD82);color:#2E0540;font-weight:700;padding:11px 20px;border-radius:999px;margin-bottom:14px}
+.br-book{margin:0 auto;transition:transform .7s cubic-bezier(.4,0,.2,1)}
+.br-book .bp{background:#FBF8F2;overflow:hidden}
+
+.bp-in{position:relative;height:100%;box-sizing:border-box;display:flex;flex-direction:column;font-family:"Manrope","IBM Plex Sans Arabic",sans-serif;color:#2A2230;background:#FBF8F2}
+/* soft spine shading so the open book reads as paper */
+.bp-in:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(46,5,64,.06),transparent 7%,transparent 93%,rgba(46,5,64,.06))}
+
+/* ---------- picture band ---------- */
+.bp-hero{position:relative;height:40%;flex-shrink:0;overflow:hidden;background:#2E0540}
+.bp-hero-tall{height:52%}
+.bp-hero-short{height:30%}
+.bp-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.bp-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,5,64,.35) 0%,rgba(46,5,64,0) 30%,rgba(46,5,64,0) 55%,rgba(46,5,64,.78) 100%)}
+.bp-hero:before{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;z-index:2;background:linear-gradient(90deg,#B8913A,#F3DC9A,#B8913A)}
+.bp-cat{position:absolute;z-index:2;top:14px;left:18px;right:18px;font-size:9.5px;font-weight:700;letter-spacing:2.6px;text-transform:uppercase;color:#fff;opacity:.92}
+[dir=rtl] .bp-cat{letter-spacing:0;font-size:11px}
+.bp-big{position:absolute;z-index:2;left:18px;bottom:8px;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:54px;line-height:1;color:#F3DC9A;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+[dir=rtl] .bp-big{left:auto;right:18px}
+
+/* ---------- text area ---------- */
+.bp-body{flex:1;min-height:0;padding:16px 22px 0;display:flex;flex-direction:column}
+.bp-body-top{padding-top:30px}
+.bp-kick{font-size:10px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:#A8842F;margin-bottom:6px}
+[dir=rtl] .bp-kick{letter-spacing:0;font-size:11.5px}
+.bp-rule{display:block;width:44px;height:2px;margin:10px 0 10px;background:linear-gradient(90deg,#C9A24A,rgba(201,162,74,.15))}
+[dir=rtl] .bp-rule{background:linear-gradient(270deg,#C9A24A,rgba(201,162,74,.15))}
+.bp-d{font-size:12.6px;line-height:1.6;color:#5E5866;margin:0 0 10px}
+.bp-l{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.bp-l li{display:flex;gap:9px;align-items:flex-start;font-size:12.2px;line-height:1.42;color:#2A2230}
+.bp-l svg{flex-shrink:0;margin-top:2px;width:16px;height:16px;padding:2px;box-sizing:border-box;border-radius:50%;background:#F3E7C7;color:#7A5A12}
+
+/* ---------- footer: learn more + page number ---------- */
+.bp-foot{flex-shrink:0;display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 22px 0;padding:10px 0 14px;border-top:1px solid #E9DFC9}
+.bp-more{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;border:1px solid #C9A24A;color:#46085A;background:#fff;text-decoration:none;font-size:11.5px;font-weight:700;letter-spacing:.3px;transition:background .2s,color .2s}
+.bp-more:hover{background:#46085A;color:#fff}
+.bp-arr{display:inline-block}
+[dir=rtl] .bp-arr{transform:scaleX(-1)}
+.bp-pn{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:15px;color:#B39A5E}
+
+/* ---------- covers ---------- */
+.bp-cover .bp-in,.bp-back .bp-in{align-items:center;justify-content:center;text-align:center;padding:30px;background:radial-gradient(120% 80% at 50% 25%,#6A1A84 0%,#46085A 50%,#2A0439 100%);color:#fff}
+.bp-cover .bp-in:after,.bp-back .bp-in:after{display:none}
+.bp-frame{position:absolute;inset:12px;border:1px solid rgba(201,162,74,.75);pointer-events:none}
+.bp-frame:before{content:"";position:absolute;inset:5px;border:1px solid rgba(201,162,74,.3)}
+.bp-ckick{position:absolute;top:30px;left:0;right:0;font-size:9.5px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E2C277}
+.bp-logo{width:60%;max-width:220px;height:auto;padding:14px 18px;background:#fff;border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.3)}
+.bp-brand{direction:ltr;margin-top:16px;line-height:1.55}
+.bp-brand b{display:block;font-weight:600;font-size:13.5px;letter-spacing:4px}
+.bp-brand span{display:block;font-weight:700;font-size:10.5px;letter-spacing:3.4px;color:#E2C277}
+.bp-brand i{display:block;font-style:normal;font-size:10px;letter-spacing:2.4px;opacity:.8}
+.bp-cover .bp-rule,.bp-back .bp-rule{margin:16px auto;width:54px;background:linear-gradient(90deg,transparent,#C9A24A,transparent)}
+.bp-hint{position:absolute;bottom:32px;left:24px;right:24px;font-size:10.5px;letter-spacing:.8px;color:#E2C277;opacity:.9}
+.bp-wa,.bp-mail,.bp-web{display:block;color:#fff;text-decoration:none;font-size:13.5px;margin:6px 0;direction:ltr}
+.bp-wa{display:inline-block;background:linear-gradient(135deg,#C9A24A,#EED692);color:#2E0540;font-weight:700;padding:11px 20px;border-radius:999px;margin-bottom:14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+
+/* ---------- about page ---------- */
+html body .br-book .bp-quote{font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif!important;font-size:23px!important;line-height:1.25!important;font-weight:600!important;color:#46085A!important;margin:2px 0 0!important}
+
+/* ---------- e-invoicing (part of Tax Services) ---------- */
+.bp-einv .bp-in{background:linear-gradient(180deg,#FBF8F2,#F6EEDC)}
+.bp-badge{display:inline-block;align-self:flex-start;margin:2px 0 12px;padding:6px 11px;border-radius:10px;background:#46085A;color:#F3DC9A;font-size:11px;font-weight:600;line-height:1.45}
+.bp-wa2{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;background:linear-gradient(135deg,#5C1373,#3A0749);border:1px solid #C9A24A;color:#fff;text-decoration:none;font-weight:600;font-size:12.5px;box-shadow:0 6px 16px rgba(70,8,90,.25)}
+
+/* ---------- how we work ---------- */
+.bp-steps{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:18px;position:relative}
+.bp-steps:before{content:"";position:absolute;left:15px;top:8px;bottom:8px;width:1px;background:linear-gradient(180deg,#C9A24A,rgba(201,162,74,.1))}
+[dir=rtl] .bp-steps:before{left:auto;right:15px}
+.bp-steps li{display:flex;gap:14px;align-items:flex-start;position:relative}
+.bp-steps b{flex-shrink:0;width:31px;height:31px;border-radius:50%;background:#46085A;color:#F3DC9A;border:1px solid #C9A24A;display:flex;align-items:center;justify-content:center;font-family:"Cormorant Garamond",Georgia,serif;font-size:16px;font-style:italic}
+.bp-steps .bp-d{margin:0}
+
+/* ---------- typography (beats the site's global heading rules) ---------- */
+html body .br-book .bp-t{font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif!important;font-weight:600!important;font-size:27px!important;line-height:1.12!important;color:#46085A!important;margin:0!important;text-shadow:none!important;letter-spacing:-.2px!important}
+html body .br-book .bp-st{font:700 13.5px/1.4 "Manrope","IBM Plex Sans Arabic",sans-serif!important;color:#46085A!important;margin:4px 0 3px!important}
+html body .br-book .bp-ct{font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif!important;font-weight:600!important;font-size:40px!important;line-height:1.05!important;color:#fff!important;margin:0!important;text-shadow:none!important}
+html body .br-book .bp-cs{color:rgba(255,255,255,.85)!important;font-size:12.5px!important;margin:10px 0 0!important}
+html[lang=ar] body .br-book .bp-t,html[lang=ar] body .br-book .bp-ct,html[lang=ar] body .br-book .bp-quote{font-family:"IBM Plex Sans Arabic",sans-serif!important;letter-spacing:0!important}
+html[lang=ar] body .br-book .bp-t{font-size:21px!important;line-height:1.45!important}
+html[lang=ar] body .br-book .bp-quote{font-size:18px!important;line-height:1.6!important}
+html[lang=ar] body .br-book .bp-ct{font-size:30px!important;line-height:1.4!important}
+
+/* ---------- controls under the book ---------- */
 .br-nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:20px;direction:ltr}
 .br-btn{width:46px;height:46px;border-radius:50%;border:1px solid #E2D6B8;background:#fff;color:#46085A;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(70,8,90,.12)}
-.br-count{font-size:13px;letter-spacing:1.5px;color:#6B7480;min-width:60px;text-align:center}
+.br-count{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:17px;color:#6B7480;min-width:64px;text-align:center}
 .br-home{text-align:center;margin-top:36px}
 .br-open{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border-radius:999px;background:linear-gradient(135deg,#5C1373,#3A0749);color:#fff;border:1px solid #C9A24A;text-decoration:none;font-weight:600;font-size:15px;box-shadow:0 8px 20px rgba(70,8,90,.25)}
 .br-open svg{color:#F3DC9A}
-@media (max-width:600px){.br-main{padding-top:96px}.bp-in{padding:20px 20px 34px}.bp-t{font-size:23px}.bp-ct{font-size:32px}}
-/* make sure the site's global heading styles don't override the brochure */
-html body .br-book .bp-ct{font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif!important;font-weight:600!important;font-size:38px!important;line-height:1.1!important;color:#fff!important;margin:0!important;text-shadow:none!important}
-html body .br-book .bp-cs{color:rgba(255,255,255,.85)!important;font-size:13px!important}
-html body .br-book .bp-t{font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif!important;font-weight:600!important;font-size:27px!important;line-height:1.15!important;color:#46085A!important;margin:0 0 8px!important;text-shadow:none!important}
-html body .br-book .bp-quote{font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif!important;color:#46085A!important}
-html[lang=ar] body .br-book .bp-t,html[lang=ar] body .br-book .bp-ct,html[lang=ar] body .br-book .bp-quote{font-family:"IBM Plex Sans Arabic",sans-serif!important}
-html[lang=ar] body .br-book .bp-t{font-size:21px!important;line-height:1.5!important}
-html[lang=ar] body .br-book .bp-quote{font-size:19px!important;line-height:1.6!important}
-html[lang=ar] body .br-book .bp-ct{font-size:30px!important;line-height:1.4!important}
-html[lang=ar] .bp-arr{display:inline-block;transform:scaleX(-1)}
-@media (max-width:600px){html body .br-book .bp-t{font-size:23px!important}html body .br-book .bp-ct{font-size:32px!important}}
-@media (max-width:400px){.bp-ph{height:24%;min-height:90px;margin-bottom:10px}html body .br-book .bp-t{font-size:21px!important}.bp-d{font-size:12.3px;line-height:1.55}.bp-l li{font-size:12px}.bp-l{gap:3px}}
-@media (max-width:400px){.bp-dense .bp-ph{height:19%;min-height:76px}.bp-dense .bp-d{font-size:11.8px;margin-bottom:6px}.bp-dense .bp-l li{font-size:11.5px;line-height:1.35}}
-.bp-et{margin-top:10px!important}
-.bp-rl{margin:14px 0!important}
-html body .br-book .bp-st{font:700 14px/1.4 "Manrope","IBM Plex Sans Arabic",sans-serif!important;color:#46085A!important;margin:6px 0 4px!important}
-.bp-badge{display:inline-block;align-self:flex-start;margin:4px 0 14px;padding:5px 11px;border-radius:10px;background:#FBF3DF;border:1px solid #E8D29A;color:#7A5A12;font-size:11.5px;font-weight:600;line-height:1.45}
-.bp-wa2{align-self:flex-start;margin-top:auto;display:inline-block;padding:11px 22px;border-radius:999px;background:linear-gradient(135deg,#5C1373,#3A0749);border:1px solid #C9A24A;color:#fff;text-decoration:none;font-weight:600;font-size:13.5px}
-.bp-steps{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:16px}
-.bp-steps li{display:flex;gap:12px;align-items:flex-start}
-.bp-steps b{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:#46085A;color:#F3DC9A;border:1px solid #C9A24A;display:flex;align-items:center;justify-content:center;font-size:13px}
-.bp-steps .bp-d{margin:0}
-/* opening overlay on the home page */
-.bo-ov{position:fixed;inset:0;z-index:9000;background:rgba(24,10,32,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transition:opacity .5s ease}
+
+/* ---------- small phones ---------- */
+@media (max-width:600px){.br-main{padding-top:96px}}
+@media (max-width:400px){
+  .bp-hero{height:34%}.bp-hero-tall{height:46%}.bp-hero-short{height:26%}
+  .bp-big{font-size:44px}
+  .bp-body{padding:12px 18px 0}
+  .bp-foot{margin:8px 18px 0;padding:8px 0 12px}
+  html body .br-book .bp-t{font-size:23px!important}
+  html body .br-book .bp-ct{font-size:34px!important}
+  .bp-d{font-size:12px;line-height:1.55;margin-bottom:8px}
+  .bp-l{gap:4px}.bp-l li{font-size:11.6px;line-height:1.38}
+}
+
+/* ---------- opening overlay on the home page ---------- */
+.bo-ov{position:fixed;inset:0;z-index:9000;background:radial-gradient(circle at 50% 40%,rgba(70,8,90,.55),rgba(20,8,28,.78));-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transition:opacity .5s ease}
 .bo-ov.on{opacity:1}.bo-ov.bye{opacity:0}
-.bo-wrap{transform:translateY(40px) scale(.7) rotate(-4deg);opacity:0;transition:transform .9s cubic-bezier(.2,1.1,.3,1),opacity .6s ease}
+.bo-wrap{transform:translateY(40px) scale(.7) rotate(-4deg);opacity:0;transition:transform .9s cubic-bezier(.2,1.1,.3,1),opacity .6s ease;filter:drop-shadow(0 24px 40px rgba(0,0,0,.45))}
 .bo-ov.on .bo-wrap{transform:none;opacity:1}
 .bo-ov.wiggle .bo-wrap{animation:boWig .7s ease}
 @keyframes boWig{0%,100%{transform:none}25%{transform:rotate(-2deg) translateY(-6px)}55%{transform:rotate(1.5deg)}80%{transform:rotate(-.6deg)}}
 .bo-x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);color:#fff;font-size:24px;line-height:1;cursor:pointer;z-index:2}
 .bo-bar{display:flex;align-items:center;gap:14px;margin-top:16px;direction:ltr}
 .bo-bar .br-btn{width:42px;height:42px;font-size:24px}
-.bo-bar .br-count{color:#fff}
+.bo-bar .br-count{color:#F3DC9A}
 .bo-skip{color:#F3DC9A;background:none;border:0;font:600 13px "Manrope","IBM Plex Sans Arabic",sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;margin-top:10px}
