@@ -56,3 +56,24 @@ html[lang=ar] .bp-arr{display:inline-block;transform:scaleX(-1)}
 @media (max-width:600px){html body .br-book .bp-t{font-size:23px!important}html body .br-book .bp-ct{font-size:32px!important}}
 @media (max-width:400px){.bp-ph{height:24%;min-height:90px;margin-bottom:10px}html body .br-book .bp-t{font-size:21px!important}.bp-d{font-size:12.3px;line-height:1.55}.bp-l li{font-size:12px}.bp-l{gap:3px}}
 @media (max-width:400px){.bp-dense .bp-ph{height:19%;min-height:76px}.bp-dense .bp-d{font-size:11.8px;margin-bottom:6px}.bp-dense .bp-l li{font-size:11.5px;line-height:1.35}}
+.bp-et{margin-top:10px!important}
+.bp-rl{margin:14px 0!important}
+html body .br-book .bp-st{font:700 14px/1.4 "Manrope","IBM Plex Sans Arabic",sans-serif!important;color:#46085A!important;margin:6px 0 4px!important}
+.bp-badge{display:inline-block;align-self:flex-start;margin:4px 0 14px;padding:5px 11px;border-radius:10px;background:#FBF3DF;border:1px solid #E8D29A;color:#7A5A12;font-size:11.5px;font-weight:600;line-height:1.45}
+.bp-wa2{align-self:flex-start;margin-top:auto;display:inline-block;padding:11px 22px;border-radius:999px;background:linear-gradient(135deg,#5C1373,#3A0749);border:1px solid #C9A24A;color:#fff;text-decoration:none;font-weight:600;font-size:13.5px}
+.bp-steps{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:16px}
+.bp-steps li{display:flex;gap:12px;align-items:flex-start}
+.bp-steps b{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:#46085A;color:#F3DC9A;border:1px solid #C9A24A;display:flex;align-items:center;justify-content:center;font-size:13px}
+.bp-steps .bp-d{margin:0}
+/* opening overlay on the home page */
+.bo-ov{position:fixed;inset:0;z-index:9000;background:rgba(24,10,32,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transition:opacity .5s ease}
+.bo-ov.on{opacity:1}.bo-ov.bye{opacity:0}
+.bo-wrap{transform:translateY(40px) scale(.7) rotate(-4deg);opacity:0;transition:transform .9s cubic-bezier(.2,1.1,.3,1),opacity .6s ease}
+.bo-ov.on .bo-wrap{transform:none;opacity:1}
+.bo-ov.wiggle .bo-wrap{animation:boWig .7s ease}
+@keyframes boWig{0%,100%{transform:none}25%{transform:rotate(-2deg) translateY(-6px)}55%{transform:rotate(1.5deg)}80%{transform:rotate(-.6deg)}}
+.bo-x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);color:#fff;font-size:24px;line-height:1;cursor:pointer;z-index:2}
+.bo-bar{display:flex;align-items:center;gap:14px;margin-top:16px;direction:ltr}
+.bo-bar .br-btn{width:42px;height:42px;font-size:24px}
+.bo-bar .br-count{color:#fff}
+.bo-skip{color:#F3DC9A;background:none;border:0;font:600 13px "Manrope","IBM Plex Sans Arabic",sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;margin-top:10px}

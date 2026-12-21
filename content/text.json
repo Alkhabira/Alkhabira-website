@@ -2792,6 +2792,13 @@
       "fr": "Feuilletez notre brochure",
       "nl": "Blader door onze brochure",
       "sv": "Bläddra i vår broschyr"
+    },
+    "bo_skip": {
+      "en": "Enter the website",
+      "ar": "الدخول إلى الموقع",
+      "fr": "Entrer sur le site",
+      "nl": "Naar de website",
+      "sv": "Gå till webbplatsen"
     }
   }
 }
