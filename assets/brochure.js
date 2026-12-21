@@ -24,7 +24,7 @@
     var n=pf.getPageCount();
     function upd(){if(o.count)o.count.textContent=(pf.getCurrentPageIndex()+1)+" / "+n}
     pf.on("flip",function(){upd()});
-    var auto=false,last=Date.now();
+    var auto=false,last=0;
     pf.on("changeState",function(e){if(e.data==="flipping"&&!auto)sound()});
     /* turn the pages by itself every 5 seconds; a visitor's touch pauses it for 10 seconds */
     function touched(){last=Date.now()}
