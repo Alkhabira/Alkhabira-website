@@ -1559,13 +1559,13 @@ html body .hd .logo-t span,html body .ft .ft-brand .logo-t span,html body .ft .l
 
 /* ---------- header logo: S, A, I drop in one by one, then the gold line; repeats ---------- */
 .logo .mark.sai-anim{position:relative;display:block;width:auto!important;aspect-ratio:480/248}
-.sai-anim img{position:absolute;inset:0;width:100%;height:100%;display:block}
-.sai-anim .sa-s,.sai-anim .sa-a,.sai-anim .sa-i{animation:saDropS 4.2s infinite}
+.sai-anim img{position:absolute;inset:0;width:100%;height:100%;display:block;will-change:transform,opacity}
+.sai-anim .sa-s,.sai-anim .sa-a,.sai-anim .sa-i{opacity:0;animation:saDropS 5s infinite}
 .sai-anim .sa-a{animation-name:saDropA}
 .sai-anim .sa-i{animation-name:saDropI}
-.sai-anim .sa-g{animation:saLine 4.2s infinite}
-@keyframes saDropS{0%{opacity:0;transform:translateY(-45%);animation-timing-function:cubic-bezier(.22,1,.36,1)}14%{opacity:1;transform:none}88%{opacity:1}97%,100%{opacity:0}}
-@keyframes saDropA{0%,6%{opacity:0;transform:translateY(-45%);animation-timing-function:cubic-bezier(.22,1,.36,1)}20%{opacity:1;transform:none}88%{opacity:1}97%,100%{opacity:0}}
-@keyframes saDropI{0%,12%{opacity:0;transform:translateY(-45%);animation-timing-function:cubic-bezier(.22,1,.36,1)}26%{opacity:1;transform:none}88%{opacity:1}97%,100%{opacity:0}}
-@keyframes saLine{0%,27%{opacity:1;clip-path:inset(0 100% 0 0);-webkit-clip-path:inset(0 100% 0 0);animation-timing-function:cubic-bezier(.65,0,.35,1)}44%{clip-path:inset(0 0 0 0);-webkit-clip-path:inset(0 0 0 0)}88%{opacity:1;clip-path:inset(0 0 0 0);-webkit-clip-path:inset(0 0 0 0)}97%,100%{opacity:0;clip-path:inset(0 0 0 0);-webkit-clip-path:inset(0 0 0 0)}}
-@media (prefers-reduced-motion:reduce){.sai-anim img{animation:none!important}}
+.sai-anim .sa-g{opacity:0;animation:saLine 5s infinite}
+@keyframes saDropS{0%{opacity:0;transform:translateY(-40%);animation-timing-function:cubic-bezier(.25,.8,.3,1)}14%{opacity:1;transform:none}80%{opacity:1;animation-timing-function:ease-in-out}96%,100%{opacity:0;transform:none}}
+@keyframes saDropA{0%,6%{opacity:0;transform:translateY(-40%);animation-timing-function:cubic-bezier(.25,.8,.3,1)}20%{opacity:1;transform:none}80%{opacity:1;animation-timing-function:ease-in-out}96%,100%{opacity:0;transform:none}}
+@keyframes saDropI{0%,12%{opacity:0;transform:translateY(-40%);animation-timing-function:cubic-bezier(.25,.8,.3,1)}26%{opacity:1;transform:none}80%{opacity:1;animation-timing-function:ease-in-out}96%,100%{opacity:0;transform:none}}
+@keyframes saLine{0%,27%{opacity:0;clip-path:inset(0 100% 0 0);-webkit-clip-path:inset(0 100% 0 0)}27.5%{opacity:1;clip-path:inset(0 100% 0 0);-webkit-clip-path:inset(0 100% 0 0);animation-timing-function:cubic-bezier(.45,0,.25,1)}44%{opacity:1;clip-path:inset(0 0 0 0);-webkit-clip-path:inset(0 0 0 0)}76%{opacity:1;clip-path:inset(0 0 0 0);-webkit-clip-path:inset(0 0 0 0);animation-timing-function:ease-in-out}90%,100%{opacity:0;clip-path:inset(0 0 0 0);-webkit-clip-path:inset(0 0 0 0)}}
+@media (prefers-reduced-motion:reduce){.sai-anim img{animation:none!important;opacity:1!important}}
