@@ -1682,3 +1682,6 @@ html body .ei-slot .ei-card{position:absolute;left:14px;right:14px;top:474px;bot
 /* keep the header, language menu and mobile menu above the brochure / envelope overlays */
 html body #hd,html body .hd{z-index:9600!important}
 html body #mnav{z-index:9590!important}
+/* justified service paragraphs */
+html body .sb-d{text-align:justify!important;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+html[lang=ar] body .sb-d{text-justify:inter-word;hyphens:none}
