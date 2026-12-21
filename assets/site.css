@@ -1666,3 +1666,9 @@ html body .br-open svg{color:#46085A!important;width:22px;height:22px;stroke-wid
 html body .br-open:after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-18deg);animation:brShine 3.6s ease-in-out infinite}
 @keyframes brShine{0%,55%{left:-60%}85%,100%{left:130%}}
 @media (prefers-reduced-motion:reduce){html body .br-open:after{animation:none;display:none}}
+/* envelope: card stays hidden inside until the flap is open, then slides out cleanly; header stays visible */
+.ei-ov{top:var(--ei-top,0px)}
+html body .ei-card{opacity:0;transform:translateY(40px) scale(.55)!important;transition:transform .9s cubic-bezier(.2,.9,.25,1),opacity .3s ease .25s!important}
+.ei-ov.s3 .ei-card{opacity:1;transform:translateY(-150px) scale(.9)!important}
+.ei-ov.s4 .ei-card{opacity:1;transform:translateY(-70px) scale(1)!important}
+.ei-ov.bye .ei-card{opacity:0}
