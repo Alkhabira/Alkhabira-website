@@ -194,7 +194,7 @@ function shell(){if(!document.getElementById("ftBrandCss")){const st=document.cr
   const home=page==="home"?"":"index.html";
   const hd=document.createElement("header");hd.className="hd";hd.id="hd";
   hd.innerHTML=`<div class="wrap"><div class="hd-in">
-    <a href="index.html" class="logo" aria-label="Saida Afly Business Gateway"><span class="mark sai-anim" aria-hidden="true"><img class="sa-s" src="img/sai-S.png?v=3" alt=""><img class="sa-a" src="img/sai-A.png?v=3" alt=""><img class="sa-i" src="img/sai-I.png?v=3" alt=""><img class="sa-g" src="img/sai-swoosh.png?v=3" alt="" onload="window.fitNav&&fitNav()"></span><span class="logo-t"><b>SAIDA AFLY</b><span>BUSINESS GATEWAY</span><i>Meydan FZ-Dubai</i></span></a>
+    <a href="index.html" class="logo" aria-label="Saida Afly Business Gateway"><span class="mark sai-anim" aria-hidden="true"><img class="sa-s" src="img/sai-S.png?v=4" alt=""><img class="sa-a" src="img/sai-A.png?v=4" alt=""><img class="sa-i" src="img/sai-I.png?v=4" alt=""><img class="sa-g" src="img/sai-swoosh.png?v=4" alt="" onload="window.fitNav&&fitNav()"></span><span class="logo-t"><b>SAIDA AFLY</b><span>BUSINESS GATEWAY</span><i>Meydan FZ-Dubai</i></span></a>
     <nav class="nav" aria-label="Main">
       <a href="index.html"${cur("home")} data-i="nav_home">Home</a>
       <a href="management.html"${cur("management")} data-i="nav_m">Management</a>
