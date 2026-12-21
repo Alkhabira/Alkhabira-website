@@ -431,7 +431,7 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
       '<h3 id="eiT" data-i="ei_t">'+tx("ei_t","E-invoicing becomes mandatory in July 2027")+'</h3>'+
       '<p data-i="ei_s">'+tx("ei_s","Is your business ready? Book your readiness check before the deadline.")+'</p>'+
       '<div class="ei-btns"><a class="ei-go" target="_blank" rel="noopener" href="https://wa.me/'+(function(){try{return CONFIG.whatsapp||"971547065800"}catch(e){return "971547065800"}})()+'?text='+encodeURIComponent(tx("ei_wa","Hello, I would like to book the E-Invoicing Readiness Check for my company."))+'" data-i="ei_b">'+tx("ei_b","Book the check")+'</a><button type="button" class="ei-no" data-i="ei_l">'+tx("ei_l","Later")+'</button></div></div>'+
-      '<div class="ei-front"></div><div class="ei-flap"><span class="ei-seal">SAI</span></div></div></div>';
+      '<div class="ei-front"></div><div class="ei-flap"><span class="ei-seal"><img src="img/logo-sai-mark.png" alt=""></span></div></div></div>';
     document.body.appendChild(o);
     var steps=[["on",30],["s2",800],["s3",1400],["s4",2200]];
     if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)steps=[["on",0],["s2",0],["s3",0],["s4",0]];
