@@ -1679,3 +1679,6 @@ html body .ei-slot .ei-card{position:absolute;left:14px;right:14px;top:474px;bot
 .ei-ov.s3 .ei-slot .ei-card{transform:translateY(-240px)!important}
 .ei-ov.s4 .ei-slot .ei-card{transform:translateY(-300px)!important}
 .ei-ov.s4 .ei-slot{overflow:visible}
+/* keep the header, language menu and mobile menu above the brochure / envelope overlays */
+html body #hd,html body .hd{z-index:9600!important}
+html body #mnav{z-index:9590!important}
