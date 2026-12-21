@@ -1556,3 +1556,18 @@ html body .hd .logo-t i,html body .ft .logo-t i{margin-top:4px}
 html body .hd .logo-t span,html body .ft .ft-brand .logo-t span,html body .ft .logo-t span{font-weight:700!important;color:#94701c!important;text-shadow:0 1px 0 rgba(255,255,255,.6),0 1px 2px rgba(80,55,10,.22)!important;font-size:9.5px!important;letter-spacing:.16em!important}
 @media (min-width:721px){html body .hd .logo-t span{font-size:11px!important;letter-spacing:2.6px!important}}
 @media (max-width:360px){html body .hd .logo-t span{font-size:8.5px!important}}
+
+/* ---------- opening intro: SAI drops in, then the gold line ---------- */
+.sai-intro{position:fixed;inset:0;z-index:9999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;cursor:pointer;transition:opacity .55s ease,visibility .55s}
+.sai-intro.out{opacity:0;visibility:hidden}
+.sai-intro .si-logo{position:relative;width:min(300px,62vw);aspect-ratio:480/248}
+.sai-intro .si-logo img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sai-intro .si-l{opacity:0;transform:translateY(-70px);animation:siDrop .9s cubic-bezier(.22,1.2,.36,1) .15s forwards}
+.sai-intro .si-g{clip-path:inset(0 100% 0 0);-webkit-clip-path:inset(0 100% 0 0);animation:siLine .75s cubic-bezier(.65,0,.35,1) 1s forwards}
+.sai-intro .si-t{direction:ltr;text-align:center;font-family:"Manrope",sans-serif;line-height:1.5;opacity:0;transform:translateY(10px);animation:siUp .6s ease 1.65s forwards}
+.sai-intro .si-t b{display:block;font-weight:600;font-size:17px;letter-spacing:4px;color:#46085A}
+.sai-intro .si-t span{display:block;font-weight:600;font-size:11.5px;letter-spacing:3.6px;color:#B8913A}
+.sai-intro .si-t small{display:block;font-weight:500;font-size:10.5px;letter-spacing:3px;color:#6B7480;margin-top:2px}
+@keyframes siDrop{to{opacity:1;transform:none}}
+@keyframes siLine{to{clip-path:inset(0 0 0 0);-webkit-clip-path:inset(0 0 0 0)}}
+@keyframes siUp{to{opacity:1;transform:none}}
