@@ -110,3 +110,7 @@ html body .br-book .bp-in p.pp-lead{font-size:11.6px!important;line-height:1.6!i
 html body .br-book .bp-in p.pp-lead{font-size:12.3px!important;line-height:1.62!important}
 .pp-list li{font-size:11.4px}
 html[lang=ar] .pp-list li{font-size:12px}
+/* about page: show the whole portrait, smaller, centred */
+.pp .pp-img-tall{height:280px;background:none;box-shadow:none;border-radius:0;display:flex;justify-content:center;overflow:visible}
+.pp .pp-img-tall:after{display:none}
+.pp .pp-img-tall img{width:auto;height:100%;object-fit:contain;border-radius:3px;border:1px solid rgba(201,162,74,.6);box-shadow:0 6px 18px rgba(46,5,64,.15)}
