@@ -125,3 +125,4 @@ html[lang=ar] .pp-list li{font-size:12px}
 .bo-x{top:10px;right:12px;width:38px;height:38px;font-size:22px;border-color:#E2D6B8;background:#fff;color:#46085A;box-shadow:0 4px 12px rgba(70,8,90,.12)}
 .bo-bar .br-count{color:#6B7480}
 .bo-skip{color:#46085A;text-decoration-color:#C9A24A;margin-bottom:24px}
+.pp-tight .pp-img{height:140px!important}.pp-tight .pp-list{gap:5px 14px}

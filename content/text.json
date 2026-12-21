@@ -2913,6 +2913,20 @@
       "fr": "Sous la direction de Saida Afly, agente fiscale enregistrée auprès de la FTA des EAU.",
       "nl": "Onder leiding van Saida Afly, bij de FTA van de VAE geregistreerd belastingagent.",
       "sv": "Leds av Saida Afly, skatteombud registrerat hos FTA i UAE."
+    },
+    "tx8_t": {
+      "en": "E-Invoicing Advisory & Implementation Support",
+      "ar": "الاستشارات والدعم في تطبيق الفوترة الإلكترونية",
+      "fr": "Conseil et accompagnement à la mise en place de la facturation électronique",
+      "nl": "Advies en implementatieondersteuning voor e-facturatie",
+      "sv": "Rådgivning och implementeringsstöd för e-fakturering"
+    },
+    "tx8_d": {
+      "en": "Assess your readiness, review invoice data and workflows, and coordinate with your ERP team and Accredited Service Provider to test and implement e-invoicing.",
+      "ar": "تقييم جاهزيتك، ومراجعة بيانات الفواتير وسير العمل، والتنسيق مع فريق نظام ERP لديك ومع مزوّد الخدمة المعتمد لاختبار الفوترة الإلكترونية وتطبيقها.",
+      "fr": "Évaluer votre préparation, revoir les données de facturation et les processus, et coordonner avec votre équipe ERP et votre prestataire accrédité pour tester et mettre en œuvre la facturation électronique.",
+      "nl": "Uw gereedheid beoordelen, factuurgegevens en workflows controleren, en afstemmen met uw ERP-team en geaccrediteerde serviceprovider om e-facturatie te testen en in te voeren.",
+      "sv": "Bedöma er beredskap, granska fakturadata och arbetsflöden samt samordna med ert ERP-team och er ackrediterade tjänsteleverantör för att testa och införa e-fakturering."
     }
   }
 }
