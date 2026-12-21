@@ -126,3 +126,20 @@ html[lang=ar] .pp-list li{font-size:12px}
 .bo-bar .br-count{color:#6B7480}
 .bo-skip{color:#46085A;text-decoration-color:#C9A24A;margin-bottom:24px}
 .pp-tight .pp-img{height:140px!important}.pp-tight .pp-list{gap:5px 14px}
+/* tax page: two numbered groups, like a printed contents list */
+.pp-tight .pp-img{height:118px!important}
+.pp-groups{display:grid;gap:12px;margin-top:2px}
+html body .br-book .pp-gt{font:700 9.5px/1.3 "Manrope","IBM Plex Sans Arabic",sans-serif!important;letter-spacing:2.2px!important;text-transform:uppercase;color:#A8842F!important;margin:0 0 4px!important}
+html[lang=ar] body .br-book .pp-gt{letter-spacing:0!important;font-size:11px!important}
+.pp-rows{list-style:none;margin:0;padding:0}
+.pp-rows li{display:flex;align-items:baseline;gap:10px;padding:5px 0;border-bottom:1px solid #EADFC6;font-size:11.4px;line-height:1.35;color:#2A2230}
+.pp-rows li:first-child{border-top:1px solid #EADFC6}
+.pp-rows b{flex-shrink:0;width:20px;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:14px;color:#C9A24A}
+html[lang=ar] .pp-rows li{font-size:12px}
+.pp-tight .pp-img{height:64px!important}
+.pp-tight .pp-title{margin-top:12px}
+.pp-tight .pp-rule{margin:9px 0 8px}
+.pp-tight .pp-groups{gap:8px}
+.pp-tight .pp-rows li{padding:3.5px 0;line-height:1.3}
+.pp-tight .pp-cta{margin-bottom:9px}
+html body .br-book .pp-tight .bp-in p.pp-lead{margin-bottom:6px!important}

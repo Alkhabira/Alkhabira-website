@@ -1656,3 +1656,13 @@ html[lang=ar] body .ei-card .ei-eye{letter-spacing:0!important;font-size:12px!im
   html body .ft .sig{font-size:22px!important}
 }
 .sp-led{margin:22px 0 0;text-align:center;font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif;font-style:italic;font-size:19px;color:#46085A}html[lang=ar] .sp-led{font-style:normal;font-size:16px}
+.sb-led{margin:-4px 0 14px;font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif;font-style:italic;font-size:17px;color:#46085A}html[lang=ar] .sb-led{font-style:normal;font-size:15px}
+
+.br-home{text-align:center;margin-top:36px}.br-all-w{text-align:center;margin-top:18px}
+.br-open{display:inline-flex;align-items:center;gap:10px;border-radius:999px;text-decoration:none}
+/* shiny gold "Browse our services brochure" button */
+html body .br-open{position:relative;overflow:hidden;padding:17px 34px!important;font-size:16.5px!important;font-weight:800!important;letter-spacing:.3px;color:#3A0749!important;background:linear-gradient(135deg,#B8913A 0%,#E9CD7C 30%,#FFF1C4 48%,#E2C06A 62%,#B8913A 100%)!important;border:1px solid #F6E3A6!important;box-shadow:0 10px 26px rgba(184,145,58,.45),inset 0 1px 0 rgba(255,255,255,.6),inset 0 -2px 0 rgba(120,85,20,.25)!important}
+html body .br-open svg{color:#46085A!important;width:22px;height:22px;stroke-width:2}
+html body .br-open:after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-18deg);animation:brShine 3.6s ease-in-out infinite}
+@keyframes brShine{0%,55%{left:-60%}85%,100%{left:130%}}
+@media (prefers-reduced-motion:reduce){html body .br-open:after{animation:none;display:none}}

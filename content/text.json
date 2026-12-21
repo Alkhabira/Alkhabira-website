@@ -2927,6 +2927,20 @@
       "fr": "Évaluer votre préparation, revoir les données de facturation et les processus, et coordonner avec votre équipe ERP et votre prestataire accrédité pour tester et mettre en œuvre la facturation électronique.",
       "nl": "Uw gereedheid beoordelen, factuurgegevens en workflows controleren, en afstemmen met uw ERP-team en geaccrediteerde serviceprovider om e-facturatie te testen en in te voeren.",
       "sv": "Bedöma er beredskap, granska fakturadata och arbetsflöden samt samordna med ert ERP-team och er ackrediterade tjänsteleverantör för att testa och införa e-fakturering."
+    },
+    "tx_g1": {
+      "en": "Compliance",
+      "ar": "الامتثال",
+      "fr": "Conformité",
+      "nl": "Compliance",
+      "sv": "Efterlevnad"
+    },
+    "tx_g2": {
+      "en": "Advisory & Review",
+      "ar": "الاستشارات والمراجعة",
+      "fr": "Conseil et revue",
+      "nl": "Advies en controle",
+      "sv": "Rådgivning och granskning"
     }
   }
 }
