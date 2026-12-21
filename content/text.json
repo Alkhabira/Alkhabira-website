@@ -2807,5 +2807,112 @@
       "nl": "Ontdek onze diensten",
       "sv": "Utforska våra tjänster"
     }
+  },
+  "tax_services_2026": {
+    "tx1_t": {
+      "en": "Tax Registration & Deregistration",
+      "ar": "التسجيل وإلغاء التسجيل الضريبي",
+      "fr": "Immatriculation et radiation fiscales",
+      "nl": "Belastingregistratie en -uitschrijving",
+      "sv": "Skatteregistrering och avregistrering"
+    },
+    "tx1_d": {
+      "en": "VAT and Corporate Tax registration and deregistration.",
+      "ar": "التسجيل في ضريبة القيمة المضافة وضريبة الشركات وإلغاء التسجيل.",
+      "fr": "Immatriculation et radiation à la TVA et à l'impôt sur les sociétés.",
+      "nl": "Registratie en uitschrijving voor btw en vennootschapsbelasting.",
+      "sv": "Registrering och avregistrering för moms och bolagsskatt."
+    },
+    "tx2_t": {
+      "en": "VAT Returns",
+      "ar": "إقرارات ضريبة القيمة المضافة",
+      "fr": "Déclarations de TVA",
+      "nl": "Btw-aangiften",
+      "sv": "Momsdeklarationer"
+    },
+    "tx2_d": {
+      "en": "Preparation, review, and filing of VAT returns.",
+      "ar": "إعداد إقرارات ضريبة القيمة المضافة ومراجعتها وتقديمها.",
+      "fr": "Préparation, revue et dépôt des déclarations de TVA.",
+      "nl": "Opstellen, controleren en indienen van btw-aangiften.",
+      "sv": "Upprättande, granskning och inlämning av momsdeklarationer."
+    },
+    "tx3_t": {
+      "en": "Corporate Tax Returns",
+      "ar": "إقرارات ضريبة الشركات",
+      "fr": "Déclarations d'impôt sur les sociétés",
+      "nl": "Aangiften vennootschapsbelasting",
+      "sv": "Bolagsskattedeklarationer"
+    },
+    "tx3_d": {
+      "en": "Taxable income calculation and return preparation and filing.",
+      "ar": "احتساب الدخل الخاضع للضريبة وإعداد الإقرار وتقديمه.",
+      "fr": "Calcul du revenu imposable, préparation et dépôt de la déclaration.",
+      "nl": "Berekening van het belastbaar inkomen en opstellen en indienen van de aangifte.",
+      "sv": "Beräkning av skattepliktig inkomst samt upprättande och inlämning av deklarationen."
+    },
+    "tx4_t": {
+      "en": "VAT Refunds",
+      "ar": "استرداد ضريبة القيمة المضافة",
+      "fr": "Remboursements de TVA",
+      "nl": "Btw-teruggaven",
+      "sv": "Momsåterbetalningar"
+    },
+    "tx4_d": {
+      "en": "Review of refund eligibility, preparation of supporting documents, and submission and follow-up of refund applications.",
+      "ar": "التحقق من أحقية الاسترداد، وإعداد المستندات الداعمة، وتقديم طلبات الاسترداد ومتابعتها.",
+      "fr": "Analyse de l'éligibilité, préparation des pièces justificatives, dépôt et suivi des demandes de remboursement.",
+      "nl": "Beoordeling van het recht op teruggave, voorbereiding van bewijsstukken, indiening en opvolging van aanvragen.",
+      "sv": "Bedömning av rätten till återbetalning, underlag, inlämning och uppföljning av ansökningar."
+    },
+    "tx5_t": {
+      "en": "Tax Health Check",
+      "ar": "الفحص الضريبي الشامل",
+      "fr": "Bilan de santé fiscal",
+      "nl": "Fiscale gezondheidscheck",
+      "sv": "Skattehälsokontroll"
+    },
+    "tx5_d": {
+      "en": "Review of past returns and accounting records to identify compliance gaps.",
+      "ar": "مراجعة الإقرارات السابقة والسجلات المحاسبية لتحديد ثغرات الامتثال.",
+      "fr": "Revue des déclarations passées et des écritures comptables pour repérer les écarts de conformité.",
+      "nl": "Controle van eerdere aangiften en de boekhouding om tekortkomingen in compliance op te sporen.",
+      "sv": "Granskning av tidigare deklarationer och bokföring för att hitta brister i efterlevnaden."
+    },
+    "tx6_t": {
+      "en": "Tax Advisory",
+      "ar": "الاستشارات الضريبية",
+      "fr": "Conseil fiscal",
+      "nl": "Belastingadvies",
+      "sv": "Skatterådgivning"
+    },
+    "tx6_d": {
+      "en": "Guidance on the VAT and Corporate Tax treatment of business transactions.",
+      "ar": "توجيه بشأن المعالجة الضريبية للمعاملات التجارية في ضريبة القيمة المضافة وضريبة الشركات.",
+      "fr": "Conseils sur le traitement TVA et impôt sur les sociétés de vos opérations.",
+      "nl": "Advies over de btw- en vennootschapsbelastingbehandeling van zakelijke transacties.",
+      "sv": "Vägledning om moms- och bolagsskattebehandlingen av affärstransaktioner."
+    },
+    "tx7_t": {
+      "en": "FTA Representation",
+      "ar": "التمثيل أمام الهيئة الاتحادية للضرائب",
+      "fr": "Représentation auprès de la FTA",
+      "nl": "Vertegenwoordiging bij de FTA",
+      "sv": "Representation inför FTA"
+    },
+    "tx7_d": {
+      "en": "Assistance with FTA queries, tax audits, and voluntary disclosures.",
+      "ar": "المساعدة في استفسارات الهيئة والتدقيق الضريبي والإفصاحات الطوعية.",
+      "fr": "Assistance pour les demandes de la FTA, les contrôles fiscaux et les divulgations volontaires.",
+      "nl": "Ondersteuning bij vragen van de FTA, belastingcontroles en vrijwillige verbeteringen.",
+      "sv": "Stöd vid frågor från FTA, skatterevisioner och frivilliga rättelser."
+    },
+    "tx_led": {
+      "en": "Led by Saida Afly, a UAE FTA-registered Tax Agent.",
+      "ar": "بإشراف سعيدة عفلي، وكيلة ضرائب مسجّلة لدى الهيئة الاتحادية للضرائب في الإمارات.",
+      "fr": "Sous la direction de Saida Afly, agente fiscale enregistrée auprès de la FTA des EAU.",
+      "nl": "Onder leiding van Saida Afly, bij de FTA van de VAE geregistreerd belastingagent.",
+      "sv": "Leds av Saida Afly, skatteombud registrerat hos FTA i UAE."
+    }
   }
 }

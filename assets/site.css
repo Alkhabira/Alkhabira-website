@@ -1655,3 +1655,4 @@ html[lang=ar] body .ei-card .ei-eye{letter-spacing:0!important;font-size:12px!im
   html body .ft .ft-bot,html body .ft .ft-bot a,html body .ft .ft-bot span{font-size:11.5px!important}
   html body .ft .sig{font-size:22px!important}
 }
+.sp-led{margin:22px 0 0;text-align:center;font-family:"Cormorant Garamond","IBM Plex Sans Arabic",Georgia,serif;font-style:italic;font-size:19px;color:#46085A}html[lang=ar] .sp-led{font-style:normal;font-size:16px}
