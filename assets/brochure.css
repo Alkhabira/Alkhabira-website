@@ -143,3 +143,14 @@ html[lang=ar] .pp-rows li{font-size:12px}
 .pp-tight .pp-rows li{padding:3.5px 0;line-height:1.3}
 .pp-tight .pp-cta{margin-bottom:9px}
 html body .br-book .pp-tight .bp-in p.pp-lead{margin-bottom:6px!important}
+/* tax page v3: normal picture, two facing columns with a thin gold divider, soft dots */
+.pp-tight .pp-img{height:178px!important}
+.pp-tight .pp-title{margin-top:16px}
+.pp-tight .pp-groups{grid-template-columns:1fr 1fr;gap:0;margin-top:4px}
+.pp-tight .pp-grp{padding-inline-end:14px}
+.pp-tight .pp-grp+.pp-grp{padding-inline-end:0;padding-inline-start:14px;border-inline-start:1px solid rgba(201,162,74,.55)}
+.pp-tight .pp-rows li{border:0!important;padding:4px 0 4px 12px;position:relative;font-size:11px;line-height:1.35}
+[dir=rtl] .pp-tight .pp-rows li{padding:4px 12px 4px 0}
+.pp-tight .pp-rows li:before{content:"";position:absolute;inset-inline-start:0;top:10px;width:4px;height:4px;border-radius:50%;background:#C9A24A;opacity:.75}
+.pp-tight .pp-rows b{display:none}
+html[lang=ar] .pp-tight .pp-rows li{font-size:11.6px}
