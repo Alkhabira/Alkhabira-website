@@ -2705,5 +2705,42 @@
       "nl": "Verplicht voor bedrijven onder AED 50 mln vanaf juli 2027",
       "sv": "Obligatoriskt för företag under 50 MAED från juli 2027"
     }
+  },
+  "popup_einvoicing": {
+    "ei_eye": {
+      "en": "E-Invoicing · UAE",
+      "ar": "الفوترة الإلكترونية · الإمارات",
+      "fr": "Facturation électronique · EAU",
+      "nl": "E-facturatie · VAE",
+      "sv": "E-fakturering · UAE"
+    },
+    "ei_t": {
+      "en": "E-invoicing becomes mandatory in July 2027",
+      "ar": "الفوترة الإلكترونية إلزامية من يوليو 2027",
+      "fr": "La facturation électronique devient obligatoire en juillet 2027",
+      "nl": "E-facturatie wordt verplicht in juli 2027",
+      "sv": "E-fakturering blir obligatorisk i juli 2027"
+    },
+    "ei_s": {
+      "en": "Is your business ready? Book your readiness check before the deadline.",
+      "ar": "هل شركتك جاهزة؟ احجز فحص الجاهزية قبل الموعد.",
+      "fr": "Votre entreprise est-elle prête ? Réservez votre diagnostic avant l'échéance.",
+      "nl": "Is uw bedrijf er klaar voor? Boek uw gereedheidscheck vóór de deadline.",
+      "sv": "Är ert företag redo? Boka er beredskapskontroll före tidsgränsen."
+    },
+    "ei_b": {
+      "en": "Book the check",
+      "ar": "احجز الفحص",
+      "fr": "Réserver le diagnostic",
+      "nl": "Boek de check",
+      "sv": "Boka kontrollen"
+    },
+    "ei_l": {
+      "en": "Later",
+      "ar": "لاحقاً",
+      "fr": "Plus tard",
+      "nl": "Later",
+      "sv": "Senare"
+    }
   }
 }

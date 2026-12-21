@@ -1577,3 +1577,32 @@ html body .hd .logo-t span.logo-shine,html body .hd .logo-t span{background:line
 @keyframes saShine{0%,44%{background-position:100% 0;animation-timing-function:cubic-bezier(.45,0,.35,1)}82%,100%{background-position:0 0}}
 @media (prefers-reduced-motion:reduce){.hd .logo-t span{animation:none}}
 .sp-badge{display:inline-block;margin-top:10px;padding:5px 12px;border-radius:12px;background:#FBF3DF;border:1px solid #E8D29A;color:#7A5A12;font-size:12.5px;font-weight:600;line-height:1.5}
+
+/* ---------- e-invoicing envelope pop-up (once per visitor) ---------- */
+.ei-ov{position:fixed;inset:0;z-index:9000;background:rgba(24,10,32,.5);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .45s ease;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+.ei-ov.on{opacity:1}.ei-ov.bye{opacity:0}
+.ei-stage{position:relative;width:min(320px,88vw);height:420px;transform:scale(.85);opacity:0;transition:transform .5s cubic-bezier(.2,1.2,.4,1),opacity .4s}
+.ei-ov.on .ei-stage{transform:none;opacity:1}
+.ei-env{position:absolute;left:0;right:0;bottom:30px;height:190px;perspective:900px;transition:transform .6s ease,opacity .5s ease}
+.ei-back{position:absolute;inset:0;background:#3A0749;border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.35);transition:transform .6s ease,opacity .5s ease}
+.ei-front{position:absolute;inset:0;z-index:3;transition:transform .6s ease,opacity .5s ease;border-radius:12px;background:linear-gradient(160deg,#5C1373,#46085A);clip-path:polygon(0 0,50% 52%,100% 0,100% 100%,0 100%)}
+.ei-front:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#B8913A,#F3DC9A,#B8913A)}
+.ei-flap{position:absolute;left:0;right:0;top:0;height:62%;z-index:4;transform-origin:top center;transition:transform .6s cubic-bezier(.4,0,.2,1),opacity .5s ease,z-index 0s .3s}
+.ei-flap:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#6A1A84,#4E0C63);clip-path:polygon(0 0,100% 0,50% 100%);border-radius:12px 12px 0 0}
+.ei-seal{position:absolute;left:50%;top:84%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#F6E3A6,#B8913A 70%);box-shadow:0 2px 6px rgba(0,0,0,.3);color:#46085A;font:700 11px/34px "Manrope",sans-serif;text-align:center;letter-spacing:.5px;transition:opacity .25s}
+.ei-card{position:absolute;left:12px;right:12px;bottom:40px;z-index:2;background:#fff;border-radius:14px;padding:22px 20px 18px;box-shadow:0 10px 30px rgba(0,0,0,.18);text-align:center;transform-origin:bottom center;transform:scale(.6);transition:transform .8s cubic-bezier(.2,.9,.25,1)}
+.ei-card .ei-eye{display:block;font:600 10.5px/1.4 "Manrope","IBM Plex Sans Arabic",sans-serif;letter-spacing:2px;text-transform:uppercase;color:#94701C;margin-bottom:8px}
+.ei-card h3{margin:0 0 8px;font:700 19px/1.35 "Manrope","IBM Plex Sans Arabic",sans-serif;color:#22142A}
+.ei-card p{margin:0 0 16px;font:400 14.5px/1.6 "Manrope","IBM Plex Sans Arabic",sans-serif;color:#4A4A4A}
+.ei-card .ei-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.ei-card .ei-go{background:#46085A;color:#fff;border:0;border-radius:999px;padding:10px 20px;font:600 14px "Manrope","IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.ei-card .ei-no{background:none;color:#6B7480;border:1px solid #E2DCE6;border-radius:999px;padding:10px 18px;font:500 14px "Manrope","IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.ei-x{position:absolute;top:8px;right:10px;background:none;border:0;font-size:20px;line-height:1;color:#9A93A0;cursor:pointer}
+[dir=rtl] .ei-x{right:auto;left:10px}
+.ei-ov.s2 .ei-flap{transform:rotateX(180deg);z-index:1}
+.ei-ov.s2 .ei-seal{opacity:0}
+.ei-ov.s3 .ei-card{transform:translateY(-150px) scale(1)}
+.ei-ov.s4 .ei-back,.ei-ov.s4 .ei-front,.ei-ov.s4 .ei-flap{transform:translateY(60px);opacity:0}
+.ei-ov.s4 .ei-flap{transform:translateY(60px) rotateX(180deg)}
+.ei-ov.s4 .ei-card{transform:translateY(-75px) scale(1)}
+@media (prefers-reduced-motion:reduce){.ei-ov *{transition:none!important}}

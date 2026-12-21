@@ -416,3 +416,30 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
     if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)});
   addEventListener("resize",later);addEventListener("load",fit);
 })();
+
+/* E-invoicing pop-up: a small envelope opens in the middle of the screen, once per visitor (add ?einv=1 to the address to see it again) */
+(function(){
+  var force=/[?&]einv=1/.test(location.search),KEY="saiEinv1";
+  try{if(!force&&localStorage.getItem(KEY))return}catch(e){}
+  function tx(k,en){try{return T(k,en)}catch(e){return en}}
+  function show(){
+    try{localStorage.setItem(KEY,"1")}catch(e){}
+    var o=document.createElement("div");o.className="ei-ov";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-labelledby","eiT");
+    o.innerHTML='<div class="ei-stage"><div class="ei-env"><div class="ei-back"></div>'+
+      '<div class="ei-card"><button type="button" class="ei-x" aria-label="Close">×</button>'+
+      '<span class="ei-eye" data-i="ei_eye">'+tx("ei_eye","E-Invoicing · UAE")+'</span>'+
+      '<h3 id="eiT" data-i="ei_t">'+tx("ei_t","E-invoicing becomes mandatory in July 2027")+'</h3>'+
+      '<p data-i="ei_s">'+tx("ei_s","Is your business ready? Book your readiness check before the deadline.")+'</p>'+
+      '<div class="ei-btns"><button type="button" class="ei-go" data-open="consultation" data-i="ei_b">'+tx("ei_b","Book the check")+'</button><button type="button" class="ei-no" data-i="ei_l">'+tx("ei_l","Later")+'</button></div></div>'+
+      '<div class="ei-front"></div><div class="ei-flap"><span class="ei-seal">SAI</span></div></div></div>';
+    document.body.appendChild(o);
+    var steps=[["on",30],["s2",800],["s3",1400],["s4",2200]];
+    if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)steps=[["on",0],["s2",0],["s3",0],["s4",0]];
+    steps.forEach(function(s){setTimeout(function(){o.classList.add(s[0])},s[1])});
+    function close(){o.classList.add("bye");document.removeEventListener("keydown",esc);setTimeout(function(){o.remove()},500)}
+    function esc(e){if(e.key==="Escape")close()}
+    document.addEventListener("keydown",esc);
+    o.addEventListener("click",function(e){if(e.target===o||e.target.closest(".ei-x,.ei-no,.ei-go"))setTimeout(close,e.target.closest(".ei-go")?50:0)});
+  }
+  addEventListener("load",function(){setTimeout(show,2000)});
+})();
