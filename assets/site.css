@@ -1685,3 +1685,5 @@ html body #mnav{z-index:9590!important}
 /* justified service paragraphs */
 html body .sb-d{text-align:justify!important;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
 html[lang=ar] body .sb-d{text-justify:inter-word;hyphens:none}
+html body .ft .ft-disc{text-align:justify!important;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+html[lang=ar] body .ft .ft-disc{hyphens:none}
