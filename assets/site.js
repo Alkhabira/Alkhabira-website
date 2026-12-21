@@ -417,13 +417,13 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
   addEventListener("resize",later);addEventListener("load",fit);
 })();
 
-/* E-invoicing pop-up: a small envelope opens in the middle of the screen, once per visitor (add ?einv=1 to the address to see it again) */
+/* E-invoicing pop-up: a small envelope opens in the middle of the screen, once per visit (add ?einv=1 to the address to see it again) */
 (function(){
   var force=/[?&]einv=1/.test(location.search),KEY="saiEinv1";
-  try{if(!force&&localStorage.getItem(KEY))return}catch(e){}
+  try{if(!force&&sessionStorage.getItem(KEY))return}catch(e){}
   function tx(k,en){try{return T(k,en)}catch(e){return en}}
   function show(){
-    try{localStorage.setItem(KEY,"1")}catch(e){}
+    try{sessionStorage.setItem(KEY,"1")}catch(e){}
     var o=document.createElement("div");o.className="ei-ov";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-labelledby","eiT");
     o.innerHTML='<div class="ei-stage"><div class="ei-env"><div class="ei-back"></div>'+
       '<div class="ei-card"><button type="button" class="ei-x" aria-label="Close">×</button>'+
