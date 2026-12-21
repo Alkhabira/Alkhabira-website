@@ -2799,6 +2799,13 @@
       "fr": "Entrer sur le site",
       "nl": "Naar de website",
       "sv": "Gå till webbplatsen"
+    },
+    "br_all": {
+      "en": "Explore our services",
+      "ar": "اكتشف خدماتنا",
+      "fr": "Découvrir nos services",
+      "nl": "Ontdek onze diensten",
+      "sv": "Utforska våra tjänster"
     }
   }
 }

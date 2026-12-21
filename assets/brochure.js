@@ -9,14 +9,14 @@
     var s=ctx.createBufferSource();s.buffer=buf;s.playbackRate.value=.9+Math.random()*.25;
     var bp=ctx.createBiquadFilter();bp.type="bandpass";bp.Q.value=.7;bp.frequency.setValueAtTime(900,t);bp.frequency.exponentialRampToValueAtTime(3200,t+.18);bp.frequency.exponentialRampToValueAtTime(1500,t+.42);
     var hp=ctx.createBiquadFilter();hp.type="highpass";hp.frequency.value=250;
-    var g=ctx.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.55,t+.03);g.gain.linearRampToValueAtTime(.22,t+.16);g.gain.linearRampToValueAtTime(.4,t+.24);g.gain.exponentialRampToValueAtTime(.001,t+.48);
+    var g=ctx.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.04);g.gain.linearRampToValueAtTime(.07,t+.16);g.gain.linearRampToValueAtTime(.12,t+.25);g.gain.exponentialRampToValueAtTime(.001,t+.48);
     s.connect(hp);hp.connect(bp);bp.connect(g);g.connect(ctx.destination);s.start(t);s.stop(t+.5)}catch(e){}}
   ["pointerdown","touchstart","keydown","click"].forEach(function(ev){addEventListener(ev,unlock,{passive:true})});
   function init(el,o){
     o=o||{};if(!el||!window.St||!St.PageFlip)return null;
     var vw=Math.min(window.innerWidth,1100),vh=window.innerHeight,single=vw<760,room=o.room||230;
-    var w=single?Math.min(vw-40,420):Math.min(Math.floor((vw-80)/2),440),h=single?Math.round(Math.max(w*1.42,Math.min(w*1.7,vh-room))):Math.round(w*1.42);
-    if(!single&&h>vh-room){h=Math.max(420,vh-room);w=Math.round(h/1.42)}
+    var R=620/440,w=single?Math.min(vw-32,440):Math.min(Math.floor((vw-80)/2),460);if(w*R>vh-room)w=Math.max(240,Math.floor((vh-room)/R));var h=Math.round(w*R);
+    el.style.setProperty("--s",(w/440).toFixed(4));
     var par=el.parentNode;par.style.width=(single?w:2*w)+"px";par.style.maxWidth="100%";par.style.marginLeft="auto";par.style.marginRight="auto";
     var pf=new St.PageFlip(el,{width:w,height:h,size:"fixed",showCover:true,usePortrait:true,maxShadowOpacity:.5,mobileScrollSupport:true,flippingTime:950,drawShadow:true});
     pf.loadFromHTML(el.querySelectorAll(".bp"));
