@@ -1190,6 +1190,13 @@
       "fr": "Coordination continue par un interlocuteur unique",
       "nl": "Doorlopende coördinatie via één aanspreekpunt",
       "sv": "Löpande samordning via en kontaktperson"
+    },
+    "s3_l5": {
+      "en": "E-Invoicing Readiness Check",
+      "ar": "فحص الجاهزية للفوترة الإلكترونية",
+      "fr": "Diagnostic de préparation à la facturation électronique",
+      "nl": "E-facturatie gereedheidscheck",
+      "sv": "Beredskapskontroll för e-fakturering"
     }
   },
   "home_philosophy": {
@@ -2683,6 +2690,20 @@
       "fr": "Entrepreneurs qui s'établissent aux Émirats",
       "nl": "Ondernemers die zich in de VAE vestigen",
       "sv": "Företagare som etablerar sig i Emiraten"
+    },
+    "sv_t_i5": {
+      "en": "We assess your systems and invoices and map what's needed before your mandatory go-live.",
+      "ar": "نقيّم أنظمتك وفواتيرك ونحدّد ما ينقص قبل الموعد الإلزامي.",
+      "fr": "Nous évaluons vos systèmes et vos factures et identifions ce qu'il faut mettre en place avant l'échéance obligatoire.",
+      "nl": "We beoordelen uw systemen en facturen en brengen in kaart wat nodig is vóór de verplichte invoering.",
+      "sv": "Vi går igenom era system och fakturor och kartlägger vad som behövs före det obligatoriska införandet."
+    },
+    "sv_t_dl": {
+      "en": "Mandatory for businesses under AED 50M from July 2027",
+      "ar": "إلزامي للشركات التي تقل إيراداتها عن 50 مليون درهم من يوليو 2027",
+      "fr": "Obligatoire pour les entreprises de moins de 50 M AED dès juillet 2027",
+      "nl": "Verplicht voor bedrijven onder AED 50 mln vanaf juli 2027",
+      "sv": "Obligatoriskt för företag under 50 MAED från juli 2027"
     }
   }
 }

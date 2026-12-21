@@ -1576,3 +1576,4 @@ html body .hd .logo-t span,html body .ft .ft-brand .logo-t span,html body .ft .l
 html body .hd .logo-t span.logo-shine,html body .hd .logo-t span{background:linear-gradient(105deg,#94701C 0%,#94701C 34%,#D9B44A 42%,#FFF6D6 50%,#D9B44A 58%,#94701C 66%,#94701C 100%);background-size:300% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#94701C;text-shadow:none!important;animation:saShine 5s infinite}
 @keyframes saShine{0%,44%{background-position:100% 0;animation-timing-function:cubic-bezier(.45,0,.35,1)}82%,100%{background-position:0 0}}
 @media (prefers-reduced-motion:reduce){.hd .logo-t span{animation:none}}
+.sp-badge{display:inline-block;margin-top:10px;padding:5px 12px;border-radius:12px;background:#FBF3DF;border:1px solid #E8D29A;color:#7A5A12;font-size:12.5px;font-weight:600;line-height:1.5}
